@@ -3,6 +3,10 @@
   * Install Node.js and get started with NTVS
 Overview video: https://www.youtube.com/watch?v=W_1_UqUDx2s
 
+# Contributing
+* Contributing to NTVS
+* Build Instructions for NTVS
+
 # Features in Depth
 * IntelliSense and Editing
 * Debugging
