@@ -1,27 +1,27 @@
 # Getting Started
-* NTVS Installation
-  * Install Node.js and get started with NTVS
+* [NTVS Installation](Installation)
+  * [Install Node.js and get started with NTVS](Install-Node.js-and-get-started-with-NTVS)
 Overview video: https://www.youtube.com/watch?v=W_1_UqUDx2s
 
 # Contributing
-* Contributing to NTVS
-* Build Instructions for NTVS
+* [Contributing to NTVS](Contributing)
+* [Build Instructions for NTVS](Build-Instructions)
 
 # Features in Depth
-* IntelliSense and Editing
-* Debugging
-  * Advanced Debugging
-  * Remote Debugging Linux
-* Projects
-  * io.js and ES6 Support
-* TypeScript
-* npm Integration
-* Interactive Window
-* Profiling
-* Azure Deployment
-  * Azure Website using Web Deploy
-  * Azure Website using Git
-  * Azure Cloud Service - Web Role and Worker Role
-* Test Explorer
-  * Extensibility
-* Pre and Post Build Actions (running grunt on build)
+* [IntelliSense and Editing](Editor)
+* [Debugging](Debugging)
+  * [Advanced Debugging](Advanced-Debugging)
+  * [Remote Debugging Linux](Debugging-Node.js-running-on-Linux]
+* [Projects](Projects)
+  * [io.js and ES6 Support](io.js-and-ES6-support]
+* [TypeScript](TypeScript)
+* [npm Integration](npm-Integration)
+* [Interactive Window](Working-with-the-Interactive-Window)
+* [Profiling](Profiling)
+* [Azure Deployment](Azure-Deployment)
+  * [Azure Website using Web Deploy](Publish-to-Azure-Website-using-Web-Deploy)
+  * [Azure Website using Git](Publish-to-Azure-Website-using-Git)
+  * [Azure Cloud Service - Web Role and Worker Role](Azure-Cloud-Service-Projects)
+* [Test Explorer](Test-Explorer)
+  * [Extensibility](Test-Framework-Extensibility)
+* [Pre and Post Build Actions (running grunt on build)](Pre-and-Post-Build-Actions)
