@@ -12,7 +12,7 @@ Overview video: https://www.youtube.com/watch?v=W_1_UqUDx2s
 * [IntelliSense and Editing](Editor)
 * [Debugging](Debugging)
   * [Advanced Debugging](Advanced-Debugging)
-  * [Remote Debugging Linux](Debugging-Node.js-running-on-Linux)
+  * [Remote Debugging Linux](Remote-Debugging-Node.js-running-on-Linux)
 * [Projects](Projects)
   * [io.js and ES6 Support](io.js-and-ES6-support)
 * [TypeScript](TypeScript)
