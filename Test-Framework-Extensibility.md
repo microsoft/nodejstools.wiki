@@ -21,4 +21,4 @@ Notes:
 * Discovery of test frameworks happens at VS start.  If a framework is added while VS is running, VS must be restarted for detection to occur.
 * Be sure to set the TestFramework property on your test file(s) to match the name of the subfolder under TestFrameworks.
 
-If you implement support for other test frameworks and wish to contribute them, we gladly accept [pull requests](https://nodejstools.codeplex.com/SourceControl/latest).
+If you implement support for other test frameworks and wish to contribute them, we gladly accept [pull requests](Contributing).

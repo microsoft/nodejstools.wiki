@@ -140,5 +140,5 @@ If you've already installed some packages you'll have seen that we capture and d
 This is handy for debugging your own npm-related issues (and helping us debug ours.)
 
 ### Happy package-managing!
-Comments, compliments, complaints? We'd love to hear your feedback - please file an [issue](https://nodejstools.codeplex.com/workitem/list/basic), comment below, or post on the [forums](https://nodejstools.codeplex.com/discussions).
+Comments, compliments, complaints? We'd love to hear your [feedback](github.com/microsoft/nodejstools/issues).
 
