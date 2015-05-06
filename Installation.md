@@ -19,6 +19,6 @@ Install Node.js Tools for Visual Studio
 ---------------------------------------
 NTVS installs via msi and takes only a few minutes. Accept the license, click install, that's it!
 
-![MSI](Images\InstallationMSI.png)
+![MSI](Images/InstallationMSI.png)
 
 On completion, follow the link to [wiki:"install Node.js and get started with NTVS" PostInstallation].
