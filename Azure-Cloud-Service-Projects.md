@@ -32,9 +32,8 @@ Roles
 
 Microsoft Azure Cloud Service supports two different kinds of roles: *web* and *worker*.
 
-Web roles are intended for hosting front-end web applications.
-
-Worker roles are intended for long-running processes that do not interact directly with users.
+- **Web roles** are intended for hosting front-end web applications.
+- **Worker roles** are intended for long-running processes that do not interact directly with users.
 
 In practice, both can be used to host a Node.js web site. The difference is that web roles run through IIS, and worker roles don't.
 
