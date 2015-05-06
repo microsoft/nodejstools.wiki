@@ -19,7 +19,7 @@ To create a new Node.js project you use the normal File->New Project command fro
 
 Project Types
 -------------
-Node.js Tools for Visual Studio includes starter projects covering the most common scenarios. The primary differences in these starter projects are the files they include and the project settings. If you plan to publish to Azure we recommend starting with an Azure variety template. Don't worry just because you are using an Azure project type doesn't mean you must do everything in Azure. Also don't worry if you've started with the wrong project type as it is easy to change project settings without starting over. For those of you working with existing code there is also the from existing code wizard. If you wish to convert to an Azure project please view the documentation for [wiki:"converting to an Azure project type" AzureWebSiteWebDeploy#converting-to-an-azure-project-type].
+Node.js Tools for Visual Studio includes starter projects covering the most common scenarios. The primary differences in these starter projects are the files they include and the project settings. If you plan to publish to Azure we recommend starting with an Azure variety template. Don't worry just because you are using an Azure project type doesn't mean you must do everything in Azure. Also don't worry if you've started with the wrong project type as it is easy to change project settings without starting over. For those of you working with existing code there is also the from existing code wizard. If you wish to convert to an Azure project please view the documentation for [Converting to an Azure project type](Publish-to-Azure-Website-using-Web-Deploy#converting-to-an-azure-project-type).
 
 ### Blank Node.js Console Application
 
@@ -73,7 +73,7 @@ Click Finish and your project will be created. If you want to move the .njsproj 
 
 Editing Client Side JavaScript from Node.js
 --------------------------------------------
-Visual Studio contains two separate editors for .js files. By default, when you open a .js file from a Node.js Project, we will launch using the Node.js Editor. If you wish to open the file with the client side JavaScript editor, change the Build Action of the item from 'Compile' to 'Content'. Changing the action type to content will also stop us from analysing your client side code as server side Node.js code. For stopping analysis on directories, please view the section on [wiki:"ignoring directories for analysis" Projects#ignoring-directories-for-analysis].
+Visual Studio contains two separate editors for .js files. By default, when you open a .js file from a Node.js Project, we will launch using the Node.js Editor. If you wish to open the file with the client side JavaScript editor, change the Build Action of the item from 'Compile' to 'Content'. Changing the action type to content will also stop us from analysing your client side code as server side Node.js code. For stopping analysis on directories, please view the section on [ignoring directories for analysis](Projects#ignoring-directories-for-analysis).
 
 Ignoring Directories for Analysis
 ---------------------------------

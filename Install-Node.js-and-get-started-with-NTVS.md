@@ -23,7 +23,7 @@ To install, via Web Platform Installer:
 
 Additionally, several Azure services, such as storage, service bus or management services can be used from your Node.js application using Azure SDKs for Node.js. These are available as npm packages.
 
-To learn more, see the documentation for [wiki:"Azure Deployment" AzureDeployment] and the [Azure Node.js Developer Center](http://azure.microsoft.com/en-us/develop/nodejs/).
+To learn more, see the documentation for [Azure Deployment](Azure-Deployment) and the [Azure Node.js Developer Center](http://azure.microsoft.com/en-us/develop/nodejs/).
 
 Let's make sure everything installed OK
 ---------------------------------------
@@ -67,4 +67,4 @@ The interactive window supports everything you can do in code including require(
 
 That's it!
 ----------
-You now have a Node.js IDE for Visual Studio. Please explore our [wiki:"documentation" Documentation] to learn about using [wiki:"Projects" Projects], and find out more about our features such as [wiki:"debugging" Debugging], [wiki:"profiling" Profiling], [wiki:"IntelliSense" Editor], etc...
+You now have a Node.js IDE for Visual Studio. Please explore our [documentation](Home) to learn about using [Projects](Projects), and find out more about our features such as [debugging](Debugging), [profiling](Profiling), [IntelliSense](Editor), etc...

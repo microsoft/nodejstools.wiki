@@ -25,7 +25,7 @@ If you plan on debugging your published project directly on Azure servers by usi
 
 ![Changing the publish configuration](Images/AzureWebSitePublishConfig.png)
 
-Note that publishing in "Debug" configuration will enable the debugging server on your Website, as well as a number of advanced logging options - you can see the detailed changes in Web.Debug.config file that is a part of your project. This configuration negatively affects the performance of your site and increases its attack surface, and so it should only be used for testing, and never for production websites. See [wiki:"Advanced Debugging" AdvancedDebugging] for more information on debugging your Node.js application Azure Website.
+Note that publishing in "Debug" configuration will enable the debugging server on your Website, as well as a number of advanced logging options - you can see the detailed changes in Web.Debug.config file that is a part of your project. This configuration negatively affects the performance of your site and increases its attack surface, and so it should only be used for testing, and never for production websites. See [Advanced Debugging](Advanced-Debugging) for more information on debugging your Node.js application Azure Website.
 
 If you are publishing an app to an existing Website, where a different application was published in the past, you'll want to check the **Remove additional files at destination** under **File Publish Options** so that there are no leftover files from the previous project.
 

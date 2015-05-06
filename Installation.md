@@ -21,4 +21,4 @@ NTVS installs via msi and takes only a few minutes. Accept the license, click in
 
 ![MSI](Images/InstallationMSI.png)
 
-On completion, follow the link to [wiki:"install Node.js and get started with NTVS" PostInstallation].
+On completion, follow the link to [install Node.js and get started with NTVS](Install-Node.js-and-get-started-with-NTVS).

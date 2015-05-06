@@ -11,7 +11,7 @@ Note that there is a NTVS Debugger overview video which covers much of the same 
 Basic Debugging
 ---------------
 
-To use debugging support in NTVS, you will need to be using a project. (See [wiki:"Projects" Projects] for information on creating and using projects.) With a project, you can associate debugging settings with your script, including a startup file and command-line arguments. These options will prevent you from needing to start your programs from the command line. See [Debugging options](#debugging-options) for information about modifying these settings.
+To use debugging support in NTVS, you will need to be using a project. (See [Projects](Projects) for information on creating and using projects.) With a project, you can associate debugging settings with your script, including a startup file and command-line arguments. These options will prevent you from needing to start your programs from the command line. See [Debugging options](#debugging-options) for information about modifying these settings.
 
 When debugging Node.js applications with NTVS, principles common to all languages in Visual Studio apply.
 
@@ -34,7 +34,7 @@ Breakpoints, as shown in the image to the right, are lines of code where the deb
 
 --)
 
-Node.js Tools for Visual Studio supports standard and advanced (conditional, "Hit Count" and "When Hit") breakpoints.  (See [wiki:"Advanced Debugging" Features Advanced Debugging] for information on creating and using advanced breakpoints.)
+Node.js Tools for Visual Studio supports standard and advanced (conditional, "Hit Count" and "When Hit") breakpoints.  (See [Advanced Debugging](Advanced-Debugging) for information on creating and using advanced breakpoints.)
 
 ![Advanced Breakpoints](Images/DebuggingAdvancedBreakpoints.png)
 

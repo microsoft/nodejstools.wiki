@@ -110,5 +110,5 @@ The "Output" link can be clicked to display the text that was printed to the con
 Test Framework Extensibility
 ============================
 
-NTVS can be extended to support additional test frameworks by implementing the discovery and execution logic.  See [wiki:"Test Framework Extensibility" TestFrameworkExtensibility] for details.
+NTVS can be extended to support additional test frameworks by implementing the discovery and execution logic.  See [Test Framework Extensibility](Test-Framework-Extensibility) for details.
 

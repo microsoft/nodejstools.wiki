@@ -61,7 +61,7 @@ Use `echo on` to enable, `echo off` to disable and `echo` without parameters to 
 
 Executes npm command. If solution contains multiple projects, specify target project using `.npm [ProjectName] <npm arguments>`
 
-This is covered in more detail in the [wiki:"npm section of the documentation" Npm].
+This is covered in more detail in the [npm section of the documentation](Npm-Integration).
 
 ![npm](Images/ReplNpm.png)
 

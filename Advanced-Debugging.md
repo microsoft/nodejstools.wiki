@@ -5,7 +5,7 @@ Node.js Tools for Visual Studio (NTVS) include advanced debugging features for d
 
 ![Overview](Images/DebuggingAdvancedOverview.png)
 
-This section details the NTVS advanced debugging features.  It assumes you already have a basic understanding of debugging with NTVS. (See [wiki:"Debugging" Debugging] for an introduction to debugging with NTVS.)
+This section details the NTVS advanced debugging features.  It assumes you already have a basic understanding of debugging with NTVS. (See [Debugging](Debugging) for an introduction to debugging with NTVS.)
 
 Advanced breakpoints
 --------------------
@@ -154,7 +154,7 @@ node.exe --debug:5860 server.js
 Remote Debugging on Windows Azure
 ---------------------------------
 
-NTVS has special support for remote debugging of code running on Windows Azure Web Sites. Unlike simple remote debugging, the target machine is not directly accessible over TCP in this scenario, but NTVS comes with a WebSocket proxy for the debugging protocol that exposes the debugger protocol via HTTP. When you create a new Windows Azure project, the proxy is fully configured for you in Web.Debug.config, and will be enabled on the web site if you publish your project in the "Debug" configuration by following [wiki:"these steps" AzureDeployment#publish-to-azure-web-site-using-web-deploy].
+NTVS has special support for remote debugging of code running on Windows Azure Web Sites. Unlike simple remote debugging, the target machine is not directly accessible over TCP in this scenario, but NTVS comes with a WebSocket proxy for the debugging protocol that exposes the debugger protocol via HTTP. When you create a new Windows Azure project, the proxy is fully configured for you in Web.Debug.config, and will be enabled on the web site if you publish your project in the "Debug" configuration by following ["these steps"](Publish-to-Azure-Website-using-Web-Deploy).
 
 Since the Azure remote debugging uses web sockets, it must be enabled for your web site in the management portal. This setting can be found on the web site management page, on the "Configure" tab - don't forget to click "Save" after changing it:
 
@@ -175,7 +175,7 @@ Note that on Visual Studio Professional and above, you will see two "Attach Debu
 * The web site is not running (i.e. stopped - this can be seen from its icon):
  * Start the web site by right-clicking on it in Server Explorer and selecting "Start Web Site" in the context menu.
 * The project was not deployed in the "Debug" configuration:
- * Re-deploy the project in "Debug" configuration as described [wiki:"here" AzureDeployment#publish-to-azure-web-site-using-web-deploy].
+ * Re-deploy the project in "Debug" configuration as described [here](Publish-to-Azure-Website-using-Web-Deploy).
 * Web.Debug.config was deleted from the project, or modified to disable the debug proxy.
  * Restore the original Web.debug.config. The easiest way to do so is to create a new Blank Windows Azure Node.js Application project, and then copy Web.debug.config from it to your existing project.
 
