@@ -9,7 +9,7 @@ Overview video: https://www.youtube.com/watch?v=W_1_UqUDx2s
 * [Build Instructions for NTVS](Build-Instructions)
 
 # Features in Depth
-* [IntelliSense and Editing](Editor)
+* [IntelliSense and Editing](IntelliSense-and-Editing)
 * [Debugging](Debugging)
   * [Advanced Debugging](Advanced-Debugging)
   * [Remote Debugging Linux](Remote-Debugging-Node.js-running-on-Linux)
