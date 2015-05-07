@@ -8,7 +8,7 @@ Overview video: https://www.youtube.com/watch?v=W_1_UqUDx2s
 * [Contributing to NTVS](Contributing)
 * [Build Instructions for NTVS](Build-Instructions)
 
-# Features in Depth
+# Features In-Depth
 * [IntelliSense and Editing](IntelliSense-and-Editing)
 * [Debugging](Debugging)
   * [Advanced Debugging](Advanced-Debugging)
