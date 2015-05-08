@@ -1,14 +1,34 @@
 We would love to have you as a contributor to NTVS!
 
-The very first step you'll need to take is building NTVS for the first time. There's [instructions on what you'll need to install, how to build](Build-Instructions), how to run and debug from within Visual Studio, and even how to create the installer which we ship with major releases.
+### Contributing Code
 
-From there you'll need to decide what you want to work on. You might have an immediate idea of a feature you'd like to work on. But if not the issue tracker has hundreds of active features as well as a number of open issues which you could either work on directly or which might inspire you with your own ideas. 
+Node.js Tools for Visual Studio is a member of [Microsoft](http://microsoft.github.io/) and operates under the [Apache 2.0 license](https://github.com/Microsoft/nodejstools/blob/master/LICENSE). There is no formal style-guide, but contributors should try to match the style of the file they are editing. Feel free to reach out and ask the core team any questions you have or if you need a hand in starting to tackle an issue. The core team is happy to help and point you in the right direction!
 
-In general when the core NTVS team is working on a feature for a future release we'll assign it to that release. Unassigned issues are generally things we're not actively working on. But if you're not sure, feel free to ask. And if you're planning a particularly large feature you should probably ask before hand. Either we might have failed to update the issue or we might think you have a completely crazy idea. Either way, we don't want you to feel like you wasted a bunch of effort. We currently have more outstanding features than issues so you might want to look at finding a small feature to get started rather than fixing bugs unless you have a particular itch. 
-
-Once you've developed some code and are ready to contribute it back there's just a few basic guidelines:
-* All code has to be reviewed by gatekeepers
-* All code contributions must come with tests. (We will give you help and advice on integrating into our * * test infrastructure if you need it.)
-* Bug fixes will generally have a short review prior to acceptance
-* For new functionality, please contact us first so we can coordinate efforts (e.g. to avoid duplication of * work, roadmap fit, etc.)
+For now, the NTVS team has set the following guidelines for pull-requests:
+* All code has to be reviewed by gatekeepers.
+* All code contributions must come with tests (we will give you help and advice on integrating into our test infrastructure if you need it).
+* Bug fixes will generally have a short review prior to acceptance.
+* For new functionality, please contact us first so we can coordinate efforts (e.g. to avoid duplication of work, roadmap fit, etc.).
+* Contributors must sign the [Microsoft CLA](https://cla.microsoft.com/).
 * Licensing: Since the NTVS is under the Apache 2.0 license, all contributions will be made under that license as well. Please don’t submit anything with any other licensing statements. If you want to make a contribution that includes code that you received under a different license, please let us know and we can figure out what to do. Please be sure that you have the right to make your contribution, including clearance from your employer if applicable.
+
+When you are ready to make a change, get set up to [build, test, and debug](https://github.com/Microsoft/nodejstools/wiki/Build-Instructions) the code and familiarize yourself with our workflow and coding conventions. 
+
+You must sign the Contributor License Agreement (CLA) before submitting your pull-request. To complete the CLA, submit a request via the form and electronically sign the CLA when you receive the email with document link. The CLA only needs to be completed once to cover all Microsoft OSS projects.
+
+### Our Workflow
+> Unassigned issues are generally things we are not actively working on. If you are ever unsure, don't hesitate to reach out. We have also labeled more approachable issues that are [up-for-grabs](https://github.com/Microsoft/nodejstools/labels/up-for-grabs).
+
+1. Issue/feature is assigned to a developer during triage process. Issues will be sorted into [milestones](https://github.com/Microsoft/nodejstools/milestones).
+1. The NTVS team and external contributors are expected to work in a local fork and submit code for consideration via a pull-request.
+1. After a pull-request has gone through the review-process and deemed ready, it will be merged directly into the tree.
+
+### Creating New Issues
+Please follow the following guidelines when creating new issues in the issue tracker:
+* Use a descriptive title that identifies the issue to be addressed or the requested feature (e.g., "Feature F should report ABC when XYZ is used in DEF").
+* Provide a detailed description of the issue or request feature.
+* For bug reports, please also:
+	* Describe the expected behavior and the actual behavior.
+	* Provide example code or steps that reproduce the issue.
+	* Specify any relevant exception messages and stack traces.
+* Subscribe to notifications for the created issue in case there are any follow-up questions.
