@@ -18,7 +18,7 @@ Overview video: https://www.youtube.com/watch?v=W_1_UqUDx2s
   * [io.js and ES6 Support](io.js-and-ES6-support)
 * [TypeScript](TypeScript)
 * [npm Integration](npm-Integration)
-* [Interactive Window](Interactive-Window)
+* [Interactive Window](Interactive-Window-(REPL))
 * [Profiling](Profiling)
 * [Azure Deployment](Azure-Deployment)
   * [Azure Website using Web Deploy](Publish-to-Azure-Website-using-Web-Deploy)
