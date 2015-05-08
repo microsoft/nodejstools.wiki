@@ -14,6 +14,7 @@ Overview video: https://www.youtube.com/watch?v=W_1_UqUDx2s
   * [Advanced Debugging](Advanced-Debugging)
   * [Remote Debugging Linux](Remote-Debugging-Node.js-running-on-Linux)
 * [Projects](Projects)
+  * [Working with Browser/Client-side code](Working-with-Browser-(Clientside)-JavaScript-in-NTVS)
   * [io.js and ES6 Support](io.js-and-ES6-support)
 * [TypeScript](TypeScript)
 * [npm Integration](npm-Integration)
