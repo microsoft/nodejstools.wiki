@@ -17,11 +17,17 @@ When you are ready to make a change, get set up to [build, test, and debug](http
 You must sign the Contributor License Agreement (CLA) before submitting your pull-request. To complete the CLA, submit a request via the form and electronically sign the CLA when you receive the email with document link. The CLA only needs to be completed once to cover all Microsoft OSS projects.
 
 ### Our Workflow
-[Unassigned issues](https://github.com/Microsoft/nodejstools/issues?page=2&q=is%3Aopen+is%3Aissue+no%3Aassignee&utf8=%E2%9C%93) are generally things we are not actively working on, and are totally up-for-grabs. If you are ever unsure, or are particularly passionate about an already-assigned issue, don't hesitate to reach out. We have also labeled more [approachable issues](https://github.com/Microsoft/nodejstools/labels/easy) as such. These issues are really great for helping you ramp up on the codebase. 
+#### Issue Categories
+[**Up-for-grabs issues**](https://github.com/Microsoft/nodejstools/labels/up-for-grabs) are issues that are confirmed as being in-line with the immediate product roadmap, and are reasonably well-scoped, so you can get started working on them without significant design-work.
 
+[**Fun-size issues**](https://github.com/Microsoft/nodejstools/labels/fun-size) are like the [candy](http://www.huffingtonpost.com/2014/10/15/candy-bars-fun-size-regular_n_5990210.html)! They consist of issues we've identified as being more approachable for those unfamiliar with the codebase or potentially less time-consuming, and are great for helping you ramp up.
+
+[**Unassigned issues**](https://github.com/Microsoft/nodejstools/issues?page=2&q=is%3Aopen+is%3Aissue+no%3Aassignee&utf8=%E2%9C%93) are generally things we are not actively working on, aren't in-line with the immediate product roadmap, or might require a bit more discussion/design before we begin working on them. If you are ever unsure, or are particularly passionate about an already-assigned issue, don't hesitate to reach out. 
+
+#### Issue Workflow
 1. Issue/feature is assigned to a developer during triage process. Issues will be sorted into [milestones](https://github.com/Microsoft/nodejstools/milestones).
-1. The NTVS team and external contributors are expected to work in a local fork and submit code for consideration via a pull-request.
-1. After a pull-request has gone through the review-process and deemed ready, it will be merged directly into the tree.
+2. The NTVS team and external contributors are expected to work in a local fork and submit code for consideration via a pull-request.
+3. After a pull-request has gone through the review-process and deemed ready, it will be merged directly into the tree.
 
 ### Creating New Issues
 Please follow the following guidelines when creating new issues in the issue tracker:
