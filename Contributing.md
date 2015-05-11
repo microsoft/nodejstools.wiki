@@ -20,7 +20,7 @@ You must sign the Contributor License Agreement (CLA) before submitting your pul
 #### Issue Categories
 [**Up-for-grabs issues**](https://github.com/Microsoft/nodejstools/labels/up-for-grabs) are issues that are confirmed as being in-line with the immediate product roadmap, and are reasonably well-scoped, so you can get started working on them without significant design-work.
 
-[**Fun-size issues**](https://github.com/Microsoft/nodejstools/labels/fun-size) are like the [candy](http://www.huffingtonpost.com/2014/10/15/candy-bars-fun-size-regular_n_5990210.html)! They consist of issues we've identified as being more approachable for those unfamiliar with the codebase or potentially less time-consuming, and are great for helping you ramp up.
+[**Fun-size issues**](https://github.com/Microsoft/nodejstools/labels/fun-size) are like the [candy](http://www.huffingtonpost.com/2014/10/15/candy-bars-fun-size-regular_n_5990210.html)! They consist of issues we've identified as being more approachable for those unfamiliar with the codebase or potentially less time-consuming, and are great for helping you ramp up or explore a new feature area.
 
 [**Unassigned issues**](https://github.com/Microsoft/nodejstools/issues?page=2&q=is%3Aopen+is%3Aissue+no%3Aassignee&utf8=%E2%9C%93) are generally things we are not actively working on, aren't in-line with the immediate product roadmap, or might require a bit more discussion/design before we begin working on them. If you are ever unsure, or are particularly passionate about an already-assigned issue, don't hesitate to reach out. 
 
