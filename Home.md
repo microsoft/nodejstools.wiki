@@ -1,8 +1,11 @@
 # Getting Started
 * [NTVS Installation](Installation)
-  * [Install Node.js and get started with NTVS](Install-Node.js-and-get-started-with-NTVS)
+* [Install Node.js and get started with NTVS](Install-Node.js-and-get-started-with-NTVS)
+* Tutorials and Walkthroughs
+    * [NTVS Overview video](https://www.youtube.com/watch?v=W_1_UqUDx2s)
+    * [Build a Node.js powered chatroom web app in NTVS with Rami Sayar](http://www.sitepoint.com/build-node-js-powered-chatroom-web-app-getting-started/)
 
-Overview video: https://www.youtube.com/watch?v=W_1_UqUDx2s
+See **"Features in-Depth"** below for more information on TypeScript support, running Grunt on build, deploying to Azure, and other NTVS features.
 
 # Contributing
 * [Contributing to NTVS](Contributing)
@@ -18,7 +21,7 @@ Overview video: https://www.youtube.com/watch?v=W_1_UqUDx2s
   * [io.js and ES6 Support](io.js-and-ES6-support)
 * [TypeScript](TypeScript)
 * [npm Integration](npm-Integration)
-* [Interactive Window](Interactive-Window-(REPL))
+* [Interactive Window (REPL)](Interactive-Window-(REPL))
 * [Profiling](Profiling)
 * [Azure Deployment](Azure-Deployment)
   * [Azure Website using Web Deploy](Publish-to-Azure-Website-using-Web-Deploy)
