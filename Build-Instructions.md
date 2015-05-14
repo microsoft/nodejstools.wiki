@@ -45,7 +45,7 @@ Note that you do not need both Microsoft Visual Studio 2010 and 2012. You'll nee
 <p>msysgit</p>
 </td>
 <td valign="top" width="481">
-<p><a href="http://code.google.com/p/msysgit/">http://code.google.com/p/msysgit/</a>&nbsp;(Git client)</p>
+<p><a href="http://msysgit.github.io/">http://msysgit.github.io/</a>&nbsp;(Git client)</p>
 </td>
 </tr>
 </tbody>
