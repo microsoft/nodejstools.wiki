@@ -29,7 +29,7 @@ Note that you do not all versions of Visual Studio. You'll need VS 2015 to build
 <p>Microsoft Visual Studio Community</p>
 </td>
 <td valign="top" width="481">
-<p>Downloadable <a href="https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx">here</a></p>
+<p>Download <a href="https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx">here</a></p>
 </td>
 </tr>
 <tr>
