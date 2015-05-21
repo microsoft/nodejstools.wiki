@@ -11,7 +11,8 @@ There are several ways you can work with npm in Node.js Tools for Visual Studio:
 5. [npm log in Output Window](#npm-log-in-output-window) - for viewing the output of npm commands in your Visual Studio session
 
 All of them will work together and synchronize with the project system. Let's take a look.
-[npm in NTVS Walkthrough](https://www.youtube.com/watch?v=SaOnGN6byeo)
+
+[**npm in NTVS Walkthrough Video >>**](https://www.youtube.com/watch?v=SaOnGN6byeo)
 
 ### npm in the command prompt
 
