@@ -56,7 +56,7 @@ Note that you do not all versions of Visual Studio. You'll need VS 2015 to build
 And just a few more steps...
 
 * You'll need to disable strong name verification for the Node.js Tools binaries. This can be done by merging the **Nodejs\Prerequisites\EnableSkipVerification.reg** file (or **Nodejs\Prerequisites\EnableSkipVerificationX86.reg**, depending on your own system).  This will install registry keys which disable strong name verification for the assemblies built by NTVS.  If you also want to use the installer you may need to stop and restart the Windows Installer service (from an elevated command prompt, type **net stop "Windows Installer"** and then **net start "Windows Installer"**).
-* Copy **Microsoft.NodejsTools.targets** from **Nodejs\Product\Nodejs** to **"C:\Program Files (x86)\MSBuild\Microsoft\VisualStudio\{VS VERSION}\Node.js Tools\"**
+* Copy **Microsoft.NodejsTools.targets** from **Nodejs\Product\Nodejs** to **"C:\Program Files (x86)\MSBuild\Microsoft\VisualStudio\\{VS VERSION}\Node.js Tools\"**
 * If you already have NTVS installed for all users then you will get an error while compiling. The solution is to uninstall NTVS, or to reinstall it for the current user only. To install for the current user, install from the command line using **msiexec /i NodejsToolsInstaller.msi ALLUSERS=""**
 * Our automated tests use a separately installed tool for controlling Visual Studio. These can be installed by running **Common\Prerequisites\VSTestHost.msi** for each version of Visual Studio. Additionally, be sure to update Visual Studio's test settings to point to **Build\default.{VS VERSION}Exp.testsettings**
 
