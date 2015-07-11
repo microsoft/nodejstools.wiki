@@ -96,7 +96,7 @@ at the Visual Studio Command Prompt.
 
 The simplest way to build the installer is to run the release script **Nodejs\Setup\BuildRelease.ps1** with PowerShell. This script updates the version to the current date, builds all flavors (Release, Debug) for each supported version of Visual Studio installed (currently VS 2015 and VS 2013), and archives the source code, binaries, symbols, and installers into an output directory.
 
-Note: powershell 3 is needed - otherwise powershell will complain about errors in BuildRelease.ps1. powershell 3 can be downloaded from here: http://www.microsoft.com/en-ie/download/details.aspx?id=34595
+Note: PowerShell 3 is needed - otherwise PowerShell will complain about errors in BuildRelease.ps1. PowerShell 3 can be downloaded here: http://www.microsoft.com/en-ie/download/details.aspx?id=34595
 
 ```
 powershell -ExecutionPolicy RemoteSigned .\BuildRelease.ps1 D:\NTVS_Out -skiptests
