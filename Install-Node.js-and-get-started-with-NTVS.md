@@ -12,6 +12,8 @@ Node.js is built for 32-bit and 64-bit architectures. NTVS supports both. Only o
 * Node.js (x86): [https://nodejs.org/dist/v0.12.7/x64/node-v0.12.7-x86.msi](https://nodejs.org/dist/v0.12.7/x64/node-v0.12.7-x86.msi)
 * Node.js (x64): [https://nodejs.org/dist/v0.12.7/x64/node-v0.12.7-x64.msi](https://nodejs.org/dist/v0.12.7/x64/node-v0.12.7-x64.msi)
 
+NTVS also supports io.js. See [our docs](io.js-and-ES6-support) for details on how to configure your project.
+
 Install Azure Tools
 -------------------
 NTVS gives you the ability to easily deploy your Node.js applications to Azure Websites or Cloud Services. For some of these deployment options, you'll need to install the Azure Tools for Visual Studio. The tools give additional functionality such as Server Explorer integration for your Azure resources, as well as emulator support for Cloud Services.
