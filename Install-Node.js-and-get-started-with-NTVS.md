@@ -1,6 +1,3 @@
-Install Node.js and get started with NTVS
-=========================================
-
 Thank you for installing Node.js Tools for Visual Studio (NTVS). Please follow these instructions to complete your installation.
 
 Install Node.js
