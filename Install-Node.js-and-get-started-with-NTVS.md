@@ -9,8 +9,8 @@ NTVS requires a Node.js interpreter to be installed. You can use a global instal
 
 Node.js is built for 32-bit and 64-bit architectures. NTVS supports both. Only one is required and the Node.js installer only supports one being installed at a time.  NTVS works with Node.js v0.10.20 or later.
 
-* Node.js (x86): [http://nodejs.org/dist/v0.10.33/node-v0.10.33-x86.msi](http://nodejs.org/dist/v0.10.33/node-v0.10.33-x86.msi)
-* Node.js (x64): [http://nodejs.org/dist/v0.10.33/x64/node-v0.10.33-x64.msi](http://nodejs.org/dist/v0.10.33/x64/node-v0.10.33-x64.msi)
+* Node.js (x86): [https://nodejs.org/dist/v0.12.7/x64/node-v0.12.7-x86.msi](https://nodejs.org/dist/v0.12.7/x64/node-v0.12.7-x86.msi)
+* Node.js (x64): [https://nodejs.org/dist/v0.12.7/x64/node-v0.12.7-x64.msi](https://nodejs.org/dist/v0.12.7/x64/node-v0.12.7-x64.msi)
 
 Install Azure Tools
 -------------------
