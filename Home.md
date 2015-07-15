@@ -64,6 +64,12 @@ See **"Features in-Depth"** below for more information on TypeScript support, ru
   * [Extensibility](Test-Framework-Extensibility)
 * **[Pre and Post Build Actions (running grunt on build)](Pre-and-Post-Build-Actions)**
 
+# Recommended Extensions
+* [Package IntelliSense](https://visualstudiogallery.msdn.microsoft.com/65748cdb-4087-497e-a394-2e3449c8e61e)
+* [Web Essentials](http://vswebessentials.com/) (includes jslint and jshint support)
+* [Task Runner Explorer](https://visualstudiogallery.msdn.microsoft.com/8e1b4368-4afb-467a-bc13-9650572db708) (for grunt and gulp)
+* [EditorConfig](https://visualstudiogallery.msdn.microsoft.com/c8bccfe2-650c-4b42-bc5c-845e21f96328)
+
 # Node.js on Windows Resources
   * [MAX_PATH workarounds](https://github.com/Microsoft/nodejstools/issues/69)
   * [iisnode](https://github.com/tjanczuk/iisnode/wiki) - hosting Node.js applications on Windows
