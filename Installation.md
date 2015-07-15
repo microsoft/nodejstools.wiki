@@ -30,4 +30,6 @@ Accept the license, click install, that's it!
 
 ![MSI](Images/InstallationMSI.png)
 
+3. Install Node.js and Get Started with NTVS
+---------------------------------------
 On completion, follow the link to [install Node.js and get started with NTVS](Install-Node.js-and-get-started-with-NTVS).
