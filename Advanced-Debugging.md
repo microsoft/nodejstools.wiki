@@ -153,6 +153,7 @@ node.exe --debug:5860 server.js
 
 Remote Debugging on Windows Azure
 ---------------------------------
+*Prerequisite: requires Windows 8+ because earlier versions of Windows do not support web sockets*
 
 NTVS has special support for remote debugging of code running on Windows Azure Web Sites. Unlike simple remote debugging, the target machine is not directly accessible over TCP in this scenario, but NTVS comes with a WebSocket proxy for the debugging protocol that exposes the debugger protocol via HTTP. When you create a new Windows Azure project, the proxy is fully configured for you in Web.Debug.config, and will be enabled on the web site if you publish your project in the "Debug" configuration by following ["these steps"](Publish-to-Azure-Website-using-Web-Deploy).
 
