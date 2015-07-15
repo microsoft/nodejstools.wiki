@@ -16,7 +16,17 @@ NTVS is a plug-in built on top of Visual Studio 2012, 2013, or 2015. NTVS suppor
 
 2. Install Node.js Tools for Visual Studio
 ---------------------------------------
-NTVS installs via msi and takes only a few minutes. Accept the license, click install, that's it!
+**Available Releases**
+* **[NTVS 1.1 Beta](https://nodejstools.codeplex.com/releases/view/614706)** includes support for Visual Studio 2012, 2013, and 2015 RC
+* **[NTVS 1.0](https://nodejstools.codeplex.com/releases/view/612573)** includes support for Visual Studio 2012 and 2013
+* **[Dev Builds](https://github.com/Microsoft/nodejstools/releases)** include the most recent changes and bugfixes (available for Visual Studio 2012, 2013, and 2015)
+* **[Older NTVS releases](https://nodejstools.codeplex.com/releases)** are also available.
+
+**Installation**
+
+NTVS installs via msi and takes only a few minutes. 
+
+Accept the license, click install, that's it!
 
 ![MSI](Images/InstallationMSI.png)
 
