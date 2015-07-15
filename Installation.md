@@ -1,6 +1,3 @@
-Installation
-============
-
 Welcome! Node.js Tools for Visual Studio, aka NTVS, is a free/OSS plug-in that turns Visual Studio into a Node.js IDE. It only takes a few steps to get setup so let's jump right into it.
 
 Install Visual Studio
