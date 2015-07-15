@@ -1,5 +1,6 @@
 ## Configuring your project to use io.js
-You can configure NTVS to use io.js instead of Node.js by right-clicking your project, and selecting Properties. From there you can change your node.exe path to point to io.js instead.
+You can configure NTVS to use io.js instead of Node.js by right-clicking your project, and selecting Properties. From there you can change your **node.exe path** to point to io.js instead.
+![image](https://cloud.githubusercontent.com/assets/762848/8691749/aecfb918-2a7b-11e5-8c40-dc4d5f0049d1.png)
 
 ## ES6 Support in the Editor
 We are working on it, but we currently support only a subset of ES6 features. This page will be updated soon with more complete documentation, but here are some of the highlights until then:
