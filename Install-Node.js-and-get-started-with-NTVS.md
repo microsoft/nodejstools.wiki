@@ -9,14 +9,14 @@ Node.js is built for 32-bit and 64-bit architectures. NTVS supports both. Only o
 * Node.js (x86): [https://nodejs.org/dist/v0.12.7/node-v0.12.7-x86.msi](https://nodejs.org/dist/v0.12.7/node-v0.12.7-x86.msi)
 * Node.js (x64): [https://nodejs.org/dist/v0.12.7/x64/node-v0.12.7-x64.msi](https://nodejs.org/dist/v0.12.7/x64/node-v0.12.7-x64.msi)
 
-NTVS also supports io.js. See [our docs](io.js-and-ES6-support) for details on how to configure your project.
+NTVS also supports io.js. See our docs for details on how to configure your project by [specifying a custom location of node.exe.](io.js-and-ES6-support)
 
 Install Azure Tools
 -------------------
 NTVS gives you the ability to easily deploy your Node.js applications to Azure Websites or Cloud Services. For some of these deployment options, you'll need to install the Azure Tools for Visual Studio. The tools give additional functionality such as Server Explorer integration for your Azure resources, as well as emulator support for Cloud Services.
 
 To install, via Web Platform Installer:
-
+* Azure Tools for VS 2015: [http://go.microsoft.com/fwlink/?LinkId=534216](http://go.microsoft.com/fwlink/?LinkId=534216)
 * Azure Tools for VS 2013: [http://go.microsoft.com/fwlink/p/?linkid=323510](http://go.microsoft.com/fwlink/p/?linkid=323510)
 * Azure Tools for VS 2012: [http://go.microsoft.com/fwlink/p/?linkid=323511](http://go.microsoft.com/fwlink/p/?linkid=323511)
 
@@ -67,3 +67,9 @@ The interactive window supports everything you can do in code including require(
 That's it!
 ----------
 You now have a Node.js IDE for Visual Studio. Please explore our [documentation](Home) to learn about using [Projects](Projects), and find out more about our features such as [debugging](Debugging), [profiling](Profiling), [IntelliSense](Editor), etc...
+
+Lastly, check out the many JavaScript and Node.js extensions available in the Visual Studio Gallery. Popular extensions include: 
+* [Package IntelliSense](https://visualstudiogallery.msdn.microsoft.com/65748cdb-4087-497e-a394-2e3449c8e61e)
+* [Web Essentials](http://vswebessentials.com/) (includes jslint and jshint support)
+* [Task Runner Explorer](https://visualstudiogallery.msdn.microsoft.com/8e1b4368-4afb-467a-bc13-9650572db708) (for grunt and gulp)
+* [EditorConfig](https://visualstudiogallery.msdn.microsoft.com/c8bccfe2-650c-4b42-bc5c-845e21f96328)
