@@ -38,11 +38,11 @@ See **"Features in-Depth"** below for more information on TypeScript support, ru
   * [Installation](TypeScript#typescript-installation)
   * [Working with TypeScript](TypeScript#using-typescript)
 * **[npm Integration](npm-Integration)**
-  * [```npm``` in the Command Prompt](npm#npm-in-the-command-prompt)
-  * [```.npm``` in the Node.js Interactive Window](npm#npm-in-the-nodejs-interactive-window)
-  * [npm install GUI](npm#browsinginstalling-new-npm-packages-in-the-gui)
-  * [Solution Explorer](npm#managing-installed-packages-in-solution-explorer)
-  * [npm log in Output Window](npm#npm-log-in-output-window)
+  * [```npm``` in the Command Prompt](npm-integration#npm-in-the-command-prompt)
+  * [```.npm``` in the Node.js Interactive Window](npm-Integration#npm-in-the-nodejs-interactive-window)
+  * [npm install GUI](npm-Integration#browsinginstalling-new-npm-packages-in-the-gui)
+  * [Solution Explorer](npm-Integration#managing-installed-packages-in-solution-explorer)
+  * [npm log in Output Window](npm-Integration#npm-log-in-output-window)
 * **[Interactive Window (REPL)](Interactive-Window-(REPL))**
   * [Getting started and opening the Interactive Window](Interactive-Window-(REPL))
   * [Editing and navigation](Interactive-Window-(REPL)#editing)
