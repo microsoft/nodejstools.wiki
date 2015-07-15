@@ -15,8 +15,15 @@ See **"Features in-Depth"** below for more information on TypeScript support, ru
 # Features In-Depth
 * **[IntelliSense and Editing](IntelliSense-and-Editing)**
 * **[Debugging](Debugging)**
+  * [Basic Debugging](Debugging#basic-debugging)
+    * [Breakpoints, call stacks, understanding your application state, and more](Debugging#basic-debugging)
+    * [Edit-and-Continue](Debugging#edit-and-continue)
+    * [Debugging Options](Debugging#debugging-options)
   * [Advanced Debugging](Advanced-Debugging)
-  * [Remote Debugging Linux](Remote-Debugging-Node.js-running-on-Linux)
+    * [Advanced Breakoints](Advanced-Debugging#advanced-breakpoints)
+    * [Remote Debugging (Windows, Linux, MacOS)](Advanced-Debugging#remote-debugging-windows-linux-macos)
+    * [Remote Debugging on Windows Azure](Advanced-Debugging#remote-debugging-on-windows-azure)
+    * [Remote Debugging Linux Walkthrough](Remote-Debugging-Node.js-running-on-Linux)
 * **[Projects](Projects)**
   * [Project System Overview](Projects#project-system-overview)
   * [Project Types](Projects#project-types)
