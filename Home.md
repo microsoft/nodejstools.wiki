@@ -57,7 +57,7 @@ See **"Features in-Depth"** below for more information on TypeScript support, ru
     * [Converting to an Azure project type](Publish-to-Azure-Website-using-Web-Deploy#converting-to-an-azure-project-type)
     * [File Watching](Publish-to-Azure-Website-using-Web-Deploy#file-watching)
     * [Known Issues](Publish-to-Azure-Website-using-Web-Deploy#known-issues)
-  * [Azure Website using Git](Publish-to-Azure-Website-using-Git)
+  * [Azure Website using Git Deploy](Publish-to-Azure-Website-using-Git)
   * [Azure Cloud Service - Web Role and Worker Role](Azure-Cloud-Service-Projects)
     * [Cloud Service overview and requirements](Azure-Cloud-Service-Projects#microsoft-azure-cloud-service-projects)
     * [Creating a Cloud Service project](Azure-Cloud-Service-Projects#microsoft-azure-cloud-service-projects)
