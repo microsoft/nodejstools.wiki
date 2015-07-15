@@ -5,15 +5,17 @@ Welcome! Node.js Tools for Visual Studio, aka NTVS, is a free/OSS plug-in that t
 
 Install Visual Studio
 ---------------------
-NTVS is a plug-in built on top of Visual Studio 2012 or 2013. NTVS supports the free Visual Studio Community 2013 and Visual Studio Express 2013 for Web, in addition to the full VS editions of 2012 and 2013 (Professional, Premium, Ultimate):
+NTVS is a plug-in built on top of Visual Studio 2012, 2013, or 2015. NTVS supports:
 
-* Visual Studio 2013: [http://www.microsoft.com/visualstudio/eng/downloads#d-2013-editions](http://www.microsoft.com/visualstudio/eng/downloads#d-2013-editions)
-* Visual Studio 2012: [http://www.microsoft.com/en-us/download/details.aspx?id=30678](http://www.microsoft.com/en-us/download/details.aspx?id=30678)
+* **FREE editions of Visual Studio**
+  * [**Visual Studio 2013 Community [RECOMMENDED]**](http://go.microsoft.com/fwlink/?LinkId=517284)
+  * [Visual Studio 2015 Community](http://go.microsoft.com/?linkid=9877445&clcid=0x409) (requires NTVS 1.1 Beta, or higher)
+  * Visual Studio 2013 Express for Web + Update 4
 
-After installing Visual Studio, we highly recommend installing the latest update. This is **required** for Visual Studio Express 2013 for Web. Note that some of the downloads linked above may already have the latest update integrated.
-
-* Visual Studio 2013 Update 4: [http://www.microsoft.com/en-us/download/details.aspx?id=44921](http://www.microsoft.com/en-us/download/details.aspx?id=44921)
-* Visual Studio 2012 Update 4: [http://www.microsoft.com/en-us/download/details.aspx?id=39305](http://www.microsoft.com/en-us/download/details.aspx?id=39305)
+* **Visual Studio Pro, Premium, and Ultimate**
+  * Visual Studio 2015 (requires NTVS 1.1 Beta, or higher)
+  * Visual Studio 2013 + Update 4
+  * Visual Studio 2012 + Update 4
 
 Install Node.js Tools for Visual Studio
 ---------------------------------------
