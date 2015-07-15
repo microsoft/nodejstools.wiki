@@ -1,8 +1,8 @@
 Projects
 ========
 
---(
-
+Project System Overview
+------
 >>![Solution Explorer](Images/SolutionExplorer.png)
 
 Node.js Tools allows you to create projects using the Visual Studio project system. Project files (.njsproj) reference all the source and content files associated with your project, showing them all in the Solution Explorer window and enabling NTVS to most efficiently work with your files.
