@@ -1,6 +1,7 @@
 Publish to Microsoft Azure Website using Web Deploy
 ====================================================
-
+Using the Publish command to deploy your app
+--------------------
 This section describes how to use the **Publish** command to deploy your Node.js project to an Azure Website.
 
 To use this functionality, make sure to create an Azure project. Azure project templates have additional functionality for deploying to Azure. There is a web.config file which configures Node.js for running under IIS Node.
