@@ -92,6 +92,8 @@ There is a property in the .njsproj file that can be used to ignore directories.
 </PropertyGroup>
 ```
 
+Note that all filepaths containing the specified string will be ignored. So if you specify ```dir_not_included```, every filepath containing ```dir_not_included``` will be ignored (including subdirectories).
+
 This property takes precedence over other settings. This includes whether you included the file in your project or not. If you specify a directory here as ignore it will not be analysed.
 
 Linked Files
