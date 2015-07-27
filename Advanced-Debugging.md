@@ -147,7 +147,7 @@ To attach to such a locally running Node.exe process, follow the attach instruct
 Note: It is possible to run Node.exe with a non-default local debugger port. This is accomplished by providing the desired port with the '--debug' command line argument:
 
 ```
-node.exe --debug:5860 server.js
+node.exe --debug=5860 server.js
 ```
 
 
