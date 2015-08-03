@@ -29,15 +29,8 @@ Note that you do not all versions of Visual Studio. You'll need VS 2015 to build
 <p>Microsoft Visual Studio Community</p>
 </td>
 <td valign="top" width="481">
-<p>Download <a href="https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx">here</a></p>
-</td>
-</tr>
-<tr>
-<td valign="top" width="145">
-<p>Microsoft Visual Studio 2015 SDK</p>
-</td>
-<td valign="top" width="481">
-<p>Download <a href="https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx">here</a></p>
+<p>Download <a href="https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx">here</a>. </p>
+<p>Include the option feature, Visual Studio Extensibility Tools, during installation. you can find them under Features / Common Tools / Visual Studio Extensibility Tools.</p>
 </td>
 </tr>
 <!-- They don't need a git client to build 
