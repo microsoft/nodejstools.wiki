@@ -15,6 +15,14 @@ By default NTVS will only display completions for Node.js-land JavaScript, not f
   * **Compile** for Node.js-land completions
 3. Close and re-open the editor tab associated with the file if it was already open
 
+Now this whole process can be a little burdensome if you're working with a bunch of files, so in an effort to make this feature more discoverable and easier to use, we've introduced an explicit node/browser label on folders containing javascript files. Additionally, you can right click on any directory, and select **Set as Content (browser code)** or **Set as Compile (Node.js code)** to toggle between modes.
+
+![image](https://cloud.githubusercontent.com/assets/762848/8736352/993ad70c-2bcc-11e5-9af8-545e2ff01925.png)
+
+And of course, if you want to turn the labels off once you've configured your project, there's an option to do so in:
+
+**Options > Node.js Tools > Show labels denoting browser and Node.js code in Solution Explorer**
+
 ### Customizing Browser and Node.js Editing/Formatting Options
 Node.js-land code and Browser-land code use different formatting options.
 * **Browser-land** options are available in **_Tools -> Options -> Text Editor ->_ JavaScript**
