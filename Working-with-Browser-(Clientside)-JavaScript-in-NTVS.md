@@ -28,5 +28,7 @@ Node.js-land code and Browser-land code use different formatting options.
 * **Browser-land** options are available in **_Tools -> Options -> Text Editor ->_ JavaScript**
 * **Node.js-land** options are avaialble in **_Tools -> Options -> Text Editor ->_ Node.js**
 
+*But why?! Why are they in different places?* [Here be dragons :smiley:](https://github.com/Microsoft/nodejstools/issues/344#issuecomment-126981409)
+
 ## Debugging
 NTVS is designed to debug Node.js code only. For client-side code debugging, you can use your browser F12 debug tools You can also use the built-in Visual Studio JavaScript debugger that works with Internet Explorer. Unlike ASP.NET projects, we don't have automatic attach to IE when launching a web project (this is [feature request](https://nodejstools.codeplex.com/workitem/547)). But you can still do Debug -> Attach to Process, select iexplore.exe, and make sure that you're using the Script code type, to get the same effect.
