@@ -52,7 +52,7 @@ And just a few more steps...
 * Copy **Microsoft.NodejsTools.targets** from **Nodejs\Product\Nodejs** to **"C:\Program Files (x86)\MSBuild\Microsoft\VisualStudio\\{VS VERSION}\Node.js Tools\"**
 * If you already have NTVS installed for all users then you will get an error while compiling. The solution is to uninstall NTVS, or to reinstall it for the current user only. To install for the current user, install from the command line using **msiexec /i NodejsToolsInstaller.msi ALLUSERS=""**
 * Our automated tests use a separately installed tool for controlling Visual Studio. These can be installed by running **Common\Tests\Prerequisites\VSTestHost.msi** for each version of Visual Studio. Additionally, be sure to update Visual Studio's test settings to point to **Build\default.{VS VERSION}Exp.testsettings**
-*Set the Test Settings File to default.14.0Exp.testsettings. To do so, click on the Test Menu, then select "Test Settings" and then "Select Test Setting File". Go to **nodejstools\Build\** and select **default.14.0Exp.testsettings**.
+
 
 ## Building with Visual Studio
 
