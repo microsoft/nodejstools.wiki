@@ -13,7 +13,7 @@ After selecting this option you'll need to close and reopen any JavaScript files
 
 A list of ES6 features that are supported by TypeScript 1.6 can be found on the [TypeScript roadmap](https://github.com/Microsoft/TypeScript/wiki/Roadmap).
 
-## Better intellisense though TypeScript type definitions 
+## Better intellisense through TypeScript type definitions 
 Our new “ES6 IntelliSense Preview” JavaScript editing experience can take advantage of TypeScript definition files to provide better IntelliSense for the most popular Node.js frameworks, such as Commander, Express, jQuery and Knockout. When using an external JavaScript library, or new host API, you'll want to reference a definition file (.d.ts) to describe the shape of that library. [Definitely Typed](http://github.com/borisyankov/DefinitelyTyped) is a convenient repository on GitHub that has a number of definition files for some of the most popular JavaScript libraries, including one for Node.js. Find out more about [using existing definition files](https://msdn.microsoft.com/en-us/magazine/JJ883955.aspx) or [writing your own.](https://typescript.codeplex.com/wikipage?title=Writing%20Definition%20%28.d.ts%29%20Files&referringTitle=Documentation)
 
 ## Send Feedback
