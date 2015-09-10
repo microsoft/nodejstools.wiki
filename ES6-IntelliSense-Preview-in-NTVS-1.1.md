@@ -12,7 +12,7 @@ To preview this new experience select the “ES6 IntelliSense Preview” option*
 
 ![image](https://cloud.githubusercontent.com/assets/762848/9669551/d5d5cadc-523c-11e5-8872-138603da0454.png)
 
-### Step 3: Close and reopen any currently edited JavaScript files
+### Step 3: Close any open JavaScript files
 After selecting this option you'll need to close and reopen any JavaScript files that were being edited before it will take effect.
 
 ## How it works
