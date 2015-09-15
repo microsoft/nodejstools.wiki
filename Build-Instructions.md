@@ -61,7 +61,7 @@ Building in Visual Studio may produce a number of warnings related to potentiall
 
 ## Building with MSBuild
 
-NTVS can be built from the Visual Studio Command Prompt by typing
+NTVS can be built from the [Visual Studio Command Prompt](https://msdn.microsoft.com/en-us/library/ms229859(v=vs.110).aspx) by typing
 
 ```
 msbuild NodejsTools.sln
