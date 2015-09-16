@@ -4,7 +4,7 @@ NTVS is in the process of combining forces with the JavaScript and TypeScript te
 
 ## Enabling the ES6 IntelliSense Preview
 ### Step 1: Install TypeScript 1.6 Beta
-This option will only be enabled if TypeScript 1.6 is installed for VS 2013 or VS 2015, [currently available for download.](http://blogs.msdn.com/b/typescript/archive/2015/09/02/announcing-typescript-1-6-beta-react-jsx-better-error-checking-and-more.aspx)
+This option will only be enabled if TypeScript 1.6 is installed for VS 2013 or VS 2015, [currently available for download.](http://www.typescriptlang.org)
 
 ### Step 2: Select the "ES6 IntelliSense Preview" Option
 To preview this new experience select the “ES6 IntelliSense Preview” option* found in Visual Studio under:
