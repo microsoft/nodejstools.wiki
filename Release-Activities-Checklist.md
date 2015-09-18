@@ -28,7 +28,7 @@ You can also [build NTVS](https://github.com/microsoft/nodejstools/wiki/Build-In
   * visualstudio.com page
 - [ ] Kick off a signed build with the appropriate name. See [Creating A Signed Build](Creating-A-Signed-Build) instructions for more details.
 - [ ] Update the matrix and execute a manual test pass [Manual Test Matrix](Manual-Test-Matrix)
-- [ ] Investigate any unit test failures and make sure they are not due to unit test failures
+- [ ] Investigate any unit test failures and make sure they are not critical
 - [ ] Set up bug bashes over the couple weeks prior so that we can make sure to keep a pulse on quality, and push the release back as necessary.
 - [ ] Update documentation, videos, etc. (most important for RTM releases and any new features)
 - [ ] Release Notes:
