@@ -12,6 +12,7 @@ See **"Features in-Depth"** below for more information on TypeScript support, ru
 * [Contributing to NTVS](Contributing)
 * [Build Instructions for NTVS](Build-Instructions)
 * [Manual Test Matrix](Manual-Test-Matrix)
+* [Microsoft Internal Contributor Docs](Microsoft-Internal-Contributor-Docs)
 
 # Features In-Depth
 * **[IntelliSense and Editing](IntelliSense-and-Editing)**
