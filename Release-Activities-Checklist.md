@@ -37,6 +37,14 @@ You can also [build NTVS](https://github.com/microsoft/nodejstools/wiki/Build-In
   * change the links to the binary locations to point to new aka.ms links - these links should point to the msi binary locations, not redirect to the VS gallery page.
   * Write a little about each feature in the release - this should be enough information to get people started with any new features. If we find that the description is getting long, then create full fledged docs for it. Think of this as part download page, part blog post, part docs (because let's be honest, we probably didn't get the chance to write those up yet :wink:)
   * update contributors section and known issues section with relevant info
+  * update other fields. e.g.
+    * alpha, beta, rc
+      * name: `NTVS 1.1 RC2`
+      * tag: `v1.1.RC2`
+      * mark as: `pre-release`
+    * rtm
+      * name: `NTVS 1.1`
+      * tag: `v1.1`
   * save as a draft and email ntvscore for feedback 
 - [ ] Upload binaries to VS Gallery
 - [ ] Verify all the download links are working and flip the switch on the release notes page
