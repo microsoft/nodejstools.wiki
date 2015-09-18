@@ -1,7 +1,7 @@
 # Creating a Signed Build
 **[MICROSOFT INTERNAL ONLY]** These instructions kick off the build for all versions of Visual Studio installed on the machine and use the ```-release``` flag to send them for signing on our signing servers. We currently build for Visual Studio 2012, 2013, and 2015. 
 
-1. Log into the build machine (ask Sara or Bill for machine name and credentials)
+1. Log into the build machine (ask Sara or Bill for machine name and permissions)
   * Our build machines have been configured and approved for use with codesigning.
   * If you're using our MicroBuild servers (which do our nightly builds), the bits will be available at: ```\\cpvsbuild\drops\nodejstools\NTVS_Out```. Otherwise you should specify an ```-outdir``` in the next step
 2. From the PowerShell prompt that is open (or open a new one)
