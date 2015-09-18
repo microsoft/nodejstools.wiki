@@ -22,13 +22,13 @@
   6. English VS on German Windows
   7. German VS on English Windows
 4. TypeScript extension [optional, but required for TypeScript-based projects]:
-  1. Visual Studio 2015: https://visualstudiogallery.msdn.microsoft.com/3e5ba71c-abea-4d00-b81b-a62de3ad3d53 
-  2. Visual Studio 2013: https://visualstudiogallery.msdn.microsoft.com/107f89a0-a542-4264-b0a9-eb91037cf7af 
+  1. Visual Studio 2015: http://download.microsoft.com/download/6/D/8/6D8381B0-03C1-4BD2-AE65-30FF0A4C62DA/TS1.6.2-D14OOB.23313.00/TypeScript_Full.exe
+  2. Visual Studio 2013: http://download.microsoft.com/download/4/4/3/443F86B7-A89F-48E6-AC96-0AAC2A910A29/TS1.6.2-VUOOB.40914.00/TypeScript_Dev12.exe 
   3. Visual Studio 2012: https://visualstudiogallery.msdn.microsoft.com/ac357f1e-9847-46ac-a4cf-520325beaec1
 5. Node.js Tools for Visual Studio (NTVS)  
-  1. Visual Studio 2015: https://github.com/Microsoft/nodejstools/releases/download/v1.1.Dev-7.15.2015/NTVS.Dev.2015-07-15.VS.2015.msi 
-  2. Visual Studio 2013: https://github.com/Microsoft/nodejstools/releases/download/v1.1.Dev-7.15.2015/NTVS.Dev.2015-07-15.VS.2013.msi 
-  3. Visual Studio 2012: https://github.com/Microsoft/nodejstools/releases/download/v1.1.Dev-7.15.2015/NTVS.Dev.2015-07-15.VS.2012.msi 
+  1. Visual Studio 2015: https://github.com/Microsoft/nodejstools/releases/download/v1.1.Dev-9.17.2015/NTVS.Dev.2015-09-17.VS.2015.msi 
+  2. Visual Studio 2013: https://github.com/Microsoft/nodejstools/releases/download/v1.1.Dev-9.17.2015/NTVS.Dev.2015-09-17.VS.2013.msi 
+  3. Visual Studio 2012: https://github.com/Microsoft/nodejstools/releases/download/v1.1.Dev-9.17.2015/NTVS.Dev.2015-09-17.VS.2012.msi 
 6. Install Node.js (test all versions) 
   1. Node.js v4.1.0 x86: https://nodejs.org/dist/latest/node-v4.1.0-x86.msi
   2. Node.js v4.1.0 x64: https://nodejs.org/dist/latest/node-v4.1.0-x64.msi
