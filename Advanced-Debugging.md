@@ -193,7 +193,7 @@ It is also possible to attach to a Windows Azure web site directly from the Atta
 
 ![Determining the debugger endpoint in an Azure Web project](Images/DebuggingAdvancedAzureProxyPath.png)
 
-That path is relative to your web site root. For example, given a web site at **http://ntvsdemo.azurewebsites.net**, and the path as specified on the screenshot above, the proxy is at http://ntvsdemo.azurewebsites.net/**ntvs-debug-proxy/8452c2af-4460-4d28-a35d-f2f516d98d62**. You can open that URL in the browser to verify that the debugging proxy is up and running, which will also provide further instructions on attaching:
+That path is relative to your web site root. For example, given a web site at **http://ntvsdemo.azurewebsites.net**, and the path as specified on the screenshot above, the proxy is at http://ntvsdemo.azurewebsites.net/ntvs-debug-proxy/8452c2af-4460-4d28-a35d-f2f516d98d62. You can open that URL in the browser to verify that the debugging proxy is up and running, which will also provide further instructions on attaching:
 
 ![Azure remote debugging proxy information page](Images/DebuggingAdvancedAzureProxyInfoPage.png)
 
