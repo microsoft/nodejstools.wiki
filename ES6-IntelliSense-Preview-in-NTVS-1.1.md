@@ -3,7 +3,7 @@ You’ve been asking for ES6 support in Node.js tools for Visual Studio and we�
 NTVS is in the process of combining forces with the JavaScript and TypeScript teams to reduce duplication of effort and provide a more consistent editing experience throughout Visual Studio. In particular, we are experimenting with replacing our current JavaScript editor, a [homegrown Node.js static analysis engine](https://github.com/Microsoft/nodejstools/issues/344#issuecomment-126981409), with a new JavaScript editing experience powered by TypeScript. In this way we can take advantage of TypeScript’s robust ES6 language support as well as other exciting features that are coming down the pipeline.
 
 ## Enabling the ES6 IntelliSense Preview
-### Step 1: Install TypeScript 1.6 Beta
+### Step 1: Install TypeScript 1.6
 This option will only be enabled if TypeScript 1.6 is installed for VS 2013 or VS 2015, [currently available for download.](http://www.typescriptlang.org)
 
 ### Step 2: Select the "ES6 IntelliSense Preview" Option
