@@ -107,8 +107,22 @@ The "Output" link can be clicked to display the text that was printed to the con
 
 ![Test Output](Images/UnitTestsRunFailedOutput.png)
 
+Configuring Mocha For VS
+========================
+Note: If a config file is not provided, Mocha will run with a sensible set of defaults.
+
+We've added the ability to configure your mocha options by adding a config file to the project located at $(ProjectDirectory)\test\mocha.json. Adding the mocha.json file will result in the mocha tests running with the options specified. An example of a valid mocha.json file is:
+
+  {
+      "ui": "tdd",
+      "timeout": 300000,
+      "reporter": "xunit"
+  }
+
+If you're used to running Mocha on the command line you'll notice we aren't using mocha.opts.
+Although this means a little extra setup if you don't want to use the set NTVS defaults, it means you can retain your existing command line options and independently tailor your Visual Studio test settings to your needs.
+
 Test Framework Extensibility
 ============================
 
 NTVS can be extended to support additional test frameworks by implementing the discovery and execution logic.  See [Test Framework Extensibility](Test-Framework-Extensibility) for details.
-
