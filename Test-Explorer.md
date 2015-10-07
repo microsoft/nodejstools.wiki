@@ -122,6 +122,8 @@ We've added the ability to configure your mocha options by adding a config file 
 If you're used to running Mocha on the command line you'll notice we aren't using mocha.opts.
 Although this means a little extra setup if you don't want to use the set NTVS defaults, it means you can retain your existing command line options and independently tailor your Visual Studio test settings to your needs.
 
+For further general guidance on Mocha configuration and usage, see https://mochajs.org/
+
 Test Framework Extensibility
 ============================
 
