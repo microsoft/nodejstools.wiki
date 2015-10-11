@@ -5,7 +5,7 @@
     * [NTVS Overview video](https://www.youtube.com/watch?v=W_1_UqUDx2s) - fast-paced overview of NTVS with @DinoViehland (outdated, but still good)
     * [Node.js and NTVS Walkthrough (Channel 9)](https://channel9.msdn.com/Blogs/Seth-Juarez/Nodejs-Tools-for-Visual-Studio) - discussion and walkthrough of Node.js/NTVS with @mousetraps
     * [Tutorial: Build a Node.js powered chatroom web app in NTVS with Rami Sayar](http://www.sitepoint.com/build-node-js-powered-chatroom-web-app-getting-started/)
-* [FAQ]
+* [FAQ](FAQ)
 
 See **"Features in-Depth"** below for more information on TypeScript support, running Grunt on build, deploying to Azure, and other NTVS features.
 
