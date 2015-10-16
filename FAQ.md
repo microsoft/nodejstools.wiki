@@ -9,6 +9,9 @@
 
   <dt>What dependencies does using nodejstools introduce to my code?</dt>
   <dd>Almost none. Apart from the usual Visual Studio solution and project files, which you'll probably want to add to version control, other files are generated when required. In fact, the <em>import existing code</em> option means the solution and project files can also be generated on demand. Otherwise, nodejstool simply uses your existing files and command line tools.</dd>
+
+  <dt>Why are the my editor settings such as use spaces for tabs not being followed?</dt>
+  <dd>nodejs has it's own setting in the editor language options and does not use the javascript settings.</dd>
 </dl>
 
 
