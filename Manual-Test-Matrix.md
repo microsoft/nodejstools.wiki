@@ -3,7 +3,7 @@
   2. Windows 8.1
   3. Windows 10
 2. Install Visual Studio, select custom settings, and make sure the Web Tools component is checked during the install.
-  1. Visual Studio 2015
+  1. Visual Studio 2015 + latest updates
     1. Community
     2. Enterprise (and Pro)
     3. Express for Web
@@ -30,8 +30,8 @@
   2. Visual Studio 2013: https://github.com/Microsoft/nodejstools/releases/download/v1.1.Dev-9.17.2015/NTVS.Dev.2015-09-17.VS.2013.msi 
   3. Visual Studio 2012: https://github.com/Microsoft/nodejstools/releases/download/v1.1.Dev-9.17.2015/NTVS.Dev.2015-09-17.VS.2012.msi 
 6. Install Node.js (test all versions) 
-  1. Node.js v4.1.0 x86: https://nodejs.org/dist/latest/node-v4.1.0-x86.msi
-  2. Node.js v4.1.0 x64: https://nodejs.org/dist/latest/node-v4.1.0-x64.msi
+  1. Node.js v4.2.2 x86: https://nodejs.org/dist/v4.2.2/node-v4.2.2-x86.msi
+  2. Node.js v4.2.2 x64: https://nodejs.org/dist/v4.2.2/node-v4.2.2-x64.msi
   3. Node.js v0.12.7 x86: https://nodejs.org/dist/v0.12.7/node-v0.12.7-x86.msi 
   4. Node.js v0.12.7 x64: https://nodejs.org/dist/v0.12.7/x64/node-v0.12.7-x64.msi 
   5. Node.js v0.10.33 x86: https://nodejs.org/dist/v0.10.33/node-v0.10.33-x86.msi 
