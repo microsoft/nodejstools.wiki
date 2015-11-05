@@ -36,8 +36,6 @@
   * Node.js v4.2.2 x64: https://nodejs.org/dist/v4.2.2/node-v4.2.2-x64.msi
   * Node.js v0.12.7 x86: https://nodejs.org/dist/v0.12.7/node-v0.12.7-x86.msi 
   * Node.js v0.12.7 x64: https://nodejs.org/dist/v0.12.7/x64/node-v0.12.7-x64.msi 
-  * Node.js v0.10.33 x86: https://nodejs.org/dist/v0.10.33/node-v0.10.33-x86.msi 
-  * Node.js v0.10.33 x64: https://nodejs.org/dist/v0.10.33/x64/node-v0.10.33-x64.msi 
 7. Install Azure Tools [optional, but required for web publishing support]
   1. Azure Tools for VS 2015: http://go.microsoft.com/fwlink/?LinkId=534216 
   2. Azure Tools for VS 2013: http://go.microsoft.com/fwlink/p/?linkid=323510 
