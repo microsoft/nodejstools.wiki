@@ -30,12 +30,14 @@
   2. Visual Studio 2013: https://github.com/Microsoft/nodejstools/releases/download/v1.1.Dev-9.17.2015/NTVS.Dev.2015-09-17.VS.2013.msi 
   3. Visual Studio 2012: https://github.com/Microsoft/nodejstools/releases/download/v1.1.Dev-9.17.2015/NTVS.Dev.2015-09-17.VS.2012.msi 
 6. Install Node.js (test all versions) 
-  1. Node.js v4.2.2 x86: https://nodejs.org/dist/v4.2.2/node-v4.2.2-x86.msi
-  2. Node.js v4.2.2 x64: https://nodejs.org/dist/v4.2.2/node-v4.2.2-x64.msi
-  3. Node.js v0.12.7 x86: https://nodejs.org/dist/v0.12.7/node-v0.12.7-x86.msi 
-  4. Node.js v0.12.7 x64: https://nodejs.org/dist/v0.12.7/x64/node-v0.12.7-x64.msi 
-  5. Node.js v0.10.33 x86: https://nodejs.org/dist/v0.10.33/node-v0.10.33-x86.msi 
-  6. Node.js v0.10.33 x64: https://nodejs.org/dist/v0.10.33/x64/node-v0.10.33-x64.msi 
+  * Node.js v5.0.0 x86: https://nodejs.org/dist/v5.0.0/node-v5.0.0-x86.msi
+  * Node.js v5.0.0 x64: https://nodejs.org/dist/v5.0.0/node-v5.0.0-x64.msi
+  * Node.js v4.2.2 x86: https://nodejs.org/dist/v4.2.2/node-v4.2.2-x86.msi
+  * Node.js v4.2.2 x64: https://nodejs.org/dist/v4.2.2/node-v4.2.2-x64.msi
+  * Node.js v0.12.7 x86: https://nodejs.org/dist/v0.12.7/node-v0.12.7-x86.msi 
+  * Node.js v0.12.7 x64: https://nodejs.org/dist/v0.12.7/x64/node-v0.12.7-x64.msi 
+  * Node.js v0.10.33 x86: https://nodejs.org/dist/v0.10.33/node-v0.10.33-x86.msi 
+  * Node.js v0.10.33 x64: https://nodejs.org/dist/v0.10.33/x64/node-v0.10.33-x64.msi 
 7. Install Azure Tools [optional, but required for web publishing support]
   1. Azure Tools for VS 2015: http://go.microsoft.com/fwlink/?LinkId=534216 
   2. Azure Tools for VS 2013: http://go.microsoft.com/fwlink/p/?linkid=323510 
