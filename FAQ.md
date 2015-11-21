@@ -12,6 +12,9 @@
 
   <dt>Why are the my editor settings such as use spaces for tabs not being followed?</dt>
   <dd>nodejs has it's own setting in the editor language options and does not use the javascript settings.</dd>
+
+  <dt>What `.gitignore` file should I use?</dt>
+  <dd>You can use this <a href="https://github.com/github/gitignore/blob/master/VisualStudio.gitignore">VisualStudio</a> file that will cause git to ignore `node_modules` and nodejstools temporary files. You might also like to append this <a href="https://github.com/github/gitignore/blob/master/Node.gitignore">node.js</a> file as well.
 </dl>
 
 
