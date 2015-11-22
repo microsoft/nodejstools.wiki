@@ -14,7 +14,7 @@
   <dd>Almost none. Apart from the usual Visual Studio solution and project files, which you'll probably want to add to version control, other files are generated when required. In fact, the <em>import existing code</em> option means the solution and project files can also be generated on demand. Otherwise, nodejstool simply uses your existing files and command line tools.</dd>
 
   <dt>Why are the my editor settings such as use spaces for tabs not being followed?</dt>
-  <dd>nodejs has it's own setting in the editor language options and does not use the javascript settings. Settings defined with the [EditorConfig extension](https://visualstudiogallery.msdn.microsoft.com/c8bccfe2-650c-4b42-bc5c-845e21f96328) will be applied.</dd>
+  <dd>nodejs has it's own setting in the editor language options and does not use the javascript settings. Settings defined with the <a href="https://visualstudiogallery.msdn.microsoft.com/c8bccfe2-650c-4b42-bc5c-845e21f96328">EditorConfig extension</a> will be applied.</dd>
 
   <dt>What `.gitignore` file should I use?</dt>
   <dd>You can use this <a href="https://github.com/github/gitignore/blob/master/VisualStudio.gitignore">VisualStudio</a> file that will cause git to ignore `node_modules` and nodejstools temporary files. You might also like to include this <a href="https://github.com/github/gitignore/blob/master/Node.gitignore">node.js</a> file as well.
