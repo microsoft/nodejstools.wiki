@@ -1,6 +1,9 @@
 # FAQ
 
 <dl>
+  <dt>Why am I getting errors when running my node project in VS that do not occur when running from the command line?</dt>
+  <dd>It is possible that nodejstools is using a different copy/version of node.js to the command line. Check the project properties "node.exe path" and modify if necessary. For example nodejstools may default to "C:\Program Files (x86)\nodejs\node.exe" when you have installed a 64 bit version in "C:\Program Files\nodejs\node.exe".</dd>
+
   <dt>How does Nodejstools depend on Nodejs and npm versions?</dt>
   <dd>For basic editing node and npm do not need to be installed. You will be warned if you use a feature requiring either and they cannot be found (they are searched for in project settings and then the environment) Otherwise, intellisense does not depend on node version but only installed modules can be analysed. The latest versions of node have been tested for breaking changes as described in the <a href="https://github.com/Microsoft/nodejstools/wiki/Manual-Test-Matrix">manual test matrix</a>.</dd>
 
