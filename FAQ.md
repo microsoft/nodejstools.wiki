@@ -22,7 +22,7 @@
   <dd>Yes. Use a node version manager such as <a href="https://github.com/coreybutler/nvm-windows">nvm-windows</a>. You can also specify the node location in the project settings.</dd>
 
   <dt>What dependencies does using nodejstools introduce to my code?</dt>
-  <dd>Almost none. Apart from the usual Visual Studio solution and project files, which you'll probably want to add to version control, other files are generated when required. In fact, the <em>import existing code</em> option means the solution and project files can also be generated on demand. Thus, VisualStudio + nodejstool can simply use your existing files and command line workflow. Alternatively, various to VisualStudio extensions can be used to add workflow functionality such as linting.</dd>
+  <dd>Almost none. Apart from the usual Visual Studio solution and project files, which you'll probably want to add to version control, other files are generated when required. In fact, the <em>import existing code</em> option means the solution and project files can also be generated on demand. Thus, VisualStudio + nodejstool can simply use your existing files and command line workflow. Alternatively, various VisualStudio extensions can be used to add workflow functionality such as linting.</dd>
 
   <dt>What `.gitignore` file should I use?</dt>
   <dd>You can use this <a href="https://github.com/github/gitignore/blob/master/VisualStudio.gitignore">VisualStudio</a> file that will cause git to ignore `node_modules` and nodejstools temporary files. You might also like to include this <a href="https://github.com/github/gitignore/blob/master/Node.gitignore">node.js</a> file as well.
