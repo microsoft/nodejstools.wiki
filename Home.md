@@ -80,6 +80,7 @@ See **"Features in-Depth"** below for more information on TypeScript support, ru
 * [Web Essentials](http://vswebessentials.com/) (includes jslint and jshint support)
 * [Task Runner Explorer](https://visualstudiogallery.msdn.microsoft.com/8e1b4368-4afb-467a-bc13-9650572db708) (for grunt and gulp)
 * [EditorConfig](https://visualstudiogallery.msdn.microsoft.com/c8bccfe2-650c-4b42-bc5c-845e21f96328)
+* [Minimal Visual Studio settings](https://github.com/mousetraps/minimal-vs-settings) - a set of extensions and settings to make VS feel more minimal.
 
 # Node.js on Windows Resources
   * [MAX_PATH workarounds](https://github.com/Microsoft/nodejstools/issues/69)
