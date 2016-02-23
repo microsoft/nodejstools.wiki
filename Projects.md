@@ -1,6 +1,3 @@
-Projects
-========
-
 Project System Overview
 ------
 >>![Solution Explorer](Images/SolutionExplorer.png)
@@ -12,10 +9,9 @@ Like all Visual Studio languages, Node.js project files are referenced from a so
 By default, Node.js Tools shows all files. This means that files in the directory of the project are shown regardless of being in the .njsproj project file. They are shown as 'greyed out' but can be edited from within Node.js Tools. If you wish to add the item to the project, right click on the item in Solution Explorer and select 'Include in Project'.
 
 Projects include a startup file, which will run when you start with debugging (F5) or execute with you run without (Shift-F5). This file is bolded in Solution Explorer. You can change the startup file by right-clicking and selecting "Set as Startup File" on the file you want to start with.
+
 ### Creating a project
 To create a new Node.js project you use the normal File->New Project command from Visual Studio. The Node.js project types are listed under the "JavaScript" and "TypeScript" language which will either be under "Installed Templates" or "Installed Templates\Other Languages" depending upon your settings.
-
---)
 
 Project Types
 -------------
