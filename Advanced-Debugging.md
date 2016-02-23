@@ -1,6 +1,3 @@
-﻿Advanced Debugging
-==================
-
 Node.js Tools for Visual Studio (NTVS) include advanced debugging features for debugging Node.js applications, like advanced breakpoints, and remote debugging of Node.js processes running on any OS (Windows, Linux, MacOS), or hosted on Windows Azure.
 
 ![Overview](Images/DebuggingAdvancedOverview.png)
@@ -10,7 +7,7 @@ This section details the NTVS advanced debugging features.  It assumes you alrea
 Advanced breakpoints
 --------------------
 
-NTVS supports advanced Visual Studio breakpoints, including conditional breakpoints,  "Hit Count" breakpoints and "When Hit" breakpoints.. Together, these allow you to both attach predicates to your breakpoints and perform logging when they are hit.
+NTVS supports advanced Visual Studio breakpoints, including conditional breakpoints,  "Hit Count" breakpoints and "When Hit" breakpoints. Together, these allow you to both attach predicates to your breakpoints and perform logging when they are hit.
 
 ### Conditional breakpoints
 
