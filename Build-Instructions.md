@@ -14,7 +14,7 @@ If you do not want to use Git, you can [download the latest commit as a ZIP file
 **If you plan to contribute back to NTVS**, please [fork the repo on Github](https://github.com/microsoft/nodejstools#fork-destination-box) and clone your fork instead:
 
 ```bat
-git clone https://github.com/Microsoft/nodejstools.git
+git clone https://github.com/YOUR_USER_NAME/nodejstools.git
 cd nodejstools
 ```
 
