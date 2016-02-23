@@ -24,37 +24,11 @@ The following list of software is required in order to build NTVS from source. A
 
 Note that you do not all versions of Visual Studio. You'll need VS 2015 to build NTVS for VS 2015, and VS 2013 to build NTVS for VS 2013. Instructions in this document describe how to build using VS 2015 -- building with older versions is similar.
 
-<table border="1" cellspacing="0" cellpadding="0">
-<tbody>
-<tr>
-<td valign="top" width="145">
-<p><strong>Software</strong></p>
-</td>
-<td valign="top" width="481">
-<p><strong>Download</strong></p>
-</td>
-</tr>
-<tr>
-<td valign="top" width="145">
-<p>Microsoft Visual Studio Community</p>
-</td>
-<td valign="top" width="481">
-<p>Download <a href="https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx">here</a>. </p>
-<p>Include the optional feature, Visual Studio Extensibility Tools, during installation. You can find them under Features / Common Tools / Visual Studio Extensibility Tools.</p>
-</td>
-</tr>
-<!-- They don't need a git client to build 
-<tr>
-<td valign="top" width="145">
-<p>msysgit</p>
-</td>
-<td valign="top" width="481">
-<p><a href="http://msysgit.github.io/">http://msysgit.github.io/</a>&nbsp;(Git client)</p>
-</td>
-</tr>
--->
-</tbody>
-</table>
+
+| Software | Download |
+|----------|----------|
+| Microsoft Visual Studio Community | [Download](https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx) – Include the optional feature, Visual Studio Extensibility Tools, during installation. You can find them under: Features / Common Tools / Visual Studio Extensibility Tools. |
+
 
 And just a few more steps...
 
