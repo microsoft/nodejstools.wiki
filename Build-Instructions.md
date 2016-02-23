@@ -18,33 +18,35 @@ git clone https://github.com/YOUR_USER_NAME/nodejstools.git
 cd nodejstools
 ```
 
-## Prerequisites
+## Setup
 
-The following list of software is required in order to build NTVS from source. All of these are required for a complete build, though a complete build is not required to be able to contribute. The next section outlines the projects that may be omitted when building NTVS.
+#### Install Visual Studio
+[Download and install Microsoft Visual Studio Community](https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx). Make sure to include the optional feature, Visual Studio Extensibility Tools, during installation. You can find them under: `Features / Common Tools / Visual Studio Extensibility Tools`.
 
-Note that you do not all versions of Visual Studio. You'll need VS 2015 to build NTVS for VS 2015, and VS 2013 to build NTVS for VS 2013. Instructions in this document describe how to build using VS 2015 -- building with older versions is similar.
+You'll need VS 2015 to build NTVS for VS 2015, and VS 2013 to build NTVS for VS 2013. Instructions in this document describe how to build using VS 2015 -- building with older versions is similar.
 
+#### Disable strong name verification for the Node.js Tools binaries
 
-| Software | Download |
-|----------|----------|
-| Microsoft Visual Studio Community | [Download](https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx) – Include the optional feature, Visual Studio Extensibility Tools, during installation. You can find them under: Features / Common Tools / Visual Studio Extensibility Tools. |
+This can be done by merging the `Nodejs\Prerequisites\EnableSkipVerification.reg` file (or `Nodejs\Prerequisites\EnableSkipVerificationX86.reg`, depending on your own system).  This will install registry keys which disable strong name verification for the assemblies built by NTVS.  If you also want to use the installer you may need to stop and restart the Windows Installer service (from an elevated command prompt, type `net stop "Windows Installer"` and then `net start "Windows Installer"`).
 
+#### Copy `Microsoft.NodejsTools.targets` from `Nodejs\Product\Nodejs` to `"C:\Program Files (x86)\MSBuild\Microsoft\VisualStudio\\{VS VERSION}\Node.js Tools\"`.
 
-And just a few more steps...
+If this folder does not exist on your computer, which normally means you have never installed NTVS in this computer before, you can go ahead to create it.
 
-* You'll need to disable strong name verification for the Node.js Tools binaries. This can be done by merging the `Nodejs\Prerequisites\EnableSkipVerification.reg` file (or `Nodejs\Prerequisites\EnableSkipVerificationX86.reg`, depending on your own system).  This will install registry keys which disable strong name verification for the assemblies built by NTVS.  If you also want to use the installer you may need to stop and restart the Windows Installer service (from an elevated command prompt, type `net stop "Windows Installer"` and then `net start "Windows Installer"`).
-* Copy `Microsoft.NodejsTools.targets` from `Nodejs\Product\Nodejs` to `"C:\Program Files (x86)\MSBuild\Microsoft\VisualStudio\\{VS VERSION}\Node.js Tools\"`. If this folder is not existing on your computer, which normally means you have never installed NTVS in this computer before, you can go ahead to create it.
+#### Other Notes
 * If you already have NTVS installed for all users then you will get an error while compiling. The solution is to uninstall NTVS, or to reinstall it for the current user only. To install for the current user, install from the command line using `msiexec /i NodejsToolsInstaller.msi ALLUSERS=""`
-* Our automated tests use a separately installed tool for controlling Visual Studio. These can be installed by running `Common\Tests\Prerequisites\VSTestHost.msi` for each version of Visual Studio. Additionally, be sure to update Visual Studio's test settings to point to `Build\default.{VS VERSION}Exp.testsettings`
+
+* Our automated tests use a separately installed tool for controlling Visual Studio.
+
+  These can be installed by running `Common\Tests\Prerequisites\VSTestHost.msi` for each version of Visual Studio. Additionally, be sure to update Visual Studio's test settings to point to `Build\default.{VS VERSION}Exp.testsettings`
+
 
 ## Building with Visual Studio
-
 `NodejsTools.sln` can be opened and built in Visual Studio using the `Build Solution` command. To debug, ensure that `NodejsTools` is selected as the startup project and use F5 to run NTVS inside of the VS Experimental hive. If an error appears rather than a new instance of VS, ensure the `Project|Debug` settings are correct.
 
 Building in Visual Studio may produce a number of warnings related to potentially incompatible assemblies and missing references. As long as all projects build successfully, these warnings are benign and can be ignored. 
 
 ## Building with MSBuild
-
 NTVS can be built from the [Visual Studio Command Prompt](https://msdn.microsoft.com/en-us/library/ms229859(v=vs.110).aspx) by typing
 
 ```bat
