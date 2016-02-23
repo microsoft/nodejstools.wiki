@@ -1,12 +1,22 @@
 To build NTVS on your own PC, for example to pick up the latest bug fixes, make modifications, or contribute back to the project, please use the following instructions.
 
 ## Cloning
+To check out the latest code, just clone the Git repository:
 
-First, you will require a local copy of our Git repository. It can be cloned from **https://github.com/Microsoft/nodejstools.git**
+```bat
+git clone https://github.com/Microsoft/nodejstools.git
+cd nodejstools
+```
 
-If you do not want to use Git, you can download the latest commit as a ZIP file from the [GitHub page](https://github.com/Microsoft/nodejstools/).
+If you do not want to use Git, you can [download the latest commit as a ZIP file](https://github.com/Microsoft/nodejstools/archive/master.zip).
 
-If you intend to contribute back to NTVS, you will need to [Create a Fork](https://github.com/microsoft/nodejstools#fork-destination-box) and use the source URL provided there.
+
+**If you plan to contribute back to NTVS**, please [fork the repo on Github](https://github.com/microsoft/nodejstools#fork-destination-box) and clone your fork instead:
+
+```bat
+git clone https://github.com/Microsoft/nodejstools.git
+cd nodejstools
+```
 
 ## Prerequisites
 
