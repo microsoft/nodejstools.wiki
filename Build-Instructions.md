@@ -1,7 +1,7 @@
-To build NTVS on your own PC, for example to pick up the latest bug fixes, make modifications, or contribute back to the project, please use the following instructions.
+Building NTVS on your PC allows you to pick up all the latest features and bug fixes, and also contribute back to the project. This page walks through the process of checking out and building NTVS on your local computer.
 
-## Cloning
-To check out the latest code, just clone the Git repository:
+## Getting the Code
+To checkout the latest code, just clone the Git repository:
 
 ```bat
 git clone https://github.com/Microsoft/nodejstools.git
@@ -10,7 +10,6 @@ cd nodejstools
 
 If you do not want to use Git, you can [download the latest commit as a ZIP file](https://github.com/Microsoft/nodejstools/archive/master.zip).
 
-
 **If you plan to contribute back to NTVS**, please [fork the repo on Github](https://github.com/microsoft/nodejstools#fork-destination-box) and clone your fork instead:
 
 ```bat
@@ -18,7 +17,7 @@ git clone https://github.com/YOUR_USER_NAME/nodejstools.git
 cd nodejstools
 ```
 
-## Setup
+## Getting Ready to Build
 
 #### Install Visual Studio
 [Download and install Microsoft Visual Studio Community](https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx). Make sure to include the optional feature, Visual Studio Extensibility Tools, during installation. You can find them under: `Features / Common Tools / Visual Studio Extensibility Tools`.
