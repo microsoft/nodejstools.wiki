@@ -1,12 +1,11 @@
-Debugging
-=========
 Node.js Tools for Visual Studio (NTVS) includes comprehensive support for debugging Node.js applications. This includes standard support for Breakpoints, Stepping, "Break on exception", and inspection of application running state using the Locals, Watch, Immediate and Callstack tool windows.
 
 ![Overview](Images/DebuggingOverview.png)
 
 This section provides a brief overview of debugging in Visual Studio, and details the  debugging extensions provided by NTVS.
 
-Note that there is a NTVS Debugger overview video which covers much of the same material: [https://www.youtube.com/watch?v=-ir9ZB8lUg4](https://www.youtube.com/watch?v=-ir9ZB8lUg4)
+#### Other Resources
+* [NTVS Debugger overview video](https://www.youtube.com/watch?v=-ir9ZB8lUg4) - Covers much of the same material as this document.
 
 Basic Debugging
 ---------------
