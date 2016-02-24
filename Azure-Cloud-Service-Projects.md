@@ -61,7 +61,7 @@ Right-click on the Cloud Service project node in Solution Explorer, and choose *
 
 ![Publish](Images/AzureCloudServicePublishCommand.png)
 
-**Note**: The Node.js project also has a Publish command, but that is for deploying to an Azure Web Site.
+> 🎵**Note:** The Node.js project also has a Publish command, but that is for deploying to an Azure Web Site.
 
 First you'll need to select your Azure subscription.  You can do so by downloading credentials, or by signing in to your account.
 

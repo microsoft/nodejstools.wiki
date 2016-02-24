@@ -59,7 +59,7 @@ Switch to your browser, localhost:1337.  Hit F5 a few times to get some samples:
 ![](Images/prof-ie.png) 
 
 
-**Note**: if your functions don't do much work, they will not show up in the profile!
+> 🎵**Note:** if your functions don't do much work, they will not show up in the profile!
 
 ### 4. Exit node
 Now kill node to start processing the profile data.  This may take from seconds to minutes, depending  on the amount of samples collected:

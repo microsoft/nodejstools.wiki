@@ -17,7 +17,7 @@ Debugging a Node.js project is as straightforward as opening (or creating) the p
 
 ![Start Debugging](Images/DebuggingStartDebugging.png)
 
-**Note**: It is also possible to start debugging a Node.js project by choosing Step Into (F11) or Step Over (F10). This will launch the debugger and the browser, and break at your project's startup file's entry point.
+> 🎵**Note:** It is also possible to start debugging a Node.js project by choosing Step Into (F11) or Step Over (F10). This will launch the debugger and the browser, and break at your project's startup file's entry point.
 
 
 ![Breakpoints](Images/DebuggingBreakpoints.png)
