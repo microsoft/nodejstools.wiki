@@ -19,15 +19,12 @@ Debugging a Node.js project is as straightforward as opening (or creating) the p
 
 **Note**: It is also possible to start debugging a Node.js project by choosing Step Into (F11) or Step Over (F10). This will launch the debugger and the browser, and break at your project's startup file's entry point.
 
---(
 
->>![Breakpoints](Images/DebuggingBreakpoints.png)
+![Breakpoints](Images/DebuggingBreakpoints.png)
 
 ### Breakpoints
 
 Breakpoints, as shown in the image to the right, are lines of code where the debugger should stop executing and allow you to investigate the program state. They can be set by clicking in the margin of the code editor, or by right-clicking on a line of code and selecting Breakpoint, Insert Breakpoint.
-
---)
 
 Node.js Tools for Visual Studio supports standard and advanced (conditional, "Hit Count" and "When Hit") breakpoints.  (See [Advanced Debugging](Advanced-Debugging) for information on creating and using advanced breakpoints.)
 
@@ -35,9 +32,7 @@ Node.js Tools for Visual Studio supports standard and advanced (conditional, "Hi
 
 ### Stepping
 
---(
-
->>![Stepping](Images/DebuggingStepping.png)
+![Stepping](Images/DebuggingStepping.png)
 
 Once you've broken into the debugger, you can step through your code one statement at a time. The step commands include Step Into, Step Over, and Step Out.
 
@@ -46,8 +41,6 @@ Step Into will execute the next statement and stop. If the next statement is a c
 Step Over will execute the next statement, but if it is a call to a function then the entire function will be executed. This allows you to easily skip functions when you are not interested in debugging them. Check the Debug, Step Over menu to find the keyboard shortcut (typically F10).
 
 Step Out will execute until the end of the current function. It is useful when there is nothing else interesting in the current function. Check the Debug, Step Out menu to find the keyboard shortcut (typically Shift+F11).
-
---)
 
 If you want to continue running, you may use the Continue command (typically F5). Your program will not break until the next breakpoint. Note that when you Step Over or Step Out, if the running code hits a breakpoint it will break again, even if it has not reached the end of the function.
 
