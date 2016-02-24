@@ -36,7 +36,7 @@ Choosing the 'break always' option essentially disables hit count processing.  C
 
 ![Breakpoint Hit Count](Images/DebuggingAdvancedBreakpointHitCount.png)
 
-**Note:** One may also inspect and reset the current hit count from the 'Breakpoint Hit Count' dialog
+> 🎵**Note:** You can also inspect and reset the current hit count from the 'Breakpoint Hit Count' dialog
 
 ### "When Hit" breakpoints (Tracepoints)
 
@@ -48,7 +48,7 @@ This opens the 'When Breakpoint is Hit' dialog, in which you may configure a bre
 
 ![Breakpoint When Hit](Images/DebuggingAdvancedBreakpointWhenHit.png)
 
-**Note:** One may also directly create a "When Hit" breakpoint (Tracepoint) by right clicking on a line of code in the editor and choosing 'Breakpoint\Insert Tracepoint'.
+> 🎵**Note:** You can also directly create a "When Hit" breakpoint (Tracepoint) by right clicking on a line of code in the editor and choosing `Breakpoint -> Insert Tracepoint`.
 
 ![Create Tracepoint](Images/DebuggingAdvancedCreateTracepoint.png)
 
