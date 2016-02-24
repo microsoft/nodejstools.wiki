@@ -6,33 +6,35 @@ NTVS projects are typically managed using Visual Studio, with the actual project
 
 A Visual Studio solution is a collection of one or more projects. A single solution may include multiple types of projects, and the projects may reference each other. No NTVS specific steps are required when setting up a solution.
 
-# Creating a Node.js Project
-The normal `File -> New Project` Visual Studio command is used to both create a new Node.js project and to import existing Node code into Visual studio. 
+# Creating Node.js Projects
+NTVS makes is easy to start a new Node.js project scratch, or import existing Node.js code into Visual studio.
 
 ## Project Templates
-If you are writing new Node.js code, NTVS includes a number of project templates to help you get started. These templates are listed under the "JavaScript" and "TypeScript" language sections in the new project window, which will be found either under "Installed Templates" or "Installed Templates\Other Languages" depending upon your settings.
+NTVS includes a number of project templates to help you start a new Node.js project from scratch. This includes templates for basic web servers, command line tools, or Azure applications.
 
-If you plan to publish to Azure, we recommend starting with an Azure variety template. Don't worry just because you are using an Azure project type doesn't mean you must do everything in Azure. Also don't worry if you've started with the wrong project type as it is easy to change project settings without starting over. 
+To create a new project using one of these templates, go to `File -> New Project` in Visual Studio. The NTVS  templates are listed under the "JavaScript" and "TypeScript" language sections in the new project window, which will be found either under "Installed Templates" or "Installed Templates\Other Languages" depending upon your settings.
 
-### Blank Node.js Console Application
+Even after you create a project it is easy to change project settings, so don't worry about picking the wrong project template initially.
+
+#### Blank Node.js Console Application
 This is a basic application that is a good starting point for any non-web Node.js project. With the default settings, your project will run and be debugged with the Node.js interpreter. After creation, you can add new modules and packages, edit files with intellisense, and interactively debug code.
 
-### Blank Node.js Web Application
+#### Blank Node.js Web Application
 This project will run and debug in the web browser. This is a good starting point for any web based Node.js application. After creation, you can add new modules and packages, edit files with intellisense, and interactively debug code.
 
-### Blank Node.js Express Application
+#### Blank Node.js Express Application
 This project is based on the standard Node.js Express template. This project will run and debug in the web browser. After creation you can add new apps to the project, add new packages and modules, edit page templates, and interactively debug code.
 
-### Blank Azure Node.js Application
+#### Blank Azure Node.js Application
 This is the basic web application pre-configured to run in Windows Azure.
 
-### Basic Azure Node.js Express 3 Application
+#### Basic Azure Node.js Express 3 Application
 This is a basic Node.js Express 3 Application pre-configured to run in Windows Azure.
 
-### Starter Azure Node.js Express 3 Application
+#### Starter Azure Node.js Express 3 Application
 This is a starter Node.js Express 3 Application pre-configured to run in Windows Azure.
 
-### Basic Azure Node.js Express 4 Application
+#### Basic Azure Node.js Express 4 Application
 This is a basic Node.js Express 4 Application pre-configured to run in Windows Azure.
 
 <p id="NewProjectFromExisting" />
