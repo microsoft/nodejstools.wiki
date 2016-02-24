@@ -1,8 +1,8 @@
-Project System Overview
-------
->>![Solution Explorer](Images/SolutionExplorer.png)
+Node.js Tools for Visual Studio (NTVS) uses the [Visual Studio solution and project model](https://msdn.microsoft.com/en-us/library/b142f8e7.aspx) to manage and organize code. 
 
-Node.js Tools allows you to create projects using the Visual Studio project system. Project files (.njsproj) reference all the source and content files associated with your project, showing them all in the Solution Explorer window and enabling NTVS to most efficiently work with your files.
+![Solution Explorer](Images/SolutionExplorer.png)
+
+NTVS projects are typically managed using Visual Studio, with the actual project definition found in a `*.njsproj` file. Projects define what code and content files are part of that project, and also specify build settings and other configuration information about the project.
 
 Like all Visual Studio languages, Node.js project files are referenced from a solution. Solutions can contain multiple projects, including those of different types, and projects can include references to each other.
 
