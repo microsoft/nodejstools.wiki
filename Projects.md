@@ -4,52 +4,42 @@ Node.js Tools for Visual Studio (NTVS) uses the [Visual Studio solution and proj
 
 NTVS projects are typically managed using Visual Studio, with the actual project definition found in a `*.njsproj` file. Projects define what code and content files are part of that project, and also specify build settings and other configuration information about the project.
 
-Like all Visual Studio languages, Node.js project files are referenced from a solution. Solutions can contain multiple projects, including those of different types, and projects can include references to each other.
+A Visual Studio solution is a collection of one or more projects. A single solution may include multiple types of projects, and the projects may reference each other. No NTVS specific steps are required when setting up a solution.
 
-By default, Node.js Tools shows all files. This means that files in the directory of the project are shown regardless of being in the .njsproj project file. They are shown as 'greyed out' but can be edited from within Node.js Tools. If you wish to add the item to the project, right click on the item in Solution Explorer and select 'Include in Project'.
+# Creating a Node.js Project
+The normal `File -> New Project` Visual Studio command is used to both create a new Node.js project and to import existing Node code into Visual studio. 
 
-Projects include a startup file, which will run when you start with debugging (F5) or execute with you run without (Shift-F5). This file is bolded in Solution Explorer. You can change the startup file by right-clicking and selecting "Set as Startup File" on the file you want to start with.
+## Project Templates
+If you are writing new Node.js code, NTVS includes a number of project templates to help you get started. These templates are listed under the "JavaScript" and "TypeScript" language sections in the new project window, which will be found either under "Installed Templates" or "Installed Templates\Other Languages" depending upon your settings.
 
-### Creating a project
-To create a new Node.js project you use the normal File->New Project command from Visual Studio. The Node.js project types are listed under the "JavaScript" and "TypeScript" language which will either be under "Installed Templates" or "Installed Templates\Other Languages" depending upon your settings.
-
-Project Types
--------------
-Node.js Tools for Visual Studio includes starter projects covering the most common scenarios. The primary differences in these starter projects are the files they include and the project settings. If you plan to publish to Azure we recommend starting with an Azure variety template. Don't worry just because you are using an Azure project type doesn't mean you must do everything in Azure. Also don't worry if you've started with the wrong project type as it is easy to change project settings without starting over. For those of you working with existing code there is also the from existing code wizard. If you wish to convert to an Azure project please view the documentation for [Converting to an Azure project type](Publish-to-Azure-Website-using-Web-Deploy#converting-to-an-azure-project-type).
+If you plan to publish to Azure, we recommend starting with an Azure variety template. Don't worry just because you are using an Azure project type doesn't mean you must do everything in Azure. Also don't worry if you've started with the wrong project type as it is easy to change project settings without starting over. 
 
 ### Blank Node.js Console Application
-
 This is a basic application that is a good starting point for any non-web Node.js project. With the default settings, your project will run and be debugged with the Node.js interpreter. After creation, you can add new modules and packages, edit files with intellisense, and interactively debug code.
 
 ### Blank Node.js Web Application
-
 This project will run and debug in the web browser. This is a good starting point for any web based Node.js application. After creation, you can add new modules and packages, edit files with intellisense, and interactively debug code.
 
 ### Blank Node.js Express Application
-
 This project is based on the standard Node.js Express template. This project will run and debug in the web browser. After creation you can add new apps to the project, add new packages and modules, edit page templates, and interactively debug code.
 
 ### Blank Azure Node.js Application
-
 This is the basic web application pre-configured to run in Windows Azure.
 
 ### Basic Azure Node.js Express 3 Application
-
 This is a basic Node.js Express 3 Application pre-configured to run in Windows Azure.
 
 ### Starter Azure Node.js Express 3 Application
-
 This is a starter Node.js Express 3 Application pre-configured to run in Windows Azure.
 
 ### Basic Azure Node.js Express 4 Application
-
 This is a basic Node.js Express 4 Application pre-configured to run in Windows Azure.
 
 <p id="NewProjectFromExisting" />
 Create Project from Existing Files
 ----------------------------------
 
-If you already have existing Node.js code, you can easily start working with it NTVS. There is no need to copy the code around. To get started, open up File->New Project and navigate to "From Existing Node.js Code":
+If you already have existing Node.js code, you can easily start working with it NTVS. There is no need to copy the code around. To get started, open up `File -> New Project` and navigate to "From Existing Node.js Code":
 
 ![New Project window](Images/ProjectFromExisting1.png)
 
