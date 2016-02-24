@@ -20,9 +20,9 @@ cd nodejstools
 ## Getting Ready to Build
 
 #### Install Visual Studio
-[Download and install Microsoft Visual Studio Community](https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx). Make sure to include the optional feature, Visual Studio Extensibility Tools, during installation. You can find them under: `Features / Common Tools / Visual Studio Extensibility Tools`.
+[Download and install Microsoft Visual Studio Community](https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx). You'll need VS 2015 to build NTVS for VS 2015, and VS 2013 to build NTVS for VS 2013. Instructions in this document describe how to build using VS 2015 -- building with older versions is similar.
 
-You'll need VS 2015 to build NTVS for VS 2015, and VS 2013 to build NTVS for VS 2013. Instructions in this document describe how to build using VS 2015 -- building with older versions is similar.
+> ❗️ You'll also need to install the Visual Studio Extensibility Tools. You can find them under: `Features / Common Tools / Visual Studio Extensibility Tools`. 
 
 #### Disable strong name verification for the Node.js Tools binaries
 
@@ -43,7 +43,7 @@ If this folder does not exist on your computer, which normally means you have ne
 ## Building with Visual Studio
 `NodejsTools.sln` can be opened and built in Visual Studio using the `Build Solution` command. To debug, ensure that `NodejsTools` is selected as the startup project and use F5 to run NTVS inside of the VS Experimental hive. If an error appears rather than a new instance of VS, ensure the `Project|Debug` settings are correct.
 
-Building in Visual Studio may produce a number of warnings related to potentially incompatible assemblies and missing references. As long as all projects build successfully, these warnings are benign and can be ignored. 
+> 🎵Building in Visual Studio may produce a number of warnings related to potentially incompatible assemblies and missing references. As long as all projects build successfully, these warnings are benign and can be ignored. 
 
 ## Building with MSBuild
 NTVS can be built from the [Visual Studio Command Prompt](https://msdn.microsoft.com/en-us/library/ms229859(v=vs.110).aspx) by typing
@@ -62,16 +62,15 @@ msbuild NodejsTools.sln /p:Configuration=Release
 
 in the cloned directory. As above, this does not create an .msi file, but it will install NTVS into the VS Experimental hive.
 
-The VS Experimental hive can be started from the Start menu or by typing
+The VS Experimental hive can be started from the Start menu or by running
 
 ```bat
 devenv /rootSuffix Exp
 ```
 
-at the Visual Studio Command Prompt.
+from the Visual Studio Command Prompt.
 
 ## Building the Installer
-
 The simplest way to build the installer is to run the release script `Nodejs\Setup\BuildRelease.ps1` with [PowerShell 3](http://www.microsoft.com/en-ie/download/details.aspx?id=34595). This script updates the version to the current date, builds all flavors (Release, Debug) for each supported version of Visual Studio installed (currently VS 2015 and VS 2013), and archives the source code, binaries, symbols, and installers into an output directory.
 
 ```bat
