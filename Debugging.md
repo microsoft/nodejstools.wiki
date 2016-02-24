@@ -2,18 +2,16 @@ Node.js Tools for Visual Studio (NTVS) includes comprehensive support for debugg
 
 ![Overview](Images/DebuggingOverview.png)
 
-This section provides a brief overview of debugging in Visual Studio, and details the  debugging extensions provided by NTVS.
+The NTVS debugging workflow should be familiar to anyone who has debugging using Visual Studio before, but this guide assumes that you are just getting started with Visual Studio.
 
 #### Other Resources
 * [NTVS Debugger overview video](https://www.youtube.com/watch?v=-ir9ZB8lUg4) - Covers much of the same material as this document.
 
 Basic Debugging
 ---------------
-In this section, we'll take a look at the basics of debugging a Node.js application using NTVS. This includes: setting up a project and launching the debugger, setting breakpoints and stepping through code, and inspecting values while debugging. The NTVS debugging workflow should be familiar to anyone who has debugging using Visual Studio before, but this guide assumes that you are just getting started with Visual Studio.
-
-### Launching the Node.js Debugger
 To debug using NTVS, you will need to be using a project. (See [Projects](Projects) for information on creating and using projects.) With a project, you can associate debugging settings with your script, including a startup file and command-line arguments. These options will prevent you from needing to start your programs from the command line. See [Debugging options](#debugging-options) for information about modifying these settings.
 
+### Launching the Node.js Debugger
 Debugging a Node.js project is as straightforward as opening (or creating) the project in Visual Studio, setting desired breakpoints, and choosing '**Debug\Start Debugging**' (**F5**). By default this will launch Node.exe under the debugger for your project's startup file, and launch a browser to your Node.js application's URL.
 
 ![Start Debugging](Images/DebuggingStartDebugging.png)
