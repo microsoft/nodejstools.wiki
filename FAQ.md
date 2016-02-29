@@ -1,5 +1,3 @@
-# FAQ
-
 <dl>
   <dt>Why am I getting errors when running my node project in VS that do not occur when running from the command line?</dt>
   <dd>It is possible that nodejstools is using a different copy/version of node.js to the command line. Check the project properties "node.exe path" and modify if necessary. For example nodejstools may default to "C:\Program Files (x86)\nodejs\node.exe" when you have installed a 64 bit version in "C:\Program Files\nodejs\node.exe".</dd>
