@@ -5,7 +5,7 @@ All new code should also be tested.
 # Manually Running Our Tests
 Our tests use the [Visual Studio Unit Testing Framework][vstest].
 
-After you have a good build, you can run individual tests suites using the `vstest.console` command on the windows command prompt: 
+After you [have a good build](Build-Instructions), you can run individual tests suites using the `vstest.console` command on the windows command prompt: 
 
 ```ps
 $ vstest.console .\BuildOutput\Debug14.0\Tests\NodeTests.dll"
