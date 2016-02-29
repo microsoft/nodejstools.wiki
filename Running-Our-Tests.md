@@ -1,4 +1,4 @@
-If you are working on a pull request for NTVS, you should run our tests to help with development and verify the changes do not introduce any regressions. These tests are also run as part of [our AppVeyor continuous integration process][AppVeyor] when you submit a pull request.
+If you are working on a pull request for NTVS, you should run our tests to help with development and verify the changes do not introduce any regressions. The tests are also run as part of [our AppVeyor continuous integration process][AppVeyor] when you submit a pull request.
 
 All new code should also be tested (preferably unit tested).
 
