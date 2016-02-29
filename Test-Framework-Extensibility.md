@@ -1,6 +1,3 @@
-Test Framework Extensibility
-============================
-
 NTVS can be extended to support additional test frameworks by implementing the discovery and execution logic using JavaScript.
 
 In the following location:
