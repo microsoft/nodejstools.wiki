@@ -1,5 +1,7 @@
 Building NTVS on your PC allows you to pick up all the latest features and bug fixes, and also contribute back to the project. This page walks through the process of checking out and building NTVS on your local computer.
 
+Once you have a good build, check out how to [run our tests](Running-Our-Tests) to get started with development.
+
 ## Getting the Code
 To checkout the latest code, just clone the Git repository:
 
