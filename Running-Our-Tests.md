@@ -8,7 +8,7 @@ Our tests use the [Visual Studio Unit Testing Framework][vstest].
 After you [have a good build](Build-Instructions), you can run individual tests suites using the `vstest.console` command on the windows command prompt: 
 
 ```ps
-$ vstest.console .\BuildOutput\Debug14.0\Tests\NodeTests.dll"
+$ vstest.console .\BuildOutput\Debug14.0\Tests\NodeTests.dll
 ```
 
 >💡**Note**: If the `vstest.console` command does not exist, try running the above command inside of the Visual Studio Command Prompt instead, or you can use the full path the `vstest.console` executable: `'C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\CommonExtensions\M
