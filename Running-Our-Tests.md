@@ -11,8 +11,7 @@ After you [have a good build](Build-Instructions), you can run individual tests 
 $ vstest.console .\BuildOutput\Debug14.0\Tests\NodeTests.dll
 ```
 
->💡**Note**: If the `vstest.console` command does not exist, try running the above command inside of the Visual Studio Command Prompt instead, or you can use the full path the `vstest.console` executable: `'C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\CommonExtensions\M
-icrosoft\TestWindow\vstest.console.exe'` (path will differ depending on Visual Studio version)
+>💡**Note**: If the `vstest.console` command does not exist, try running the above command inside of the Visual Studio Command Prompt instead, or you can use the full path the `vstest.console` executable: `'C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\CommonExtensions\Microsoft\TestWindow\vstest.console.exe'` (path will differ depending on Visual Studio version)
 
 The above command will run all tests for the `NodeTests` project. To run all tests in NTVS, use the `tools\runtests.ps1` Powershell script:
 
