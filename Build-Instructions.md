@@ -21,16 +21,18 @@ cd nodejstools
 
 ## Getting Ready to Build
 
-#### Install Visual Studio
-[Download and install Microsoft Visual Studio Community](https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx). You'll need VS 2015 to build NTVS for VS 2015, and VS 2013 to build NTVS for VS 2013. Instructions in this document describe how to build using VS 2015 -- building with older versions is similar.
+#### 1. Install Visual Studio
+[Download and install Microsoft Visual Studio Community](https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx). You'll need VS 2015 to build NTVS for VS 2015, and VS 2013 to build NTVS for VS 2013. Instructions in this document describe how to build using VS 2015 - building with older versions is similar.
 
-> ❗️**Important**: You'll also need to install the Visual Studio Extensibility Tools. You can find them under: `Features / Common Tools / Visual Studio Extensibility Tools`. 
+You'll also need to install the Visual Studio Extensibility Tools (`Features / Common Tools / Visual Studio Extensibility Tools`) and Web Tools `Features / Windows and Web Development / Web Tools` components.
 
-#### Disable strong name verification for the Node.js Tools binaries
+![image](https://cloud.githubusercontent.com/assets/762848/13416326/81d971f6-df16-11e5-93f2-ab76d19dfc4d.png)
+
+#### 2. Disable strong name verification for the Node.js Tools binaries
 
 This can be done by merging the `Nodejs\Prerequisites\EnableSkipVerification.reg` file (or `Nodejs\Prerequisites\EnableSkipVerificationX86.reg`, depending on your own system).  This will install registry keys which disable strong name verification for the assemblies built by NTVS.  If you also want to use the installer you may need to stop and restart the Windows Installer service (from an elevated command prompt, type `net stop "Windows Installer"` and then `net start "Windows Installer"`).
 
-#### Copy `Microsoft.NodejsTools.targets` from `Nodejs\Product\Nodejs` to `"C:\Program Files (x86)\MSBuild\Microsoft\VisualStudio\\{VS VERSION}\Node.js Tools\"`.
+#### 3. Copy `Microsoft.NodejsTools.targets` from `Nodejs\Product\Nodejs` to `"C:\Program Files (x86)\MSBuild\Microsoft\VisualStudio\\{VS VERSION}\Node.js Tools\"`.
 
 If this folder does not exist on your computer, which normally means you have never installed NTVS in this computer before, you can go ahead to create it.
 
