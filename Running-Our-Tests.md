@@ -46,7 +46,7 @@ A good unit test should test a single unit of code with minimal dependencies.
 Tests the end to end flow of the system. These tests may be more expensive and are run in a less strict environment than unit tests, but still should be reliable and as isolated from each other as possible.
 
 #### `'AppVeyorIgnore'`
-Tests that are not run as part of [AppVeyor][appveyor] CI validation. These tests pass locally but fail in AppVeyor. 
+Tests that are not run as part of [AppVeyor CI validation][appveyor]. These tests should pass locally but fail in AppVeyor. 
 
 > ❗️**Important**: Do not add any new tests to this category unless you really, really have a good reason to. It exists mainly to support legacy tests and will be phased out over time.
 
