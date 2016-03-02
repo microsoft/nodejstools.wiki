@@ -84,6 +84,7 @@ See **"Features in-Depth"** below for more information on TypeScript support, ru
 * [Minimal Visual Studio settings](https://github.com/mousetraps/minimal-vs-settings) - a set of extensions and settings to make VS feel more minimal.
 
 # Node.js on Windows Resources
+  * [Microsoft Node.js guidelines](https://github.com/Microsoft/nodejs-guidelines)
   * [MAX_PATH workarounds](https://github.com/Microsoft/nodejstools/issues/69)
   * [iisnode](https://github.com/tjanczuk/iisnode/wiki) - hosting Node.js applications on Windows
   * [nvm-windows](https://github.com/coreybutler/nvm-windows) - for switching between Node versions on the fly
