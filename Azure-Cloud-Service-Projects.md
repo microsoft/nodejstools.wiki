@@ -1,6 +1,3 @@
-Microsoft Azure Cloud Service Projects
-======================================
-
 Microsoft Azure Cloud Services can be written in Node.js, and Node.js Tools for Visual Studio includes templates to help you get started.
 
 Requirements
