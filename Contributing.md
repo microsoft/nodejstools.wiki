@@ -2,12 +2,12 @@ We would love to have you as a contributor to NTVS!
 
 To get started contributing code, [please see our CONTRIBUTING.md document](https://github.com/Microsoft/nodejstools/blob/master/CONTRIBUTING.md)
 
-# How We Work
+## How We Work
 
-## Issues
+### Issues
 We use issues to track bugs as well as feature requests. 
 
-### Creating New Issues
+#### Creating New Issues
 In order to help us understand and prioritize issues, please use the following guide when opening a new issues:
 
 * The issue must be actionable. 
@@ -19,12 +19,12 @@ In order to help us understand and prioritize issues, please use the following g
 	* Specify any relevant exception messages and stack traces.
 * Subscribe to notifications for the created issue in case there are any follow-up questions.
 
-### Issue Workflow
+#### Issue Workflow
 1. Issue/feature is assigned to a developer during triage process. Issues will be sorted into [milestones](https://github.com/Microsoft/nodejstools/milestones).
 2. The NTVS team and external contributors are expected to work in a local fork and submit code for consideration via a pull-request.
 3. After a pull-request has gone through the review-process and deemed ready, it will be merged directly into the tree.
 
-### Issue Categories
+#### Issue Categories
 [**Up-for-grabs issues**](https://github.com/Microsoft/nodejstools/labels/up-for-grabs) are issues that are confirmed as being in-line with the immediate product roadmap, and are reasonably well-scoped, so you can get started working on them without significant design-work.
 
 [**Fun-size issues**](https://github.com/Microsoft/nodejstools/labels/fun-size) are like the [candy](http://www.huffingtonpost.com/2014/10/15/candy-bars-fun-size-regular_n_5990210.html)! They consist of issues we've identified as being more approachable for those unfamiliar with the codebase or are potentially less time-consuming. They are perfect if you're just looking for a quick bite (pun intended), or if you're ready to ramp up and explore a new feature area.
