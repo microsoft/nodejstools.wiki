@@ -1,6 +1,3 @@
-Pre and Post Build Actions
-==========================
-
 Getting Started
 ---------------
 You may find it necessary to run a script or process immediately before or after build.  This is achieved
