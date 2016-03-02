@@ -5,12 +5,12 @@ To get started contributing code, [please see our CONTRIBUTING.md document](http
 ## How We Work
 
 ### Issues
-We use issues to track bugs as well as feature requests. 
+We use issues to track bugs and feature requests. If you would like to contribute to NTVS but are not sure how you can help, start by reviewing the [current issue list][issues] for a small issue you can address.
 
 #### Creating New Issues
 In order to help us understand and prioritize issues, please use the following guide when opening a new issues:
 
-* The issue must be actionable. 
+* The issue must be actionable (i.e., something can be done to resolve it). 
 * Use a descriptive title that identifies the issue to be addressed or the requested feature (e.g., "Feature F should report ABC when XYZ is used in DEF").
 * Provide a detailed description of the issue or request feature.
 * For bug reports, please also:
@@ -31,3 +31,5 @@ In order to help us understand and prioritize issues, please use the following g
 
 [**Unassigned issues**](https://github.com/Microsoft/nodejstools/issues?page=2&q=is%3Aopen+is%3Aissue+no%3Aassignee&utf8=%E2%9C%93) are generally things we are not actively working on, aren't in-line with the immediate product roadmap, or might require a bit more discussion/design before we begin working on them. If you are ever unsure, or are particularly passionate about an already-assigned issue, don't hesitate to reach out. 
 
+
+[issues]: https://github.com/Microsoft/nodejstools/issues
