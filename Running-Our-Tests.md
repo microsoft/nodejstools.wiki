@@ -32,22 +32,17 @@ $ vstest.console .\BuildOutput\Debug14.0\Tests\NodeTests.dll /TestCaseFilter:"Te
 $ .\runtests.ps1 /TestCaseFilter:"TestCategory=CATEGORY"
 ```
 
-#### `'UnitTest'`
-Tests a small unit of functionality in isolation. In general, a unit test must:
+#### `'Ignore'`
+Tests that are disabled. The reason for using an `Ignore` category over the [`[Ignore]` attribute](https://msdn.microsoft.com/en-us/library/microsoft.visualstudio.testtools.unittesting.ignoreattribute.aspx) is that using a category makes it explicit that tests are being ignored. Ignored tests are just dead code.
 
-* Run quickly.
-* Run reliably.
-* Run in a sandbox (no state and no network or filesystem access).
-
-A good unit test should test a single unit of code with minimal dependencies.
-
-#### `'IntegrationTest'`
-Tests the end to end flow of the system. These tests may be more expensive and are run in a less strict environment than unit tests, but still should be reliable and as isolated from each other as possible.
+> ❗️**Important**: Do not ever add any new tests to this category.
 
 #### `'AppVeyorIgnore'`
 Tests that are not run as part of [AppVeyor CI validation][appveyor]. These tests should pass locally but fail in AppVeyor. 
 
 > ❗️**Important**: Do not add any new tests to this category unless you really, really have a good reason to. It exists mainly to support legacy tests and will be phased out over time.
+
+# What Tests Should I Uun
 
 [appveyor]: https://ci.appveyor.com/project/mousetraps/nodejstools
 [vstest]: https://msdn.microsoft.com/en-us/library/ms243147(VS.80).aspx
