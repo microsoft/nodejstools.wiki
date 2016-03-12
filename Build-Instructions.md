@@ -50,26 +50,34 @@ If this folder does not exist on your computer, which normally means you have ne
 > 🎵**Note:** Building in Visual Studio may produce a number of warnings related to potentially incompatible assemblies and missing references. As long as all projects build successfully, these warnings are benign and can be ignored. 
 
 ## Building with MSBuild
-NTVS can be built from the [Visual Studio Command Prompt](https://msdn.microsoft.com/en-us/library/ms229859(v=vs.110).aspx) by typing
+NTVS can be built from the [Visual Studio Command Prompt](https://msdn.microsoft.com/en-us/library/ms229859(v=vs.110).aspx)::
 
 ```bat
-msbuild NodejsTools.sln
+$ cd NodeJs
+$ msbuild NodejsTools.sln /p:VsTarget=14.0 /p:VisualStudioVersion=14.0
 ```
 
-in your cloned directory. This will install NTVS into the VS Experimental hive, but does not create an installer or affect your main VS installation. Building should complete with zero warnings or errors.
+* `VisualStudioVersion` - Version of visual studio on your local computer that you are using to build (13.0, 14.0, 15.0).
+* `VsTarget` - Version of visual studio that you are building the extension for (13.0, 14.0, 15.0).
 
-To build using the Release configuration, which produces optimized code, type:
+This creates a debug build of NTVS and installs it into an VS Experimental hive, but does not create an installer or affect your main VS installation.
+
+> ❗️**Important:** Building should complete with zero warnings or errors.
+
+### Release Build
+To create a release build, pass the `/p:Configuration=Release` flag to msbuild:
 
 ```bat
-msbuild NodejsTools.sln /p:Configuration=Release
+$ msbuild NodejsTools.sln /p:Configuration=Release /p:VsTarget=14.0 /p:VisualStudioVersion=14.0
 ```
 
-in the cloned directory. As above, this does not create an .msi file, but it will install NTVS into the VS Experimental hive.
+As above, this does not create an .msi file, but it will install NTVS into the VS Experimental hive.
 
+### Running the Built Code
 The VS Experimental hive can be started from the Start menu or by running
 
 ```bat
-devenv /rootSuffix Exp
+$ devenv /rootSuffix Exp
 ```
 
 from the Visual Studio Command Prompt.
