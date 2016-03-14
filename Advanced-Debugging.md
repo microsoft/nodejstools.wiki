@@ -6,8 +6,8 @@ This section details the NTVS advanced debugging features. It assumes you alread
 
 **Sections**
 - [Advanced breakpoints](#advanced-breakpoints) - conditional breakpoints, "Hit Count" breakpoints and "When Hit" breakpoints.
-- [Remote Debugging](#remote-debugging-windows-linux-macos) on Windows, Linux, and Mac.
-
+- [Remote Debugging on Windows, Linux, and Mac](#remote-debugging-windows-linux-macos)
+- [Remote debugging on Azure](#remote-debugging-on-windows-azure)
 
 # Advanced breakpoints
 
