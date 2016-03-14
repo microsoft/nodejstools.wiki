@@ -18,7 +18,7 @@ function spin1(count) {
 function spin2 (count) { ... } // same code as spin1
 function spin3 (count) { ... }
 
-port = 1337;
+var port = 1337;
 		
 http.createServer(function (req, res) {
     res.writeHead(200, {'Content-Type': 'text/plain' });
