@@ -2,12 +2,15 @@ Node.js Tools for Visual Studio (NTVS) include advanced debugging features for d
 
 ![Overview](Images/DebuggingAdvancedOverview.png)
 
-This section details the NTVS advanced debugging features.  It assumes you already have a basic understanding of debugging with NTVS. (See [Debugging](Debugging) for an introduction to debugging with NTVS.)
+This section details the NTVS advanced debugging features. It assumes you already have a basic understanding of debugging with NTVS. (See [Debugging](Debugging) for an introduction to debugging with NTVS.)
 
-Advanced breakpoints
---------------------
+**Sections**
+- [Advanced breakpoints](#Advanced-breakpoints) - conditional breakpoints, "Hit Count" breakpoints and "When Hit" breakpoints.
 
-NTVS supports advanced Visual Studio breakpoints, including conditional breakpoints,  "Hit Count" breakpoints and "When Hit" breakpoints. Together, these allow you to both attach predicates to your breakpoints and perform logging when they are hit.
+
+# Advanced breakpoints
+
+NTVS supports advanced Visual Studio breakpoints, including conditional breakpoints, "Hit Count" breakpoints and "When Hit" breakpoints. Together, these allow you to both attach predicates to your breakpoints and perform logging when they are hit.
 
 ### Conditional breakpoints
 
@@ -15,7 +18,7 @@ One may make a breakpoint conditional by right clicking on the breakpoint (in th
 
 ![Conditional Breakpoints](Images/DebuggingAdvancedConditionalBreakpoint.png)
 
-This opens the 'Breakpoint Condition' dialog, in which you may configure a breakpoint's condition criteria.  Here you may choose to enable or disable the condition, provide a predicate expression for the condition, and choose whether to break when the condition is true or has changed.  As expected, enabling a condition keeps a breakpoint from breaking when "hit", unless the condition criteria is met.
+This opens the 'Breakpoint Condition' dialog, in which you may configure a breakpoint's condition criteria. Here you may choose to enable or disable the condition, provide a predicate expression for the condition, and choose whether to break when the condition is true or has changed. As expected, enabling a condition keeps a breakpoint from breaking when "hit", unless the condition criteria is met.
 
 ![Breakpoint Condition](Images/DebuggingAdvancedBreakpointCondition.png)
 
@@ -25,14 +28,14 @@ One may make a breakpoint predicated on "hit count" by right clicking on the bre
 
 ![Hit Count Breakpoint](Images/DebuggingAdvancedHitCountBreakpoint.png)
 
-This opens the 'Breakpoint Hit Count' dialog, in which you may configure a breakpoint's hit count criteria.  Here you may choose on which "hit count(s)" to break.  The choices include:
+This opens the 'Breakpoint Hit Count' dialog, in which you may configure a breakpoint's hit count criteria. Here you may choose on which "hit count(s)" to break. The choices include:
 
 * break always
 * break when hit count is equal to
 * break when hit count is greater than or equal to
 * break when hit count is multiple of 
 
-Choosing the 'break always' option essentially disables hit count processing.  Choosing any of the other options requires providing an integer as additional criteria. As expected, enabling a hit count processing keeps a breakpoint from breaking when "hit", unless the "hit count" criteria is met.
+Choosing the 'break always' option essentially disables hit count processing. Choosing any of the other options requires providing an integer as additional criteria. As expected, enabling a hit count processing keeps a breakpoint from breaking when "hit", unless the "hit count" criteria is met.
 
 ![Breakpoint Hit Count](Images/DebuggingAdvancedBreakpointHitCount.png)
 
@@ -44,7 +47,7 @@ One may configure automated logging of a message when a breakpoint is "hit", by 
 
 ![When Hit Breakpoint](Images/DebuggingAdvancedWhenHitBreakpoint.png)
 
-This opens the 'When Breakpoint is Hit' dialog, in which you may configure a breakpoint's logging behavior.  Here you may enable logging with the 'Print a message:" checkbox.  If enabled, you may provide a message containing text, as well as embedded placeholders for things like function and callstack.  Break state is substituted for used placeholders each time a "When Hit" breakpoint is "hit".  You may also choose whether a "When Hit" breakpoint should automatically 'Continue execution' after logging after being "hit". 
+This opens the 'When Breakpoint is Hit' dialog, in which you may configure a breakpoint's logging behavior. Here you may enable logging with the 'Print a message:" checkbox. If enabled, you may provide a message containing text, as well as embedded placeholders for things like function and callstack. Break state is substituted for used placeholders each time a "When Hit" breakpoint is "hit". You may also choose whether a "When Hit" breakpoint should automatically 'Continue execution' after logging after being "hit". 
 
 ![Breakpoint When Hit](Images/DebuggingAdvancedBreakpointWhenHit.png)
 
@@ -79,7 +82,7 @@ Instead start the Node.js process with the remote debug proxy, passing it the sc
 node.exe RemoteDebug.js script.js
 ```
 
-The remote debug proxy (RemoteDebug.js) can be found in the folder opened using the 'Tools\Node.js Tools\Remote Debug Proxy' menu.  It is generally easiest to copy the remote debug proxy to the folder containing the script you would like to debug (as is assumed above).
+The remote debug proxy (RemoteDebug.js) can be found in the folder opened using the 'Tools\Node.js Tools\Remote Debug Proxy' menu. It is generally easiest to copy the remote debug proxy to the folder containing the script you would like to debug (as is assumed above).
 
 ![Debug Proxy](Images/DebuggingAdvancedDebugProxy.png)
 
@@ -101,7 +104,7 @@ Note: The remote debug proxy's host debugger port, default (5858) or configured,
 
 ### Linux Notes
 
-On a Linux machine, by convention, the Node.js exectable is named nodejs.  For this reason, when preparing a Linux target host for remote debugging, substitute nodejs for node.exe above.  For example:
+On a Linux machine, by convention, the Node.js exectable is named nodejs. For this reason, when preparing a Linux target host for remote debugging, substitute nodejs for node.exe above. For example:
 
 ```
 nodejs RemoteDebug.js script.js
@@ -127,7 +130,7 @@ Attaching the NTVS debugger entails walking through the VS "Attach to process" U
 
 ![Attach Process](Images/DebuggingAdvancedAttachToProcessProcess.png)
 
-Unless you immediately hit a breakpoint, the only indication that the debugger has succesfully attached is that it will indicate "Running' in the title bar.  
+Unless you immediately hit a breakpoint, the only indication that the debugger has succesfully attached is that it will indicate "Running' in the title bar. 
 
 ![Attach](Images/DebuggingAdvancedAttachToProcessAttach.png)
 
