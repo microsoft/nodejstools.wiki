@@ -91,6 +91,4 @@ powershell -ExecutionPolicy RemoteSigned .\BuildRelease.ps1 D:\NTVS_Out -skiptes
 
 The output directory will contain VS 201x\Debug and VS 201x\Release folders (for each installed VS version) and a Sources folder. The Debug and Release directories will contain the installers, and the top level will contain all the release installers. This is the same script which we use to builds releases of NTVS, so you'll get an installer which works just like the released versions. However, unless you sign the binaries with your own code signing certificate, the installer will only work if the EnableSkipVerification.reg (or EnableSkipVerificationX86.reg) file has been merged into the registry on the destination computer.
 
-To build NTVS for Visual Studio 2010 or Visual Studio 2012, you should provide the `-vstarget 10.0` or `-vstarget 11.0` options, as these versions are now disabled by default. You are also likely to encounter build errors, and we are no longer testing changes against these versions.
-
 The script provides many more options. Type `powershell -ExecutionPolicy RemoteSigned Get-Help .\BuildRelease.ps1` for more information and `powershell -ExecutionPolicy RemoteSigned Get-Help .\BuildRelease.ps1 -examples for some examples.
