@@ -24,6 +24,7 @@ You can also [build NTVS](https://github.com/microsoft/nodejstools/wiki/Build-In
 - [ ] Update marketing and VSCOM at least a week or two before if we want to enlist any help from them (even more if we are aligning with a major release). This includes
   * Visual Studio blog
   * Twitter / social media
+  * In-product news item
   * Press releases
   * visualstudio.com page
 - [ ] Kick off a signed build with the appropriate name. See [Creating A Signed Build](Creating-A-Signed-Build) instructions for more details.
