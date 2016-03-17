@@ -27,6 +27,7 @@ You can also [build NTVS](https://github.com/microsoft/nodejstools/wiki/Build-In
   * In-product news item
   * Press releases
   * visualstudio.com page
+- [ ] Touch base with relevant partner teams
 - [ ] Kick off a signed build with the appropriate name. See [Creating A Signed Build](Creating-A-Signed-Build) instructions for more details.
 - [ ] Update the matrix and execute a manual test pass [Manual Test Matrix](Manual-Test-Matrix)
 - [ ] Investigate any unit test failures and make sure they are not critical
