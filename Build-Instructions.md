@@ -19,6 +19,13 @@ git clone https://github.com/YOUR_USER_NAME/nodejstools.git
 cd nodejstools
 ```
 
+## Selecting a Branch
+There are two primary development branches:
+* `master`: new development (targeting VS2015 and VS vNext)
+* `v1.1.x`: patch release branch for v1.1 (targeting VS2012, VS2013, and VS2015)
+
+Once you've cloned the repository, you can check out the appropriate branch by using `git checkout <branch-name>`. For instance, if you wanted to check out the `v1.1.x` branch, you'd use `git checkout v1.1.x`.
+
 ## Getting Ready to Build
 
 #### 1. Install Visual Studio
