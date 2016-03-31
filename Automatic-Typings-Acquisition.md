@@ -15,6 +15,6 @@ Typings are automatically acquired by NTVS whenever a new Node package is instal
 
 Additionally, in VS 2015, the typings  files have to be included the Visual Studio project in order for them to actually be picked up by our new Typescript based language service.
 
-> ❗️**Important**: You can add both the `typings` directory and `tsd.json` to your `.gitignore` to exclude them from source control, but they have to stay in the Visual Studio solution. They are only required by the tooling and will be recreated by NTVS if they are missing.
+> 🎵**Note**: You can add both the `typings` directory and `tsd.json` to your `.gitignore` to exclude them from source control, but they have to stay in the Visual Studio solution. They are only required by the tooling and will be recreated by NTVS if they are missing.
 
  
