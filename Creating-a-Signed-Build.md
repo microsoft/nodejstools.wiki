@@ -2,6 +2,7 @@
 
 # PreReqs
 * [Install MsBuildTools](https://www.microsoft.com/en-us/download/details.aspx?id=48159)
+* [Install Windows SDK](https://developer.microsoft.com/en-US/windows/downloads/windows-10-sdk)
 
 # Creating a Signed Build
 1. Log into the build machine (ask Sara or Bill for machine name and permissions)
