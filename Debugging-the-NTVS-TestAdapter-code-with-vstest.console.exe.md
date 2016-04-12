@@ -1,0 +1,13 @@
+This guide explains how NTVS contributors can try to debug the NTVS TestAdapter code when the test adapter is run under `vstest.console.exe`
+
+## Setting up the debugger
+1. [Get NTVS building locally](https://github.com/Microsoft/nodejstools/wiki/Build-Instructions)
+1. Open the `nodejstools` solution, and set launch target to `TestAdapter`
+1. Open the properties for the `TestAdapter` project and go to the `debug` tab.
+1. Use the following settings:
+
+  * `Start External Program` = `C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\CommonExtensions\Microsoft\TestWindow\vstest.console.exe`
+  * `Command line Arguments` = `"C:\FULL_PATH_TO_EXAMPLE_PROJ\Example.njsproj" /TestAdapterPath:".\BuildOutput\Debug14.0\Binaries\TestAdapter\"`
+
+## Issues
+* Breakpoints don't seem to be hit.
