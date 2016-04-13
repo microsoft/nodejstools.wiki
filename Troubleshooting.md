@@ -21,3 +21,6 @@ When you run into an issue, you can just copy and paste the last debug session o
 * Disable ReSharper (we are working with the ReSharper team to address the [memory/perf issues](http://nodejstools.codeplex.com/workitem/1584))
 * Disable McAfee on-access scanning for your global npm directory and project directory. 
 * Try marking your client-side code files using the "content" build action - see [Editing Client Side JavaScript from Node.js](http://nodejstools.codeplex.com/wikipage?title=Projects#editing-client-side-javascript-from-nodejs) for more details
+
+# NPM MAX_PATH Workarounds
+See https://github.com/Microsoft/nodejs-guidelines/blob/master/windows-environment.md#max_path-explanation-and-workarounds for details
