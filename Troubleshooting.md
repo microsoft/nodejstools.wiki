@@ -10,3 +10,14 @@ Then, during your debug sessions, output will be available in the **Node.js Tool
 ![image](https://cloud.githubusercontent.com/assets/762848/9069425/01571078-3a9e-11e5-9224-1d8b95016ecf.png)
 
 When you run into an issue, you can just copy and paste the last debug session output into a window (each debug session begins with a bunch of `------`s.
+
+
+# High Memory Usage Workarounds
+* Try switching to use ES6 Preview Intellisense in NTVS 1.2 Alpha.
+* Try disabling IntelliSense (Tools -> Options -> Text Editor -> Node.js -> IntelliSense)
+* If IntelliSense is to blame, try disabling IntelliSense for a specific package if you think that may be causing the issue. See [Ignoring Directories for Analysis](http://nodejstools.codeplex.com/wikipage?title=Projects#ignoring-directories-for-analysis) for full details. We recommend ignoring
+  * bower_components
+  * node_modules\core-js
+* Disable ReSharper (we are working with the ReSharper team to address the [memory/perf issues](http://nodejstools.codeplex.com/workitem/1584))
+* Disable McAfee on-access scanning for your global npm directory and project directory. 
+* Try marking your client-side code files using the "content" build action - see [Editing Client Side JavaScript from Node.js](http://nodejstools.codeplex.com/wikipage?title=Projects#editing-client-side-javascript-from-nodejs) for more details
