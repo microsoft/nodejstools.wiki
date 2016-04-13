@@ -8,6 +8,7 @@ This guide explains how NTVS contributors can try to debug the NTVS TestAdapter 
 
   * `Start External Program` = `C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\CommonExtensions\Microsoft\TestWindow\vstest.console.exe`
   * `Command line Arguments` = `"C:\FULL_PATH_TO_EXAMPLE_PROJ\Example.njsproj" /TestAdapterPath:".\BuildOutput\Debug14.0\Binaries\TestAdapter\"`
+  * `Working directory` = Point to location of local `TestFrameworks` directory -  `C:\PATH_TO_NTVS_SRC\Nodejs\Product\Nodejs\`
 
 ## Issues
 * Breakpoints don't seem to be hit.
