@@ -13,8 +13,9 @@ When you run into an issue, you can just copy and paste the last debug session o
 
 
 # High Memory Usage Workarounds
-* Try switching to use ES6 Preview Intellisense in NTVS 1.2 Alpha.
-* Try disabling IntelliSense (Tools -> Options -> Text Editor -> Node.js -> IntelliSense)
+* Change Intellisense levels (Tools -> Options -> Text Editor -> Node.js -> IntelliSense):
+  * Try switching to use ES6 Preview Intellisense in NTVS 1.2 Alpha.
+  * Try disabling IntelliSense 
 * If IntelliSense is to blame, try disabling IntelliSense for a specific package if you think that may be causing the issue. See [Ignoring Directories for Analysis](http://nodejstools.codeplex.com/wikipage?title=Projects#ignoring-directories-for-analysis) for full details. We recommend ignoring
   * bower_components
   * node_modules\core-js
