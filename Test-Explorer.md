@@ -147,7 +147,6 @@ Troubleshooting
 ---------------
 
 ### Running Visual Studio Test locally
-
 VSTS run tests with `vstest.console.exe`, you can try it on your box by running the following in Command Prompt.
 
 `"C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\CommonExtensions\Microsoft\TestWindow\vstest.console.exe" mytests\mytests.njsproj /TestAdapterPath:bin\ntvs`
