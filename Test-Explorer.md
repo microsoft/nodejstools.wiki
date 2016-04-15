@@ -123,6 +123,87 @@ Although this means a little extra setup if you don't want to use the set NTVS d
 
 For further general guidance on Mocha configuration and usage, see https://mochajs.org/
 
+Running Tests on Visual Studio Team Services
+============================================
+
+Mocha and other Node.js tests can run under Visual Studio Team Services with [Visual Studio Test](https://msdn.microsoft.com/library/vs/alm/build/steps/test/visual-studio-test) build task. Follow steps below to setup Visual Studio Test on your Build and Release Definitions.
+
+* Make sure NTVS is installed on your local dev box
+* Commit NTVS binaries to your repository
+  * Copy installed NTVS binaries from `C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\Extensions\Microsoft\Node.js Tools for Visual Studio\1.1` to your repository recursively, e.g. `/bin/ntvs/`, then commit
+* Under your Build or Release Definitions, add a Visual Studio Test build task
+  * TODO: Add image
+  * Set _Test Assembly_ to location of your `*.njsproj` project file, or a glob, e.g. `**\*.njsproj`
+  * Under _Advanced Execution Options_
+    * Set _Path to Custom Test Adaptors_ to `$(Build.SourcesDirectory)\bin\ntvs`
+    * Or alternatively, set _Other console options_ to `/TestAdapterPath:bin\ntvs`
+
+![Configuring Visual Studio Test task under VSTS](Images/VSTSConfiguringTestTask.png)
+
+Currently, when running tests under `vstest.console.exe`, MSBuild property `<VisualStudioVersion>` is hardcoded to `11.0`. It leads to missing target imports for `<Import Project="$(VSToolsPath)\Node.js Tools\Microsoft.NodejsTools.targets" />`.
+
+If NTVS is installed under 14.0 or 15.0, you can force it to `14.0` by adding `<VisualStudioVersion>14.0</VisualStudioVersion>` to the top of your `njsproj` project file.
+
+Troubleshooting
+---------------
+
+### Running Visual Studio Test locally
+
+VSTS run tests with `vstest.console.exe`, you can try it on your box by running the following in Command Prompt.
+
+`"C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\CommonExtensions\Microsoft\TestWindow\vstest.console.exe" mytests\mytests.njsproj /TestAdapterPath:bin\ntvs`
+
+It should show the output below.
+
+```
+Microsoft (R) Test Execution Command Line Tool Version 14.0.25123.0
+Copyright (c) Microsoft Corporation.  All rights reserved.
+
+Starting test execution, please wait...
+Information: Processing: C:\Users\JohnDoe\Source\Repos\mytests\test\basic-test.js
+
+Information:   Creating TestCase:C:\Users\JohnDoe\Source\Repos\mytests\test\basic-test.js::Basic test should run::Mocha
+
+Information: Processing finished for framework of Mocha
+
+Passed   Basic test should run
+
+Total tests: 1. Passed: 1. Failed: 0. Skipped: 0.
+Test Run Successful.
+Test execution time: 2.7491 Seconds
+```
+
+If any errors occurred, it will show up in the console log.
+
+### Run Visual Studio Test locally without running the actual test
+
+To test the compatibility between Visual Studio Test and NTVS Test Adapter, you can run `vstest.console.exe` without actually running the test.
+
+`"C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\CommonExtensions\Microsoft\TestWindow\vstest.console.exe" /ListTests:mytests\mytests.njsproj /TestAdapterPath:bin\ntvs`
+
+It should show the output below.
+
+```
+Microsoft (R) Test Execution Command Line Tool Version 14.0.25123.0
+Copyright (c) Microsoft Corporation.  All rights reserved.
+
+The following Tests are available:
+Information: Processing: C:\Users\JohnDoe\Source\Repos\mytests\test\basic-test.js
+
+
+Information:   Creating TestCase:C:\Users\JohnDoe\Source\Repos\mytests\test\basic-test.js
+::Basic test should run::Mocha
+
+Information: Processing finished for framework of Mocha
+
+    Basic test should run
+```
+
+### Node.js version
+
+Node.js version installed on your build agent could be different than the one running on your local dev box. Some newer ES6/ES7 syntax may fail when running on the build agent. The logic of selecting Node.js version can be found at [Nodejs/Product/Nodejs/Nodejs.cs](https://github.com/Microsoft/nodejstools/blob/master/Nodejs/Product/Nodejs/Nodejs.cs).
+
+
 Test Framework Extensibility
 ============================
 
