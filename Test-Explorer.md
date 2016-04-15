@@ -126,13 +126,12 @@ For further general guidance on Mocha configuration and usage, see https://mocha
 Running Tests on Visual Studio Team Services
 ============================================
 
-Mocha and other Node.js tests can run under Visual Studio Team Services with [Visual Studio Test](https://msdn.microsoft.com/library/vs/alm/build/steps/test/visual-studio-test) build task. Follow steps below to setup Visual Studio Test on your Build and Release Definitions.
+Mocha and other Node.js tests can run under Visual Studio Team Services with [Visual Studio Test](https://msdn.microsoft.com/library/vs/alm/build/steps/test/visual-studio-test) build task on a hosted and on-premise agent. You can follow steps below to enable Visual Studio Test on your Build and Release Definitions.
 
 * Make sure NTVS is installed on your local dev box
 * Commit NTVS binaries to your repository
   * Copy installed NTVS binaries from `C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\Extensions\Microsoft\Node.js Tools for Visual Studio\1.1` to your repository recursively, e.g. `/bin/ntvs/`, then commit
 * Under your Build or Release Definitions, add a Visual Studio Test build task
-  * TODO: Add image
   * Set _Test Assembly_ to location of your `*.njsproj` project file, or a glob, e.g. `**\*.njsproj`
   * Under _Advanced Execution Options_
     * Set _Path to Custom Test Adaptors_ to `$(Build.SourcesDirectory)\bin\ntvs`
