@@ -142,7 +142,6 @@ Mocha and other Node.js tests can run under Visual Studio Team Services with [Vi
 Currently, when running tests under `vstest.console.exe`, MSBuild property `<VisualStudioVersion>` is hardcoded to `11.0`. It leads to missing target imports for `<Import Project="$(VSToolsPath)\Node.js Tools\Microsoft.NodejsTools.targets" />`.
 
 If NTVS is installed under 14.0 or 15.0, you can force it to `14.0` by adding `<VisualStudioVersion>14.0</VisualStudioVersion>` to the top of your `njsproj` project file.
-![](Images/TestAdapterRunSelfHoseTest.png)
 
 Troubleshooting
 ---------------
