@@ -81,6 +81,7 @@ res.render('index'
 * Walk through the Test Explorer documentation:
   * https://github.com/Microsoft/nodejstools/wiki/Test-Explorer#test-explorer
 * Browser/Node.js-side editing
+  * Switch to `Full Intellisense` for Node.
   * Create a new directory named “hello”, and right click to add a new javascript item “item1.js” to the directory   
     * Verify that the directory display name changes to “hello (node)”
     * Verify that Ctrl + Space in item.js produces a completions list with “process” in it. 
