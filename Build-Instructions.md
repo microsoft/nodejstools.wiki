@@ -70,6 +70,8 @@ $ msbuild NodejsTools.sln /p:VsTarget=14.0 /p:VisualStudioVersion=14.0
 This creates a debug build of NTVS and installs it into an VS Experimental hive, but does not create an installer or affect your main VS installation.
 
 > ❗️**Important:** Building should complete with zero warnings or errors.
+>
+> ❗️**Important:** If you have any errors make sure that you use msbuild from `C:\Program Files (x86)\MSBuild\14.0\bin`. To ensure that you could run `$env:Path="C:\Program Files (x86)\MSBuild\14.0\bin;"+$env:Path` or `SET PATH=C:\Program Files (x86)\MSBuild\14.0\Bin\;%PATH%` from your shell.
 
 ### Release Build
 To create a release build, pass the `/p:Configuration=Release` flag to msbuild:
