@@ -127,6 +127,8 @@ Attaching the NTVS debugger entails walking through the VS "Attach to process" U
 
 ![Attach Qualifier](Images/DebuggingAdvancedAttachToProcessQualifier.png)
 
+> **🎵Note**: When entering the machine qualifier in Attach to Process, append `#ping=0` at the end of the tcp:// URL. This will prevent it from pinging the server, and just display one fake node.exe process; the connection will only be established once, when you click "Attach". ([source](http://nodejstools.codeplex.com/workitem/1368))
+
 * In 'Available Processes' select the target node.exe process and choose 'Attach'
 
 ![Attach Process](Images/DebuggingAdvancedAttachToProcessProcess.png)
