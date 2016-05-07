@@ -19,7 +19,7 @@ git clone https://github.com/YOUR_USER_NAME/nodejstools.git
 cd nodejstools
 ```
 
-## Selecting a Branch
+### Selecting a Branch
 There are two primary development branches:
 * `master`: new development (targeting VS2015 and VS vNext)
 * `v1.1.x`: patch release branch for v1.1 (targeting VS2012, VS2013, and VS2015)
