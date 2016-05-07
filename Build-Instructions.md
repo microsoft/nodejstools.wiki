@@ -28,35 +28,34 @@ Once you've cloned the repository, you can check out the appropriate branch by u
 
 ## Getting Ready to Build
 
-### 1. Install Visual Studio and Web Tools
+### 1. Install Visual Studio
 [Download and install Microsoft Visual Studio Community](https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx). You'll need VS 2015 to build NTVS for VS 2015, and VS 2013 to build NTVS for VS 2013. Instructions in this document describe how to build using VS 2015 - building with older versions is similar.
 
 You'll also need to install the Visual Studio Extensibility Tools (`Features / Common Tools / Visual Studio Extensibility Tools`) and Web Tools `Features / Windows and Web Development / Web Tools` components.
 
 ![image](https://cloud.githubusercontent.com/assets/762848/13416326/81d971f6-df16-11e5-93f2-ab76d19dfc4d.png)
 
-### 2. Run EnvironmentSetup.ps1 from an elevated command prompt
+### 2. Run `EnvironmentSetup.ps1`
 To execute environment setup, run
 ```powershell
 # from elevated cmd.exe
--ExecutionPolicy RemoteSigned .\EnvironmentSetup.ps1
+powershell -ExecutionPolicy RemoteSigned .\EnvironmentSetup.ps1
 ```
 
 Alternatively, you can follow the manual environment setup steps below.
 
-##### Manual Environment Setup Steps
-###### 1. Disable strong name verification for the Node.js Tools binaries
+> :bulb: **If you already have NTVS installed for all users then you will get an error while compiling.** The solution is to uninstall NTVS, or to reinstall it for the current user only. To install for the current user, install from the command line using `msiexec /i NodejsToolsInstaller.msi ALLUSERS=""`
 
-This can be done by merging the `Nodejs\Prerequisites\EnableSkipVerification.reg` file (or `Nodejs\Prerequisites\EnableSkipVerificationX86.reg`, depending on your own system).  This will install registry keys which disable strong name verification for the assemblies built by NTVS.  If you also want to use the installer you may need to stop and restart the Windows Installer service (from an elevated command prompt, type `net stop "Windows Installer"` and then `net start "Windows Installer"`).
+#### Manual Environment Setup Steps
+1. **Disable strong name verification for the Node.js Tools binaries**
 
-###### 2. Copy `Microsoft.NodejsTools.targets` from `Nodejs\Product\Nodejs` to `"C:\Program Files (x86)\MSBuild\Microsoft\VisualStudio\\{VS VERSION}\Node.js Tools\"`.
+  This can be done by merging the `Nodejs\Prerequisites\EnableSkipVerification.reg` file (or `Nodejs\Prerequisites\EnableSkipVerificationX86.reg`, depending on your own system).  This will install registry keys which disable strong name verification for the assemblies built by NTVS.  If you also want to use the installer you may need to stop and restart the Windows Installer service (from an elevated command prompt, type `net stop "Windows Installer"` and then `net start "Windows Installer"`).
 
-If this folder does not exist on your computer, which normally means you have never installed NTVS in this computer before, you can go ahead to create it.
+2. **Copy `Microsoft.NodejsTools.targets` from `Nodejs\Product\Nodejs` to `"C:\Program Files (x86)\MSBuild\Microsoft\VisualStudio\\{VS VERSION}\Node.js Tools\"`.**
 
-###### Other Notes
-* If you already have NTVS installed for all users then you will get an error while compiling. The solution is to uninstall NTVS, or to reinstall it for the current user only. To install for the current user, install from the command line using `msiexec /i NodejsToolsInstaller.msi ALLUSERS=""`
+  If this folder does not exist on your computer, which normally means you have never installed NTVS in this computer before, you can go ahead to create it.
 
-* Our automated tests use a separately installed tool for controlling Visual Studio.
+3. **Optional: Install automated test tools for controlling Visual Studio.**
 
   These can be installed by running `Common\Tests\Prerequisites\VSTestHost.msi` for each version of Visual Studio. Additionally, be sure to update Visual Studio's test settings to point to `Build\default.{VS VERSION}Exp.testsettings`
 
