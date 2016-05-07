@@ -28,14 +28,14 @@ Once you've cloned the repository, you can check out the appropriate branch by u
 
 ## Getting Ready to Build
 
-#### 1. Install Visual Studio and Web Tools
+### 1. Install Visual Studio and Web Tools
 [Download and install Microsoft Visual Studio Community](https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx). You'll need VS 2015 to build NTVS for VS 2015, and VS 2013 to build NTVS for VS 2013. Instructions in this document describe how to build using VS 2015 - building with older versions is similar.
 
 You'll also need to install the Visual Studio Extensibility Tools (`Features / Common Tools / Visual Studio Extensibility Tools`) and Web Tools `Features / Windows and Web Development / Web Tools` components.
 
 ![image](https://cloud.githubusercontent.com/assets/762848/13416326/81d971f6-df16-11e5-93f2-ab76d19dfc4d.png)
 
-#### 2. Run EnvironmentSetup.ps1 from an elevated command prompt
+### 2. Run EnvironmentSetup.ps1 from an elevated command prompt
 To execute environment setup, run
 ```powershell
 # from elevated cmd.exe
