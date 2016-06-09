@@ -111,11 +111,12 @@ Note: If a config file is not provided, Mocha will run with a sensible set of de
 We've added the ability to configure your mocha options by adding a config file to the project located at $(ProjectDirectory)\test\mocha.json. Adding the mocha.json file will result in the mocha tests running with the options specified. An example of a valid mocha.json file is:
 
 ```json
-  {
-      "ui": "tdd",
-      "timeout": 300000,
-      "reporter": "xunit"
-  }
+{
+    "ui": "tdd",
+    "timeout": 300000,
+    "reporter": "xunit",
+    "path": "optional path to where mocha is installed"
+}
 ```
 
 If you're used to running Mocha on the command line you'll notice we aren't using mocha.opts.
