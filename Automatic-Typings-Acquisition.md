@@ -1,4 +1,6 @@
-Starting with NTVS 1.2 Alpha for Visual Studio 2015, NTVS will automatically attempt to download typings for common Node packages in order to improve Javascript Intellisense. These typings show up in the `typings` directory and in the `tsd.json`. They will also be included in your Visual Studio projects.
+Starting with NTVS 1.2 for Visual Studio 2015, NTVS will automatically attempt to download typings for common Node packages in order to improve Javascript IntelliSense. These typings show up in the `typings` directory and in the `tsd.json`. They will also be included in your Visual Studio projects.
+
+![Automatic Typings Acquisition status bar](Images/12-es6-intellisense-status-bar.PNG)
 
 Downloading typings automatically enables a much better Intellisense experience for Javascript projects.
 
@@ -8,15 +10,32 @@ Types are automatically downloaded if all of the following are true:
 * You are using the NTVS 1.2 Alpha+.
 * You are on VS 2015 (not VS "15").
 * You have a Javascript project (not Typescript).
-* Intellisense level is set to "ES6 Preview".
+* Intellisense mode is "ECMAScript 6".
 
-> ❗️**Important**: Automatic typing acquisition cannot be disabled on its own. It is an important part of our modern Intellisense experience in VS 2015. The only way to turn off this behavior is by switching your NTVS Intellisense level to something other than "ES6 Preview".
+Typings are automatically downloaded for all existing Node.js packages, as well as any new packages that are installed.
 
 ## How are Typings Acquired?
-Typings are automatically acquired by NTVS whenever a new Node package is installed. The typings are downloaded using [TSD](http://definitelytyped.org/tsd/) and placed into a `typings` folder in each project, similar to the `node_modules` folder. A `tsd.json` file is also created to track the typings that are currently installed.
+Typings are automatically acquired by NTVS whenever a new Node package is installed. The typings are downloaded using [TSD](http://definitelytyped.org/tsd/) and placed into a `typings` folder in each project, similar to the `node_modules` folder. Optionally a `tsd.json` file can also be created to track which typings that are currently installed.
 
 Additionally, in VS 2015, the typings  files have to be included the Visual Studio project in order for them to actually be picked up by our new Typescript based language service.
 
-> 🎵**Note**: You can add both the `typings` directory and `tsd.json` to your `.gitignore` to exclude them from source control, but they have to stay in the Visual Studio solution. They are only required by the tooling and will be recreated by NTVS if they are missing.
+> 🎵**Note**: You can add the `typings` directory to your `.gitignore` to exclude it from source control, but this file must stay in the Visual Studio solution. This file is are only required by the NTVS tooling and will be recreated if it is missing.
 
- 
+## Configuring Automatic Typings Acquisition
+You can configure or disable automatic typings acquisition by going to `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense`. Make sure you are in ECMAScript 6 IntelliSense mode.
+
+![Automatic Typings Acquisition options pane](Images/12-es6-intellisense-options-pane.PNG)
+
+
+**Automatically add IntelliSense typings folder to Node.js projects**
+
+Should typings be downloaded automatically and included in your project?
+
+
+**Show status bar after adding new typings folder to project**
+
+Should NTVS show the yellow info bar in the solution explorer when typings are first added to a project?
+
+**Save changes to tsd.json config file**
+
+Should automatic typings acquisition create or update a `tsd.json` with information about which typings are installed?

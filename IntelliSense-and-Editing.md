@@ -44,3 +44,19 @@ You can change the amount of CPU time and memory used or disable it completely i
 # IntelliSense on NTSV 1.2
 NTVS 1.2 offers the same completions, signature help, and quick info as NTVS 1.1, but uses the new Typescript based Salsa analysis engine by default. Salsa offers much better performance and supports ES6 language features.
 
+### IntelliSense Modes
+NTSV 1.2 has two primary IntelliSense modes: `ECMAScript 6` and `ECMAScript 5`. You can switch between these modes in `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense`
+
+`ECMAScript 6` is the modern IntelliSense experience. It is recommended for all users, as it supports ES6 code and is more performant.
+
+![NTVS 1.2 IntelliSense modes](Images/12-es6-intellisense-options-pane.PNG)
+
+`ECMAScript 5` is the legacy IntelliSense experience, offering the same features as NTVS 1.1 and 1.0. This will use our old static analysis engine by default. We strongly recommend against using this mode, unless you are come from NTVS 1.1 and `ECMAScript 6` does not support a feature you rely on.
+
+![NTVS 1.2 IntelliSense modes](Images/12-es5-intellisense-options-pane.PNG)
+
+
+### Automatic Typings Acquisition
+In ECMAScript IntelliSense mode, NTVS will attempt to automatically download and save typings info to your project. This metadata significantly improves the IntelliSense experience.
+
+[See this page for more info about automatic typings acquisition](Automatic-Typings-Acquisition).
