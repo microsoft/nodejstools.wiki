@@ -19,7 +19,7 @@ Typings are automatically acquired by NTVS whenever a new Node package is instal
 
 Additionally, in VS 2015, the typings  files have to be included the Visual Studio project in order for them to actually be picked up by our new Typescript based language service.
 
-> 🎵**Note**: You can add the `typings` directory to your `.gitignore` to exclude it from source control, but this file must stay in the Visual Studio solution. This file is are only required by the NTVS tooling and will be recreated if it is missing.
+> 🎵**Note**: You can add the `typings` directory to your `.gitignore` to exclude it from source control, but this folder must stay in the Visual Studio solution. 
 
 ## Configuring Automatic Typings Acquisition
 You can configure or disable automatic typings acquisition by going to `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense`. Make sure you are in ECMAScript 6 IntelliSense mode.
