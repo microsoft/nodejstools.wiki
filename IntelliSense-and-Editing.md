@@ -13,7 +13,7 @@ Completions are a list of words shown while typing and can be used to quickly co
 
 ![Simple completion](Images/CompletionSimple.png)
 
-(To prevent completions from appearing automatically, disable Tools -> Options -> Text Editor -> Node.js -> General -> Auto list members. You can still manually show completions by pressing Ctrl+J or Ctrl+Space.)
+(To prevent completions from appearing automatically, disable `Tools -> Options -> Text Editor -> Node.js -> General -> Auto list members`. You can still manually show completions by pressing Ctrl+J or Ctrl+Space.)
 
 With a list open, you can search for the completion you want using the arrow keys, the mouse, or by continuing to type. As you type more letters, the list is further filtered to show likely completions.
 
