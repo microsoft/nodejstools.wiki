@@ -19,7 +19,6 @@ See **"Features in-Depth"** below for more information on TypeScript support, ru
 
 # Features In-Depth
 * **[IntelliSense and Editing](IntelliSense-and-Editing)**
-  * [ES6 IntelliSense Preview](ES6-IntelliSense-Preview-in-NTVS-1.1)
 * **[Debugging](Debugging)**
   * [Basic Debugging](Debugging#basic-debugging)
     * [Breakpoints, call stacks, understanding your application state, and more](Debugging#basic-debugging)
