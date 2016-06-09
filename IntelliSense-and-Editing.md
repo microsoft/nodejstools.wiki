@@ -1,13 +1,13 @@
-# The Editor
-When developing, most of your time is spent in the text editor. Node.js Tools provides a rich editor with functionality to help you be more productive, such as syntax highlighting, identifier and member completion, signature help, method overrides, and search and navigation. A background analysis engine runs your code in the background to determine the possible members of each variable, ensuring that the information provided is accurate and up to date. Note that this analysis is independent of the nodejs version in use.
+NTVS IntelliSense provides helpful info about code to help you write and understand Node.js programs.
 
-This section will cover the most commonly used editor features in more detail.
+* [IntelliSense on NTSV 1.2]()
+* [IntelliSense on NTSV 1.1 and 1.0]()
 
-## IntelliSense
-IntelliSense exposes results of analyzing your programs in three different forms: completions, signature help, and quick info.
+# IntelliSense on NTSV 1.1 and 1.0
+NTVS exposes three helpful sources of IntelliSense while writing your program: completions, signature help, and quick info. 
 
 ### Completions
-Completions are shown as a list of words that may be entered at your current location. The lists are based on the context and are filtered to avoid showing options that are incorrect or distracting. Completions can be shown at any time by pressing Ctrl+J or Ctrl+Space, or may be triggered automatically by certain functions (such as `require`) or operators (such as a period / full stop).
+Completions are a list of words shown while typing and can be used to quickly complete names or expressions. The words shown are based on the context and are filtered to avoid showing options that are incorrect or distracting. Completions can be shown at any time by pressing Ctrl+J or Ctrl+Space, or may be triggered automatically.
 
 ![Simple completion](Images/CompletionSimple.png)
 
@@ -35,4 +35,10 @@ Signature help is displayed when writing a function call, and includes any docum
 ### Settings
 The new analysis engine introduced in NTVS Beta 2 should do a better job of providing completions in larger projects and should be faster to provide those completions.
 
-You can change the amount of CPU time and memory used or disable it completely in Tools -> Options -> Text Editor -> Node.js -> IntelliSense.
+You can change the amount of CPU time and memory used or disable it completely in `Tools -> Options -> Text Editor -> Node.js -> IntelliSense`.
+
+
+
+This page covers IntelliSense 
+* [ES6 IntelliSense Preview](ES6-IntelliSense-Preview-in-NTVS-1.1)
+
