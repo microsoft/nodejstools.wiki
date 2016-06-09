@@ -1,4 +1,4 @@
-Starting with NTVS 1.2 for Visual Studio 2015, NTVS will automatically attempt to download typings for common Node packages in order to improve Javascript IntelliSense. These typings show up in the `typings` directory and in the `tsd.json`. They will also be included in your Visual Studio projects.
+Starting with NTVS 1.2 for Visual Studio 2015, NTVS will automatically attempt to download typings for common Node packages in order to improve Javascript IntelliSense. These typings show up as the `typings` directory in your project and they will also be included in your Visual Studio projects.
 
 ![Automatic Typings Acquisition status bar](Images/12-es6-intellisense-status-bar.PNG)
 
