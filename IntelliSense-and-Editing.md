@@ -1,7 +1,7 @@
 NTVS IntelliSense provides helpful info about code to help you write and understand Node.js programs.
 
-* [IntelliSense on NTSV 1.2]()
-* [IntelliSense on NTSV 1.1 and 1.0]()
+* [IntelliSense on NTSV 1.2](#intellisense-on-ntsv-12)
+* [IntelliSense on NTSV 1.1 and 1.0](#intellisense-on-ntsv-11-and-10)
 
 # IntelliSense on NTSV 1.1 and 1.0
 NTVS exposes three helpful sources of IntelliSense while writing your program: completions, signature help, and quick info.
