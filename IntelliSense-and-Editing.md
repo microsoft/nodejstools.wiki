@@ -1,7 +1,8 @@
 NTVS IntelliSense provides helpful info about code to help you quickly understand and write Node.js programs.
 
-* [IntelliSense on NTSV 1.2](#intellisense-on-ntsv-12)
 * [IntelliSense on NTSV 1.1 and 1.0](#intellisense-on-ntsv-11-and-10)
+* [IntelliSense on NTSV 1.2](#intellisense-on-ntsv-12)
+
 
 # IntelliSense on NTSV 1.1 and 1.0
 NTVS exposes three helpful sources of IntelliSense while writing your program: completions, signature help, and quick info.
@@ -38,3 +39,7 @@ Signature help is displayed when writing a function call, and includes any docum
 The new analysis engine introduced in NTVS Beta 2 should do a better job of providing completions in larger projects and should be faster to provide those completions.
 
 You can change the amount of CPU time and memory used or disable it completely in `Tools -> Options -> Text Editor -> Node.js -> IntelliSense`.
+
+
+# IntelliSense on NTSV 1.2
+
