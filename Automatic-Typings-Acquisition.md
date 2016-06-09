@@ -29,7 +29,7 @@ You can configure or disable automatic typings acquisition by going to `Tools ->
 
 **Automatically add IntelliSense typings folder to Node.js projects**
 
-Should typings be acquired automatically?
+Should typings be downloaded automatically and included in your project?
 
 
 **Show status bar after adding new typings folder to project**
