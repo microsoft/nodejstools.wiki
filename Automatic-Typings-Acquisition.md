@@ -27,7 +27,8 @@ You can configure or disable automatic typings acquisition by going to `Tools ->
 ![Automatic Typings Acquisition options pane](Images/12-es6-intellisense-options-pane.PNG)
 
 
-**Automatically add IntelliSense typings folder to Node.js projects** - Should typings be acquired automatically?
+**Automatically add IntelliSense typings folder to Node.js projects**
+Should typings be acquired automatically?
 
 **Show status bar after adding new typings folder to project** - Should NTVS show the yellow info bar in the solution explorer when typings are first added to a project?
 
