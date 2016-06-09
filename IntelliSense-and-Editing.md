@@ -32,7 +32,7 @@ Signature help is displayed when writing a function call, and includes any docum
 
 ![Signature help](Images/SignatureHelp.png)
 
-(To stop automatically showing signature help, disable Tools -> Options -> Text Editor -> Node.js -> General -> Parameter information. You can still manually display signature help by pressing Ctrl+Shift+Space.)
+(To stop automatically showing signature help, disable `Tools -> Options -> Text Editor -> Node.js -> General -> Parameter information`. You can still manually display signature help by pressing Ctrl+Shift+Space.)
 
 ### Settings
 The new analysis engine introduced in NTVS Beta 2 should do a better job of providing completions in larger projects and should be faster to provide those completions.
