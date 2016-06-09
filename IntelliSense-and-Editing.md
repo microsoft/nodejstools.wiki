@@ -4,7 +4,9 @@ NTVS IntelliSense provides helpful info about code to help you write and underst
 * [IntelliSense on NTSV 1.1 and 1.0]()
 
 # IntelliSense on NTSV 1.1 and 1.0
-NTVS exposes three helpful sources of IntelliSense while writing your program: completions, signature help, and quick info. The default IntelliSense mode in NTVS 1.1 uses a static analysis engine that supports ECMAScript 5 code. If you are running into performance problems or want to work with ES6 code, you can try upgrading to NTVS 1.2+ or try enabling [ES6 IntelliSense Preview](ES6-IntelliSense-Preview-in-NTVS-1.1) on NTVS 1.1.
+NTVS exposes three helpful sources of IntelliSense while writing your program: completions, signature help, and quick info.
+
+NTVS 1.1 uses a static analysis engine by default. This offers a rich and comprehensive IntelliSense experience for ECMAScript code, but also can use a lot of memory and cpu. If you are running into performance problems with NTVS or are working with ES6 code, try upgrading to NTVS 1.2+ or try enabling [ES6 IntelliSense Preview](ES6-IntelliSense-Preview-in-NTVS-1.1) on NTVS 1.1.
 
 ### Completions
 Completions are a list of words shown while typing and can be used to quickly complete names or expressions. The words shown are based on the context and are filtered to avoid showing options that are incorrect or distracting. Completions can be shown at any time by pressing Ctrl+J or Ctrl+Space, or may be triggered automatically.
@@ -36,4 +38,3 @@ Signature help is displayed when writing a function call, and includes any docum
 The new analysis engine introduced in NTVS Beta 2 should do a better job of providing completions in larger projects and should be faster to provide those completions.
 
 You can change the amount of CPU time and memory used or disable it completely in `Tools -> Options -> Text Editor -> Node.js -> IntelliSense`.
-
