@@ -22,7 +22,10 @@ Additionally, in VS 2015, the typings  files have to be included the Visual Stud
 > 🎵**Note**: You can add the `typings` directory to your `.gitignore` to exclude it from source control, but this file must stay in the Visual Studio solution. This file is are only required by the NTVS tooling and will be recreated if it is missing.
 
 ## Configuring Automatic Typings Acquisition
+You can configure or disable automatic typings acquisition by going to `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense`. Make sure you are in ECMAScript 6 IntelliSense mode.
+
+![Automatic Typings Acquisition options pane](Images/12-es6-intellisense-options-pane.PNG)
 
 
-
+* `Automatically add IntelliSense typings folder to Node.js projects` - Enables or disables automatic typings acquisition.
  
