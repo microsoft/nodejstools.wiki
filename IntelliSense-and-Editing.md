@@ -42,4 +42,5 @@ You can change the amount of CPU time and memory used or disable it completely i
 
 
 # IntelliSense on NTSV 1.2
+NTVS 1.2 offers the same completions, signature help, and quick info as NTVS 1.1, but uses the new Typescript based Salsa analysis engine by default. Salsa offers much better performance and supports ES6 language features.
 
