@@ -4,7 +4,7 @@ NTVS IntelliSense provides helpful info about code to help you quickly understan
 * [IntelliSense in Node.js Tools 1.2](#intellisense-on-ntvs-12)
 
 
-# IntelliSense on NTVS 1.1 and 1.0
+# IntelliSense on NTVS 1.1 and 1.0 (ES5 IntelliSense)
 NTVS exposes three helpful sources of IntelliSense while writing your program: completions, signature help, and quick info.
 
 NTVS 1.1 uses a static analysis engine by default. This offers a rich and comprehensive IntelliSense experience for ECMAScript code, but also can use a lot of memory and cpu. If you are running into performance problems with NTVS or are working with ES6 code, try upgrading to NTVS 1.2+ or try enabling [ES6 IntelliSense Preview on NTVS 1.1](ES6-IntelliSense-Preview-in-NTVS-1.1).
