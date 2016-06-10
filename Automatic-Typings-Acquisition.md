@@ -12,7 +12,9 @@ Types are automatically downloaded if all of the following are true:
 * You have a Javascript project (not Typescript).
 * Intellisense mode is "ECMAScript 6".
 
-Typings are automatically downloaded for all existing Node.js packages, as well as any new packages that are installed. For instance, if you `npm install` the `express` module, the `express.d.ts` will be automatically downloaded from DefinitelyTyped and included in your project, and you'll be able to see the relevant completions next time you 'require' the module. 
+Typings are automatically downloaded for all existing Node.js packages, as well as any new packages that are installed. F
+
+For instance, if you `npm install` the `express` module, the `express.d.ts` will be automatically downloaded from DefinitelyTyped and included in your project, and you'll be able to see the relevant completions next time you 'require' the module. 
 ![image](https://cloud.githubusercontent.com/assets/762848/15947951/0eed5374-2e53-11e6-974d-01decaa6842b.png)
 
 ## How are Typings Acquired?
