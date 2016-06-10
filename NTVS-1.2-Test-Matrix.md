@@ -209,25 +209,47 @@ Switch to `ECMAScript 5` intellisense in `Tools -> Options` and then `Text Edito
 
 ---
 
-### Interactive Window
+### Interactive Window in Simple Project
+Interactive window can evaluate expressions and run simple npm commands.
 
 ##### Prerequisites
 Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
 
 ##### Testing
+* With an open project.
 * Open the Node.js Interactive Window using `Ctrl+K`, `N`
      - [ ] **⭐Expected:** Node.js Interactive window should now be open with no error messages.
 
-* Run `[1, 2, 3].map(function(x) { return x * x; })`
+* Run `var a= [1, 2, 3].map(function(x) { return x * x; })`
     - [ ] **⭐Expected:** The result `[ 1, 4, 9]` is printed
 
 * Press the up arrow.
-    - [ ] **⭐Expected:** The previous command (`[1, 2, 3].map(function(x) { return x * x; })`) should now be in the active buffer.
+    - [ ] **⭐Expected:** The previous command (`var a = [1, 2, 3].map(function(x) { return x * x; })`) should now be in the active buffer.
+
+* Clear the active buffer and enter `a`.
+    - [ ] **⭐Expected:** The result `[ 1, 4, 9]` is printed again.
 
 * Run `.npm install azure --save-dev` in the interactive window and wait for the command to complete
     - [ ] **⭐Expected:** There are no error or warning messages.
     - [ ] **⭐Expected:** The output is readable and doesn’t include any odd characters.
     - [ ] **⭐Expected:** An entry for `azure` is now listed in the `npm -> Dev` node in Solution Explorer.
+
+---
+
+### Interactive Window without any open Projects
+Interactive window can evaluate expressions when no projects are loaded
+
+##### Prerequisites
+None
+
+
+##### Testing
+* Without any open project (such as first boot of VS)
+* Open the Node.js Interactive Window using `Ctrl+K`, `N`
+     - [ ] **⭐Expected:** Node.js Interactive window should now be open with no error messages.
+
+* Run `var a= [1, 2, 3].map(function(x) { return x * x; })`
+    - [ ] **⭐Expected:** The result `[ 1, 4, 9]` is printed
 
 ---
 
