@@ -121,6 +121,64 @@ res.render('index'
 
 ---
 
+### Basic Debugger Stepping 
+Checks basic debug stepping
+
+##### Prerequisites
+Create a new, blank console Javascript application.
+
+##### Testing
+* In `index.js`, enter the following text:
+
+```js
+function count(remaining) {
+    if (remaining <= 0)
+	return 0;
+    return remaining + count(remaining - 1);
+}
+
+var sum = 0;
+sum = count(3);
+sum = count(5);
+```
+
+* Set a breakpoint in `count` on the line `sum = count(3);`
+* Start debugging the program.
+    - [ ] **⭐Expected:** Program runs to the line `sum = count(3);`
+
+* Hover over the `sum` variable in the source text.
+    - [ ] **⭐Expected:** A value of `3` is displayed. 
+
+* Hit `step over` in the debugger:
+    - [ ] **⭐Expected:** the program continues to the line `sum = count(5);`
+    - [ ] **⭐Expected:** Hovering over `sum now shows a value of `6`. 
+
+* Now hit `step into` in the debugger.
+    - [ ] **⭐Expected:** The debugger is now on the first line of the `count` function.
+    - [ ] **⭐Expected:** The callstack window lists an entry for `count` at the top of the stack.
+    - [ ] **⭐Expected:** The value of remaining is 5.
+
+* Hit `step over` to get to the line `return remaining + count(remaining - 1);` and then hit `step into` again
+    - [ ] **⭐Expected:** The debugger is now on the first line of the `count` function again.
+    - [ ] **⭐Expected:** The callstack window list two entries for count on the top of the stack.
+    - [ ] **⭐Expected:** The value of remaining is now 4.
+
+
+* Hit `step out` in the debugger:
+    - [ ] **⭐Expected:** The debugger is now on the last line of the `count` function.
+    - [ ] **⭐Expected:** The callstack window lists one entry for `count` at the top of the stack.
+    - [ ] **⭐Expected:** The value of remaining is 5.
+
+* Hit `step out` once again:
+    - [ ] **⭐Expected:** The debugger is now on the line `sum = count(5)`
+    - [ ] **⭐Expected:** The callstack does not have any entries for count.
+
+* Hit `step over` once:
+    - [ ] **⭐Expected:** The debugger is now on the line after `sum = count(5)`
+    - [ ] **⭐Expected:** The value of sum is `15`
+
+---
+
 ### Profiling 
 Checks basic profiling functionality.
 
