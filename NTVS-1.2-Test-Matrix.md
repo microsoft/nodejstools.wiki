@@ -230,3 +230,38 @@ Complete after *Create New Project*, and make sure to run this scenario for all 
     - [ ] **⭐Expected:** An entry for `azure` is now listed in the `npm -> Dev` node in Solution Explorer.
 
 ---
+
+### Automatic Typings Acquisition for new Javascript Project
+
+##### Prerequisites
+Make sure `ECMAScript 6` IntelliSense is enabled in `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense` 
+
+##### Testing
+* Go to `File -> New -> New Project`
+
+* Select the `Templates -> JavaScript -> Node.js -> Basic Node.js Express 4 App` template
+
+* Save the new project in `c:\src` as `NewNodeExpressApp` (delete any existing projects with this name if they exist)
+
+    - [ ] **⭐Expected:** New project should open in Visual Studio without any error messages.
+
+* Wait for `npm install` to complete:
+
+     - [ ] **⭐Expected:** [A yellow bar like this should show up in the solution explorer](https://github.com/Microsoft/nodejstools/wiki/Automatic-Typings-Acquisition)
+    - [ ] **⭐Expected:** A `typings` file should have been added to the project and included in Visual Studio. Verify that it contains files for `node` and `express`
+
+* Open the  `app.js` top level file.
+
+* At the end of the file, type `path.`
+    - [ ] **⭐Expected:** After typing the `.`, you should see a list of completions for `path`, including `basename` and `delimiter`
+
+* Now type `app.`
+    - [ ] **⭐Expected:** After typing the `.`, you should see a list of completions for the express app, including `all` and `apply`
+
+
+##### Other Cases 💼
+* Turn off Automatic typings acquisition in  `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense` with `Automatically add IntelliSense typings folder to Node.js project`. Try running through the same scenario. You should NOT see a yellow warning and a `typings` file should NOT be included in the project now.
+
+* Switch to `ECMAScript 5` IntelliSense in `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense` and try running through the same scenario. You should NOT see a yellow warning and a `typings` file should NOT be included in the project now.
+
+---
