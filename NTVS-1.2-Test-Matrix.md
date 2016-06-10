@@ -1,4 +1,4 @@
-Manual Testing Matrix and Test Scenarios for NTVS 1.2
+Manual testing matrix and test scenarios for NTVS 1.2
 
 
 # Setup
