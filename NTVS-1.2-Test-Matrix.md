@@ -78,7 +78,7 @@ Checks creation of new NTVS projects from templates.
 
 
 ### Basic Usage
-Checks basic running and debugging functionality. Complete after *Create New Project*, and make sure to run this scenario for both templates.
+Checks basic running and debugging functionality. Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
 
 * Set a breakpoint in app.js on the line (or app.ts):
 
@@ -102,13 +102,17 @@ res.render('index'
 
 * Continue program execution.
 
-- [ ] **⭐Expected:** In the browser, the page now loads successfully.
+    - [ ] **⭐Expected:** In the browser, the page now loads successfully.
 
 
-### 
-* Walk through the “Profiling” and “Start your profiling session” sections in the Profiling docs, and verify things look as they do in the screenshots
-  * https://github.com/Microsoft/nodejstools/wiki/Profiling#profiling 
-  * https://github.com/Microsoft/nodejstools/wiki/Profiling#start-your-profiling-session
+### Profiling 
+Checks basic profiling functionality. Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
+
+* Walk through the “Profiling” and “Start your profiling session” sections in the Profiling docs.
+
+ [ ] **⭐Expected:** Verify results look like they do in these screenshots: ![screenshot 1](Profiling#profiling), ![screenshot 2](Profiling#start-your-profiling-session)
+
+### TODO
 * Walk through the “Browsing/Installing new npm packages in the GUI” section
   * https://github.com/Microsoft/nodejstools/wiki/Npm-Integration#browsinginstalling-new-npm-packages-in-the-gui 
   * Try different VS themes, and make sure things are readable and nothing looks out of place.
