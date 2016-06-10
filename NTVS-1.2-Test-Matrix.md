@@ -204,6 +204,8 @@ item.
 
 - [ ] **⭐Expected:** List of completions should be displayed after typing the `.` in `item.`, starting with `a` and `b`.
 
+##### Other Cases 💼
+Switch to `ECMAScript 5` intellisense in `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense` and make sure `Full IntelliSense` is selected. Start the scenario from scratch and try running through it again.
 
 ---
 
