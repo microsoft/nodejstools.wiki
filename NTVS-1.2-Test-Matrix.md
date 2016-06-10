@@ -60,6 +60,11 @@
 ### Create New Project
 Checks creation of new NTVS projects from templates.
 
+##### Prerequisites
+None
+
+##### Testing
+
 * Go to `File -> New -> Project`
 
 * Select the `Templates -> JavaScript -> Node.js -> Starter Azure Node.js Express 3` template
@@ -74,7 +79,7 @@ Checks creation of new NTVS projects from templates.
     - [ ] **⭐Expected:** No error messages were printed to the output pane.
     - [ ] **⭐Expected:** `express`, `jade` and `stylus` are listed under the `npm` node of the solution explorer.
 
-##### 💼Other Cases
+##### Other Cases 💼
 
 Also run through this entire scenario using a new Typescript project, from the template:  `Templates -> TypeScript -> Node.js -> Starter Azure Node.js Express 3`
 
