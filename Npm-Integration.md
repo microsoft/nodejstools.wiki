@@ -10,7 +10,7 @@ There are several ways you can work with npm in Node.js Tools for Visual Studio:
 
 All of them will work together and synchronize with the project system. Let's take a look.
 
-> 🎥**Video:** [npm in NTVS Walkthrough Video](https://www.youtube.com/watch?v=SaOnGN6byeo)
+> 🎥 **Video:** [npm in NTVS Walkthrough Video](https://www.youtube.com/watch?v=SaOnGN6byeo)
 
 ### npm in the command prompt
 
