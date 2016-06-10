@@ -234,7 +234,7 @@ Complete after *Create New Project*, and make sure to run this scenario for all 
 ### Automatic Typings Acquisition for new Javascript Project
 
 ##### Prerequisites
-Make sure `ECMAScript 6` IntelliSense is enabled in `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense` 
+Make sure `ECMAScript 6` IntelliSense is enabled in `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense`
 
 ##### Testing
 * Go to `File -> New -> New Project`
@@ -257,7 +257,6 @@ Make sure `ECMAScript 6` IntelliSense is enabled in `Tools -> Options` and then 
 
 * Now type `app.`
     - [ ] **⭐Expected:** After typing the `.`, you should see a list of completions for the express app, including `all` and `apply`
-
 
 ##### Other Cases 💼
 * Turn off Automatic typings acquisition in  `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense` with `Automatically add IntelliSense typings folder to Node.js project`. Try running through the same scenario. You should NOT see a yellow warning and a `typings` file should NOT be included in the project now.
