@@ -9,10 +9,10 @@ Types are automatically downloaded if all of the following are true:
 
 * You are using the NTVS 1.2 Alpha+.
 * You are on VS 2015 (not VS "15").
-* You have a Javascript project (not Typescript).
+* You have a JavaScript project (not Typescript).
 * Intellisense mode is "ECMAScript 6".
 
-Typings are automatically downloaded for all existing Node.js packages, as well as any new packages that are installed. F
+Typings are automatically downloaded for all existing Node.js packages, as well as any new packages that are installed.
 
 For instance, if you `npm install` the `express` module, the `express.d.ts` will be automatically downloaded from DefinitelyTyped and included in your project, and you'll be able to see the relevant completions next time you 'require' the module. 
 ![image](https://cloud.githubusercontent.com/assets/762848/15947951/0eed5374-2e53-11e6-974d-01decaa6842b.png)
@@ -20,9 +20,9 @@ For instance, if you `npm install` the `express` module, the `express.d.ts` will
 ## How are Typings Acquired?
 Typings are automatically acquired by NTVS whenever a new Node package is installed. The typings are downloaded using [TSD](http://definitelytyped.org/tsd/) and placed into a `typings` folder in each project, similar to the `node_modules` folder. Optionally a `tsd.json` file can also be created to track which typings that are currently installed.
 
-Additionally, in VS 2015, the typings  files have to be included the Visual Studio project in order for them to actually be picked up by our new Typescript based language service.
+Additionally, in VS 2015, the typings  files must be included the Visual Studio project in order for them to actually be picked up by our new Typescript based language service. In Visual Studio "15" Preview, the files are cached in a global location. 
 
-> 🎵**Note**: You can add the `typings` directory to your `.gitignore` to exclude it from source control, but this folder must stay in the Visual Studio solution. 
+> 🎵**Note**: You can add the `typings` directory to your `.gitignore` to exclude it from source control, but this folder must remain referenced in the Visual Studio project. 
 
 ## Configuring Automatic Typings Acquisition
 You can configure or disable automatic typings acquisition by going to `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense`. Make sure you are in ECMAScript 6 IntelliSense mode.
