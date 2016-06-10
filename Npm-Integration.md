@@ -1,5 +1,3 @@
-## npm
-
 One of the best things about Node.js is its extensive package ecosystem. **npm** allows you to install and manage packages for use in your Node.js apps (among other things). We'll assume you're familiar with basic npm functionality, otherwise check out [npmjs.org](http://npmjs.org) to learn more.
 
 There are several ways you can work with npm in Node.js Tools for Visual Studio:
@@ -50,7 +48,7 @@ The first time you open the dialog, it'll start downloading the entire npm catal
 
 ![Install Packages GUI](Images/npm-loading-package-list.png)
 
-The package cache is now stored in a database, so so future refreshes are iterative. If you've tried to refresh a couple times with no luck, we suggest clearing your cache first by navigating to <span class="menu">Tools</span> → <span class="menu">Options</span>Options> → <span class="menu">Node.js Tools</span> → <span class="menu">Npm</span>.
+The package cache is now stored in a database, so so future refreshes are iterative. If you've tried to refresh a couple times with no luck, we suggest clearing your cache first by navigating to `Tools -> Options`, then `Node.js Tools -> Npm`
 
 ![npm Options Dialog](Images/npm-options-dialog.png)
 
@@ -119,7 +117,6 @@ Of course, that's not all you can do... Right click on a package node or the npm
 - **Update package(s)** to the latest version
 - **Uninstall a package** uninstalls package and removes from package.json (only available on package nodes)
 
-
     ![npm Node Options](Images/npm-solution-explorer-context-menu.png)
 
 Note that these options are unavailable for sub-modules.
@@ -134,11 +131,9 @@ If you've already installed some packages you'll have seen that we capture and d
 
 3. You should see something similar to the following:
 
-
-	![npm Log](Images/npm-log.png)
-
+    ![npm Log](Images/npm-log.png)
 
 This is handy for debugging your own npm-related issues (and helping us debug ours.)
 
 ### Happy package-managing!
-Comments, compliments, complaints? We'd love to hear your [feedback](github.com/microsoft/nodejstools/issues).
+Comments, compliments, complaints? We'd love to hear your [feedback](github.com/microsoft/nodejstools/issues)
