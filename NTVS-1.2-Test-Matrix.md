@@ -217,7 +217,7 @@ Complete after *Create New Project*, and make sure to run this scenario for all 
      - [ ] **⭐Expected:** Node.js Interactive window should now be open with no error messages.
 
 * Run `.npm install azure --save-dev` in the interactive window and wait for the command to complete
-    - [ ] **⭐Expected:** there are no error or warning messages.
+    - [ ] **⭐Expected:** There are no error or warning messages.
     - [ ] **⭐Expected:** The output is readable and doesn’t include any odd characters.
     - [ ] **⭐Expected:** An entry for `azure` is now listed in the `npm -> Dev` node in Solution Explorer.
 
