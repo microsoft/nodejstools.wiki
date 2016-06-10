@@ -220,11 +220,11 @@ Complete after *Create New Project*, and make sure to run this scenario for all 
 * Open the Node.js Interactive Window using `Ctrl+K`, `N`
      - [ ] **⭐Expected:** Node.js Interactive window should now be open with no error messages.
 
-* Run `var a= [1, 2, 3].map(function(x) { return x * x; })`
+* Run `var a; a = [1, 2, 3].map(function(x) { return x * x; })`
     - [ ] **⭐Expected:** The result `[ 1, 4, 9]` is printed
 
 * Press the up arrow.
-    - [ ] **⭐Expected:** The previous command (`var a = [1, 2, 3].map(function(x) { return x * x; })`) should now be in the active buffer.
+    - [ ] **⭐Expected:** The previous command (`var a; a = [1, 2, 3].map(function(x) { return x * x; })`) should now be in the active buffer.
 
 * Clear the active buffer and enter `a`.
     - [ ] **⭐Expected:** The result `[ 1, 4, 9]` is printed again.
@@ -248,7 +248,7 @@ None
 * Open the Node.js Interactive Window using `Ctrl+K`, `N`
      - [ ] **⭐Expected:** Node.js Interactive window should now be open with no error messages.
 
-* Run `var a= [1, 2, 3].map(function(x) { return x * x; })`
+* Run `var a; a = [1, 2, 3].map(function(x) { return x * x; })`
     - [ ] **⭐Expected:** The result `[ 1, 4, 9]` is printed
 
 ---
