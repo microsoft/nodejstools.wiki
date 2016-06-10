@@ -268,3 +268,34 @@ Make sure `ECMAScript 6` IntelliSense is enabled in `Tools -> Options` and then 
 * Try Disabling the `Show status bar after adding typings` option and running the scenario again. A typings folder should be downloaded but no yellow status message should appear. 
 
 ---
+
+### Typings  are Automaticlly Acquired for newly installed packages.
+
+##### Prerequisites
+Make sure that *Automatic Typings Acquisition for new Javascript Project* works first.
+
+Make sure `ECMAScript 6` IntelliSense is enabled in `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense`
+
+##### Testing
+* In current project.
+* Open the `Node.js interactive Window`: `Tools -> Node.js Tools -> Node.js Interactive Window`
+* Run `.npm install underscore --save` in the interactive window and wait for the command to complete.
+    - [ ] **⭐Expected:** `underscore` should now be listed in the `npm` node of the Solution Explorer.
+
+* Check that typings were also installed for `underscore`
+    - [ ] **⭐Expected:** In the `typings` directory, there is a folder called `underscore` containing a file called `underscore.d.ts`.
+    - [ ] **⭐Expected:** The `underscore.d.ts` is also included in the project.
+
+* Open any Javascript file.
+
+* At the end of the file, type:
+```js
+var _ = require('underscore');
+_.
+```
+- [ ] **⭐Expected:** After typing the `.`, you should see a list of completions for `underscopre`, including `apply` and `first`
+
+##### Other Cases 💼
+Typings acquisition should not happen the same case listed in *Automatic Typings Acquisition for new Javascript Project*.
+
+---
