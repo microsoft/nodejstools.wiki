@@ -60,9 +60,11 @@
 ### Create New Project
 Checks creation of new NTVS projects from templates.
 
-* Create a new project using `File -> New -> Project`
-  * Select the `Templates -> JavaScript -> Node.js -> Starter Azure Node.js Express 3` template
-  * Save the new project in `c:\src` as `NewNodeJavascriptAzureProject` (delete any existing projects with this name if they exist)
+* Go to `File -> New -> Project`
+
+* Select the `Templates -> JavaScript -> Node.js -> Starter Azure Node.js Express 3` template
+
+* Save the new project in `c:\src` as `NewNodeJavascriptAzureProject` (delete any existing projects with this name if they exist)
 
     - [ ] **⭐Expected:** New project should open in Visual Studio without any error messages.
 
