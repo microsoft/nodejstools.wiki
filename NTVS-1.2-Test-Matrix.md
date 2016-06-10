@@ -263,4 +263,8 @@ Make sure `ECMAScript 6` IntelliSense is enabled in `Tools -> Options` and then 
 
 * Switch to `ECMAScript 5` IntelliSense in `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense` and try running through the same scenario. You should NOT see a yellow warning and a `typings` file should NOT be included in the project now.
 
+* Try creating an Express typescript project instead of a Javascript project. Typings should not be downloaded.
+
+* Try Disabling the `Show status bar after adding typings` option and running the scenario again. A typings folder should be downloaded but no yellow status message should appear. 
+
 ---
