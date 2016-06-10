@@ -1,6 +1,3 @@
-## Profiling
-
-
 Node.js Tools for Visual Studio takes advantage of V8 Profiling API's as well Visual Studio's Reporting features to give you a sense of where your program is spending its time. Here's a short program to illustrate:
 
 ```javascript
