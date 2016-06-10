@@ -171,11 +171,11 @@ Complete after *Create New Project*, and make sure to run this scenario for all 
     * Ensure you are in the `ECMAScript 6` IntelliSense mode (listed at the top of the options page). Switch to it if you are not. 
 
 * Create a new directory named `hello`.
-* Right click on the directory to add a new javascript item `item1.js`.
+* Right click on the directory to add a new javascript item `item1.js`
 
     - [ ] **⭐Expected:** `hello/item1.js` file should now exist and be open in editor.
 
-* Type `process.` in the `hello/item1.js` file 
+* Type `process.` in the `hello/item1.js` file
 
     - [ ] **⭐Expected:** After typing the `.`, you should see a list of completions.
 
