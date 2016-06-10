@@ -12,9 +12,8 @@ All of them will work together and synchronize with the project system. Let's ta
 
 > 🎥 **Video:** [npm in NTVS Walkthrough Video](https://www.youtube.com/watch?v=SaOnGN6byeo)
 
-### npm in the command prompt
-
-The easiest way to open a command prompt in the correct location is to right-click your **Node.js** project in **Solution Explorer**, then click <span class="menu">Open Command Prompt Here...</span> on the context menu. You'll be able to run npm commands in your project directory assuming npm is in your path.
+### Npm in the Command Prompt
+The easiest way to open a command prompt in the correct location is to right-click your **Node.js** project in **Solution Explorer**, then click `Open Command Prompt Here..` on the context menu. You'll be able to run npm commands in your project directory assuming npm is in your path.
 
 ![Open Command Prompt Here](Images/npm-open-command-prompt-here.png)
 
