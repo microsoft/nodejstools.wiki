@@ -19,8 +19,7 @@ The easiest way to open a command prompt in the correct location is to right-cli
 ![Open Command Prompt Here](Images/npm-open-command-prompt-here.png)
 
 ### .npm in the Node.js Interactive Window
-
-If you're addicted to the npm command line interface, you'll feel right at home with the ```.npm``` command in the Node.js Interactive Window <span class="menu">Tools</span> → <span class="menu">Node.js Tools</span> → <span class="menu">Node.js Interactive Window</span>. It does exactly what you would expect - run npm commands from the Interactive Window. For instance...
+If you're addicted to the npm command line interface, you'll feel right at home with the `.npm` command in the Node.js Interactive Window `Tools -> Node.js Tools -> Node.js Interactive Window`. It does exactly what you would expect - run npm commands from the Interactive Window. For instance...
 
 ```
 > .npm install azure -g
