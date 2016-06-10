@@ -55,15 +55,13 @@
 ### Make sure everything installed OK
 * Walk through [“Let’s make sure everything installed OK” steps in docs](https://github.com/Microsoft/nodejstools/wiki/Install-Node.js-and-get-started-with-NTVS#lets-make-sure-everything-installed-ok)
 
-# Test basic scenarios
-Use the following Templates:
+# Scenarios
+
+### Basic Usage
+Walk through these steps with both of these templates:
 * Create a new Starter Azure Node.js Express 3 Starter Project (JavaScript) in c:\src using the project template in Node.js -> JavaScript 
 * Create a new Starter Azure Node.js Express 3 Starter Project (TypeScript) in c:\src using the project template in Node.js -> TypeScript
 
-If you are testing io.js follow the "Configuring your project to use io.js" steps to configure your project:
-* https://github.com/Microsoft/nodejstools/wiki/io.js-and-ES6-support#configuring-your-project-to-use-iojs 
-
-Walk through these steps with both templates
 * Wait for ```npm install``` to finish executing in the background (see details in the Output npm pane)
 * Set a breakpoint in app.js at the line (or app.ts):
 
