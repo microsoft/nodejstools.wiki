@@ -109,7 +109,8 @@ res.render('index'
 ### Profiling 
 Checks basic profiling functionality.
 
-##### PrerequisitesComplete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
+##### Prerequisites
+Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
 
 ##### Testing
 * Walk through the “Profiling” and “Start your profiling session” sections in the Profiling docs.
