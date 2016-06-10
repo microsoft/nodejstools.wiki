@@ -110,7 +110,7 @@ Checks basic profiling functionality. Complete after *Create New Project*, and m
 
 * Walk through the “Profiling” and “Start your profiling session” sections in the Profiling docs.
 
- [ ] **⭐Expected:** Verify results look like they do in these screenshots: [screenshot 1](Profiling#profiling), [screenshot 2](Profiling#start-your-profiling-session)
+    - [ ] **⭐Expected:** Verify results look like they do in these screenshots: [screenshot 1](Profiling#profiling), [screenshot 2](Profiling#start-your-profiling-session)
 
 ### TODO
 * Walk through the “Browsing/Installing new npm packages in the GUI” section
