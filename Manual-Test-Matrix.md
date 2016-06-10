@@ -52,7 +52,7 @@
     3. VS 2012: http://visualstudiogallery.msdn.microsoft.com/07d54d12-7133-4e15-becb-6f451ea3bea6 
   2. ReSharper: https://www.jetbrains.com/resharper/ 
 
-### Make sure everything installed OK**
+### Make sure everything installed OK
 * Walk through [“Let’s make sure everything installed OK” steps in docs](https://github.com/Microsoft/nodejstools/wiki/Install-Node.js-and-get-started-with-NTVS#lets-make-sure-everything-installed-ok)
 
 # Test basic scenarios
