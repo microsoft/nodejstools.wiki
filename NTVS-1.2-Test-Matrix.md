@@ -1,3 +1,6 @@
+Manual Testing Matrix and Test Scenarios for NTVS 1.2
+
+
 # Setup
 
 1. Windows versions:
@@ -80,7 +83,6 @@ None
     - [ ] **⭐Expected:** `express`, `jade` and `stylus` are listed under the `npm` node of the solution explorer.
 
 ##### Other Cases 💼
-
 Also run through this entire scenario using a new Typescript project, from the template:  `Templates -> TypeScript -> Node.js -> Starter Azure Node.js Express 3`
 
 ----
@@ -117,7 +119,6 @@ res.render('index'
 
     - [ ] **⭐Expected:** In the browser, the page now loads successfully.
 
-
 ---
 
 ### Profiling 
@@ -131,11 +132,19 @@ Complete after *Create New Project*, and make sure to run this scenario for all 
 
     - [ ] **⭐Expected:** Verify results look like they do in these screenshots: [screenshot 1](Profiling#profiling), [screenshot 2](Profiling#start-your-profiling-session)
 
-### TODO
-* Walk through the “Browsing/Installing new npm packages in the GUI” section
-  * https://github.com/Microsoft/nodejstools/wiki/Npm-Integration#browsinginstalling-new-npm-packages-in-the-gui 
-  * Try different VS themes, and make sure things are readable and nothing looks out of place.
+### Npm Management using GUI
+Checks that management of Node packages using the NPM GUI.
 
+##### Prerequisites
+Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
+
+##### Testing
+* Walk through the ["Browsing/Installing new npm packages in the GUI" documentation](https://github.com/Microsoft/nodejstools/wiki/Npm-Integration#browsinginstalling-new-npm-packages-in-the-gui)
+
+##### Other Cases 💼
+Try switching to VS themes and running through the scenario again. Make sure things are readable and nothing looks out of place in the NPM window.
+
+---
 
 ### Test Explorer
 Ensure that the test explorer works as expected.
