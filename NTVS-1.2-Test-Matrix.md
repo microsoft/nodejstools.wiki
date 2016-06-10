@@ -207,13 +207,18 @@ item.
 
 ---
 
-### TODO
+### Interactive window
 
-* Right click the project, Add new item, select the “Dockerfile” item template, and verify that the file is generated successfully.
+##### Prerequisites
+Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
 
+##### Testing
+* Open the Node.js Interactive Window using `Ctrl+K`, `N`
+     - [ ] **⭐Expected:** Node.js Interactive window should now be open with no error messages.
 
-* Interactive window
-  * Open the Node.js Interactive Window using Ctrl+K, N
-  * Run ```.npm install azure --save-dev```
-  * Verify that the output is readable and doesn’t include any odd characters once the command finishes executing 
-  * Verify that a new entry has appeared in the ```npm > dev``` node in Solution Explorer and there are no errors/warnings
+* Run `.npm install azure --save-dev` in the interactive window and wait for the command to complete
+    - [ ] **⭐Expected:** there are no error or warning messages.
+    - [ ] **⭐Expected:** The output is readable and doesn’t include any odd characters.
+    - [ ] **⭐Expected:** An entry for `azure` is now listed in the `npm -> Dev` node in Solution Explorer.
+
+---
