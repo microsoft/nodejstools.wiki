@@ -68,11 +68,9 @@ Checks creation of new NTVS projects from templates.
 
 * Wait for ```npm install``` to finish executing in the background (see details in the Output npm pane) 
 
-- [ ] **⭐Expected:** Install completes successfully.
-
-    * Results of npm install command are printed to output pane.
-    * No error messages were printed to the output pane.
-    * `express`, `jade` and `stylus` are listed under the `npm` node of the solution explorer.
+- [ ] **⭐Expected:** Results of npm install command are printed to output pane.
+- [ ] **⭐Expected:** No error messages were printed to the output pane.
+- [ ] **⭐Expected:** `express`, `jade` and `stylus` are listed under the `npm` node of the solution explorer.
 
 > **💼Other Scenarios:** Also run through this entire scenario using a new Typescript project from the template:  `Templates -> TypeScript -> Node.js -> Starter Azure Node.js Express 3`
 
@@ -93,9 +91,8 @@ res.render('index'
 
 * F5 to start debugging
 
-- [ ] **⭐Expected:**
-  * Ensure the browser launches (http://localhost:1337)
-  * The first breakpoint is `app` is hit.
+- [ ] **⭐Expected:** Ensure the browser launches (http://localhost:1337)
+- [ ] **⭐Expected:** The first breakpoint is `app` is hit.
 
 * Continue program execution.
 
