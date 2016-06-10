@@ -132,6 +132,8 @@ Complete after *Create New Project*, and make sure to run this scenario for all 
 
     - [ ] **⭐Expected:** Verify results look like they do in these screenshots: [screenshot 1](Profiling#profiling), [screenshot 2](Profiling#start-your-profiling-session)
 
+---
+
 ### Npm Management using GUI
 Checks that management of Node packages using the NPM GUI.
 
@@ -153,26 +155,43 @@ Ensure that the test explorer works as expected.
 Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
 
 ##### Testing
-* Walk through the Test Explorer documentation:
-  * https://github.com/Microsoft/nodejstools/wiki/Test-Explorer#test-explorer
+* Walk through the [Test Explorer documentation](https://github.com/Microsoft/nodejstools/wiki/Test-Explorer#test-explorer)
+
+---- 
 
 ### Basic Intellisense
-Tests to make sure 
-* Browser/Node.js-side editing
-  * Switch to `Full Intellisense` for Node.
-  * Create a new directory named “hello”, and right click to add a new javascript item “item1.js” to the directory   
-    * Verify that the directory display name changes to “hello (node)”
-    * Verify that Ctrl + Space in item.js produces a completions list with “process” in it. 
-    * Right click the directory, and select “Set as Content (Browser code)”
-    * Verify that the directory display name changes to “hello (browser)”
-    * Verify that the build action of the item.js file is now set to “Content”
-    * Add a new javascript file, “item2.js” to the directory, by right clicking the directory and using “Add New Item”
-    * Verify that the directory name is still set to “hello (browser”)
-    * Ctrl + space in the “item2.js” file that has opened, and verify that “document” appears in the completions list
-    * F2 to change the name of the directory, and verify that the edit label is “hello”
-    * Type a new directory name - “goodbye”
-    * Verify that the name of the directory is “goodbye (browser)”
+Checks that basic IntelliSense functions as expected.
+
+##### Prerequisites
+Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
+
+##### Testing
+
+* Go to `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense`.
+    * Ensure you are in the `ECMAScript 6` IntelliSense mode (listed at the top of the options page). Switch to it if you are not. 
+
+* Create a new directory named `hello`.
+* Right click on the directory to add a new javascript item `item1.js`.
+
+    - [ ] **⭐Expected:** `hello/item1.js` file should now exist and be open in editor.
+
+* Type `process.` in the `hello/item1.js` file 
+
+    - [ ] **⭐Expected:** After typing the `.`, you should see a list of completions.
+
+* Clear the file and now write:
+
+```js
+var fs = require('fs');
+fs.
+``` 
+
+    - [ ] **⭐Expected:** List of completions should be displayed after typing the `.` in `fs.`
+
+
 * Right click the project, Add new item, select the “Dockerfile” item template, and verify that the file is generated successfully.
+
+
 * Interactive window
   * Open the Node.js Interactive Window using Ctrl+K, N
   * Run ```.npm install azure --save-dev```
