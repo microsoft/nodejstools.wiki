@@ -74,12 +74,19 @@ Checks creation of new NTVS projects from templates.
     - [ ] **⭐Expected:** No error messages were printed to the output pane.
     - [ ] **⭐Expected:** `express`, `jade` and `stylus` are listed under the `npm` node of the solution explorer.
 
-> **💼Other Cases:** Also run through this entire scenario using a new Typescript project, from the template:  `Templates -> TypeScript -> Node.js -> Starter Azure Node.js Express 3`
+##### 💼Other Cases
 
+Also run through this entire scenario using a new Typescript project, from the template:  `Templates -> TypeScript -> Node.js -> Starter Azure Node.js Express 3`
+
+----
 
 ### Basic Usage
-Checks basic running and debugging functionality. Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
+Checks basic running and debugging functionality.
 
+##### Prerequisites
+Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
+
+##### Testing
 * Set a breakpoint in app.js on the line (or app.ts):
 
 ```js
@@ -105,6 +112,8 @@ res.render('index'
 
     - [ ] **⭐Expected:** In the browser, the page now loads successfully.
 
+
+---
 
 ### Profiling 
 Checks basic profiling functionality.
