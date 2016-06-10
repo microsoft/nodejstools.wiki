@@ -133,7 +133,7 @@ Create a new, blank console Javascript application.
 ```js
 function count(remaining) {
     if (remaining <= 0)
-	return 0;
+        return 0;
     return remaining + count(remaining - 1);
 }
 
