@@ -74,7 +74,7 @@ Checks creation of new NTVS projects from templates.
     - [ ] **⭐Expected:** No error messages were printed to the output pane.
     - [ ] **⭐Expected:** `express`, `jade` and `stylus` are listed under the `npm` node of the solution explorer.
 
-> **💼Other Scenarios:** Also run through this entire scenario using a new Typescript project from the template:  `Templates -> TypeScript -> Node.js -> Starter Azure Node.js Express 3`
+> **💼Other Cases:** Also run through this entire scenario using a new Typescript project, from the template:  `Templates -> TypeScript -> Node.js -> Starter Azure Node.js Express 3`
 
 
 ### Basic Usage
@@ -86,7 +86,8 @@ Checks basic running and debugging functionality. Complete after *Create New Pro
 var app = express()
 ```
 
-* Set a breakpoint in `routes\index.js` (or `routes\index.ts`) at the line that begins with
+* Set a breakpoint in `routes\index.js` (or `routes\index.ts`) at the line that begins with:
+
 ```js
 res.render('index'
 ```
@@ -106,8 +107,11 @@ res.render('index'
 
 
 ### Profiling 
-Checks basic profiling functionality. Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
+Checks basic profiling functionality.
 
+##### PrerequisitesComplete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
+
+##### Testing
 * Walk through the “Profiling” and “Start your profiling session” sections in the Profiling docs.
 
     - [ ] **⭐Expected:** Verify results look like they do in these screenshots: [screenshot 1](Profiling#profiling), [screenshot 2](Profiling#start-your-profiling-session)
@@ -116,8 +120,20 @@ Checks basic profiling functionality. Complete after *Create New Project*, and m
 * Walk through the “Browsing/Installing new npm packages in the GUI” section
   * https://github.com/Microsoft/nodejstools/wiki/Npm-Integration#browsinginstalling-new-npm-packages-in-the-gui 
   * Try different VS themes, and make sure things are readable and nothing looks out of place.
+
+
+### Test Explorer
+Ensure that the test explorer works as expected.
+
+##### Prerequisites
+Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
+
+##### Testing
 * Walk through the Test Explorer documentation:
   * https://github.com/Microsoft/nodejstools/wiki/Test-Explorer#test-explorer
+
+### Basic Intellisense
+Tests to make sure 
 * Browser/Node.js-side editing
   * Switch to `Full Intellisense` for Node.
   * Create a new directory named “hello”, and right click to add a new javascript item “item1.js” to the directory   
