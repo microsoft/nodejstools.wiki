@@ -248,7 +248,7 @@ Make sure `ECMAScript 6` IntelliSense is enabled in `Tools -> Options` and then 
 * Wait for `npm install` to complete:
 
      - [ ] **⭐Expected:** [A yellow bar like this should show up in the solution explorer](https://github.com/Microsoft/nodejstools/wiki/Automatic-Typings-Acquisition)
-    - [ ] **⭐Expected:** A `typings` file should have been added to the project and included in Visual Studio. Verify that it contains files for `node` and `express`
+     - [ ] **⭐Expected:** A `typings` file should have been added to the project and included in Visual Studio. Verify that it contains files for `node` and `express`
 
 * Open the  `app.js` top level file.
 
