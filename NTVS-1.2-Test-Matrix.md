@@ -63,11 +63,14 @@
   * Select the `Templates -> JavaScript -> Node.js -> `Starter Azure Node.js Express 3` template
   * Save the new project in `c:\src` as `NewNodeJavascriptAzureProject` (delete any existing projects with this name if they exist)
 
-> **⭐Expected:** New project should open in Visual Studio without any error messages.
+- [ ] **⭐Expected:** New project should open in Visual Studio without any error messages.
 
 * Wait for ```npm install``` to finish executing in the background (see details in the Output npm pane) 
 
-- [ ] ⭐Expected:f fasd
+- [ ] **⭐Expected:** Install completes successfully.
+
+    * Results of npm install command are printed to output pane.
+    * No error messages in output pane.
 
 
 > **💼Other Scenarios:** Also run through this entire scenarios using a new Typescript project from the template:  `Templates -> TypeScript -> Node.js -> `Starter Azure Node.js Express 3
