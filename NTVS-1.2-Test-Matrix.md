@@ -207,7 +207,7 @@ item.
 
 ---
 
-### Interactive window
+### Interactive Window
 
 ##### Prerequisites
 Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
@@ -215,6 +215,12 @@ Complete after *Create New Project*, and make sure to run this scenario for all 
 ##### Testing
 * Open the Node.js Interactive Window using `Ctrl+K`, `N`
      - [ ] **⭐Expected:** Node.js Interactive window should now be open with no error messages.
+
+* Run `[1, 2, 3].map(function(x) { return x * x; })`
+    - [ ] **⭐Expected:** The result `[ 1, 4, 9]` is printed
+
+* Press the up arrow.
+    - [ ] **⭐Expected:** The previous command (`[1, 2, 3].map(function(x) { return x * x; })`) should now be in the active buffer.
 
 * Run `.npm install azure --save-dev` in the interactive window and wait for the command to complete
     - [ ] **⭐Expected:** There are no error or warning messages.
