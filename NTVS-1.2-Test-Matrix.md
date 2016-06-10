@@ -284,7 +284,7 @@ Make sure `ECMAScript 6` IntelliSense is enabled in `Tools -> Options` and then 
 
 * Check that typings were also installed for `underscore`
     - [ ] **⭐Expected:** In the `typings` directory, there is a folder called `underscore` containing a file called `underscore.d.ts`.
-    - [ ] **⭐Expected:** The `underscore.d.ts` is also included in the project.
+    - [ ] **⭐Expected:** The `underscore.d.ts` file is also included in the project.
 
 * Open any Javascript file.
 
