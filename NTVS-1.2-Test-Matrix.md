@@ -185,8 +185,8 @@ Complete after *Create New Project*, and make sure to run this scenario for all 
 var fs = require('fs');
 fs.
 ``` 
-
-    - [ ] **⭐Expected:** List of completions should be displayed after typing the `.` in `fs.`
+ 
+- [ ] **⭐Expected:** List of completions should be displayed after typing the `.` in `fs.`
 
 
 * Right click the project, Add new item, select the “Dockerfile” item template, and verify that the file is generated successfully.
