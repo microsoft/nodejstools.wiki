@@ -58,9 +58,10 @@
 # Scenarios
 
 ### Create New Project
+Checks creation of new NTVS projects from templates.
 
 * Create a new project using `File -> New -> Project`
-  * Select the `Templates -> JavaScript -> Node.js -> `Starter Azure Node.js Express 3` template
+  * Select the `Templates -> JavaScript -> Node.js -> Starter Azure Node.js Express 3` template
   * Save the new project in `c:\src` as `NewNodeJavascriptAzureProject` (delete any existing projects with this name if they exist)
 
 - [ ] **⭐Expected:** New project should open in Visual Studio without any error messages.
@@ -70,30 +71,42 @@
 - [ ] **⭐Expected:** Install completes successfully.
 
     * Results of npm install command are printed to output pane.
-    * No error messages in output pane.
+    * No error messages were printed to the output pane.
+    * `express`, `jade` and `stylus` are listed under the `npm` node of the solution explorer.
 
-
-> **💼Other Scenarios:** Also run through this entire scenarios using a new Typescript project from the template:  `Templates -> TypeScript -> Node.js -> `Starter Azure Node.js Express 3
-
+> **💼Other Scenarios:** Also run through this entire scenario using a new Typescript project from the template:  `Templates -> TypeScript -> Node.js -> Starter Azure Node.js Express 3`
 
 
 ### Basic Usage
-After completing *Create New Project*
+Checks basic running and debugging functionality. Complete after *Create New Project*, and make sure to run this scenario for both templates.
 
-* Set a breakpoint in app.js at the line (or app.ts):
+* Set a breakpoint in app.js on the line (or app.ts):
 
 ```js
 var app = express()
 ```
 
-* Set a breakpoint in routes\index.js (or routes\index.ts) at the line that begins with
+* Set a breakpoint in `routes\index.js` (or `routes\index.ts`) at the line that begins with
 ```js
 res.render('index'
 ```
+
 * F5 to start debugging
+
+- [ ] **⭐Expected:**
   * Ensure the browser launches (http://localhost:1337)
-  * Ensure both breakpoints are hit
-  * Ensure the url loads successfully 
+  * The first breakpoint is `app` is hit.
+
+* Continue program execution.
+
+- [ ] **⭐Expected:** The breakpoint in `routes/index` is hit.
+
+* Continue program execution.
+
+- [ ] **⭐Expected:** In the browser, the page now loads successfully.
+
+
+### 
 * Walk through the “Profiling” and “Start your profiling session” sections in the Profiling docs, and verify things look as they do in the screenshots
   * https://github.com/Microsoft/nodejstools/wiki/Profiling#profiling 
   * https://github.com/Microsoft/nodejstools/wiki/Profiling#start-your-profiling-session
