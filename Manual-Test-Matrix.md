@@ -1,7 +1,10 @@
+# Setup
+
 1. Windows versions:
   1. Windows 7
   2. Windows 8.1
   3. Windows 10
+
 2. Install Visual Studio, select custom settings, and make sure the Web Tools component is checked during the install.
   1. Visual Studio 2015 + latest updates
     1. Community
@@ -13,6 +16,7 @@
     3. Ultimate (and Pro, Premium)
   3. Visual Studio 2012 + latest updates
     1. Ultimate (and Pro, Premium)
+
 3. Language settings
   1. English VS on English Windows
   2. Chinese VS on English Windows
@@ -21,6 +25,7 @@
   5. Chinese VS on Chinese Windows
   6. English VS on German Windows
   7. German VS on English Windows
+
 4. TypeScript extension [optional, but required for TypeScript-based projects]:
   1. Visual Studio 2015: http://download.microsoft.com/download/6/D/8/6D8381B0-03C1-4BD2-AE65-30FF0A4C62DA/TS1.6.2-D14OOB.23313.00/TypeScript_Full.exe
   2. Visual Studio 2013: http://download.microsoft.com/download/4/4/3/443F86B7-A89F-48E6-AC96-0AAC2A910A29/TS1.6.2-VUOOB.40914.00/TypeScript_Dev12.exe 
@@ -47,10 +52,10 @@
     3. VS 2012: http://visualstudiogallery.msdn.microsoft.com/07d54d12-7133-4e15-becb-6f451ea3bea6 
   2. ReSharper: https://www.jetbrains.com/resharper/ 
 
-**Make sure everything installed OK**
+### Make sure everything installed OK**
 * Walk through [“Let’s make sure everything installed OK” steps in docs](https://github.com/Microsoft/nodejstools/wiki/Install-Node.js-and-get-started-with-NTVS#lets-make-sure-everything-installed-ok)
 
-**Test basic scenarios**
+# Test basic scenarios
 Use the following Templates:
 * Create a new Starter Azure Node.js Express 3 Starter Project (JavaScript) in c:\src using the project template in Node.js -> JavaScript 
 * Create a new Starter Azure Node.js Express 3 Starter Project (TypeScript) in c:\src using the project template in Node.js -> TypeScript
