@@ -1,7 +1,7 @@
 NTVS IntelliSense provides helpful info about code to help you quickly understand and write Node.js programs.
 
 * [IntelliSense in Node.js Tools 1.1 and 1.0](#intellisense-on-ntvs-11-and-10)
-* [IntelliSense in Node.js Tools 1.2](#intellisense-on-ntvs-12)
+* [IntelliSense in Node.js Tools 1.2](#intellisense-in-ntvs-12)
 
 
 # IntelliSense in NTVS 1.1
@@ -41,22 +41,28 @@ The new analysis engine introduced in NTVS Beta 2 should do a better job of prov
 You can change the amount of CPU time and memory used or disable it completely in `Tools -> Options -> Text Editor -> Node.js -> IntelliSense`.
 
 
-# IntelliSense on NTVS 1.2
-NTVS 1.2 offers the same completions, signature help, and quick info as NTVS 1.1, but uses the new Typescript based Salsa analysis engine by default. Salsa offers much better performance and supports ES6 language features.
+# IntelliSense in NTVS 1.2
+NTVS 1.2 offers the same completions, signature help, and quick info as NTVS 1.1, but uses the new Typescript-based "Salsa" analysis engine by default. Salsa offers much better performance and supports ES6 language features.
 
 ### IntelliSense Modes
 NTSV 1.2 has two primary IntelliSense modes: `ECMAScript 6` and `ECMAScript 5`. You can switch between these modes in `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense`
 
-`ECMAScript 6` is the modern IntelliSense experience. It is recommended for all users, as it supports ES6 code and is more performant.
+`ECMAScript 6` is the modern IntelliSense experience. It is recommended for all users (including ES5), as it supports ES6 code and is significantly more performant.
 
 ![NTVS 1.2 IntelliSense modes](Images/12-es6-intellisense-options-pane.PNG)
 
-`ECMAScript 5` is the legacy IntelliSense experience, offering the same features as NTVS 1.1 and 1.0. This will use our old static analysis engine by default. We strongly recommend against using this mode, unless you are come from NTVS 1.1 and `ECMAScript 6` does not support a feature you rely on.
+`ECMAScript 5` is the legacy IntelliSense experience, offering the same features as NTVS 1.1 and 1.0. This will use our old static analysis engine by default. We strongly recommend against using this mode, unless you are coming from NTVS 1.1 and `ECMAScript 6` does not support a feature you rely on.
 
 ![NTVS 1.2 IntelliSense modes](Images/12-es5-intellisense-options-pane.PNG)
 
 
 ### Automatic Typings Acquisition
-In ECMAScript IntelliSense mode, NTVS will attempt to automatically download and save typings info to your project. This metadata significantly improves the IntelliSense experience.
+EcmaScript 6 IntelliSense Mode takes advantage of type definition files to provide better and more performant IntelliSense for the most popular Node.js frameworks, such as Commander, Express, jQuery and Knockout.
+
+Whenever you require a new npm package, the associated "typings" will be automatically downloaded to your project. 
+![image](https://cloud.githubusercontent.com/assets/762848/15947651/8889b71a-2e51-11e6-845e-c943c295615b.png)
+
+For instance, if you `npm install` the `express` module, the `express.d.ts` will be automatically downloaded from DefinitelyTyped and included in your project, and you'll be able to see the relevant completions next time you 'require' the module. 
+![image](https://cloud.githubusercontent.com/assets/762848/15947951/0eed5374-2e53-11e6-974d-01decaa6842b.png)
 
 [See this page for more info about automatic typings acquisition](Automatic-Typings-Acquisition).
