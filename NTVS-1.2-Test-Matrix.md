@@ -179,15 +179,35 @@ Complete after *Create New Project*, and make sure to run this scenario for all 
 
     - [ ] **⭐Expected:** After typing the `.`, you should see a list of completions.
 
-* Clear the file and now write:
+* Clear `hello/item1.js` change it to:
 
 ```js
 var fs = require('fs');
 fs.
 ``` 
  
-    - [ ] **⭐Expected:** List of completions should be displayed after typing the `.` in `fs.`
+- [ ] **⭐Expected:** List of completions should be displayed after typing the `.` in `fs.`
 
+* Clear `hello/item1.js` change it to:
+
+```js
+module.exports.a = 3;
+module.exports.b = "hi";
+``` 
+
+* Back in `app.js`, add the following at the end of the file:
+
+```js
+var item = require('./hello/item1');
+item.
+```
+
+- [ ] **⭐Expected:** List of completions should be displayed after typing the `.` in `item.`, starting with `a` and `b`.
+
+
+---
+
+### TODO
 
 * Right click the project, Add new item, select the “Dockerfile” item template, and verify that the file is generated successfully.
 
