@@ -67,7 +67,7 @@
 
 * Wait for ```npm install``` to finish executing in the background (see details in the Output npm pane) 
 
-> -[ ]⭐Expected:** 
+-[ ]⭐Expected:f fasd
 
 
 > **💼Other Scenarios:** Also run through this entire scenarios using a new Typescript project from the template:  `Templates -> TypeScript -> Node.js -> `Starter Azure Node.js Express 3
