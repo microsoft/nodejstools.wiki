@@ -57,12 +57,24 @@
 
 # Scenarios
 
-### Basic Usage
-Walk through these steps with both of these templates:
-* Create a new Starter Azure Node.js Express 3 Starter Project (JavaScript) in c:\src using the project template in Node.js -> JavaScript 
-* Create a new Starter Azure Node.js Express 3 Starter Project (TypeScript) in c:\src using the project template in Node.js -> TypeScript
+### Create New Project
 
-* Wait for ```npm install``` to finish executing in the background (see details in the Output npm pane)
+* Create a new project using `File -> New -> Project`
+  * Select the `Templates -> JavaScript -> Node.js -> `Starter Azure Node.js Express 3` template
+  * Save the new project in `c:\src` as `NewNodeJavascriptAzureProject` (delete any existing projects with this name if they exist)
+
+> **⭐Expected: ** New project should open in Visual Studio without any error messages.
+
+> **💼Other Scenarios: ** Also run through this entire scenarios using a new Typescript project from the template:  `Templates -> TypeScript -> Node.js -> `Starter Azure Node.js Express 3
+
+* Wait for ```npm install``` to finish executing in the background (see details in the Output npm pane) 
+
+> **⭐Expected: ** 
+
+
+### Basic Usage
+After completing *Create New Project*
+
 * Set a breakpoint in app.js at the line (or app.ts):
 
 ```js
