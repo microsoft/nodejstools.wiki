@@ -9,16 +9,13 @@ Manual testing matrix and test scenarios for NTVS 1.2
   3. Windows 10
 
 2. Install Visual Studio, select custom settings, and make sure the Web Tools component is checked during the install.
-  1. Visual Studio 2015 RTM
+  1. Visual studio 2015 + Update 2, Visual Studio 2015 + Update 3 (latest bits)
     1. Community
     2. Enterprise (and Pro)
     3. Express for Web
-  2. Visual Studio 2015 + Update 1
-    1. Community
-    2. Enterprise (and Pro)
-    3. Express for Web
-  3. Visual Studio 2015 + Update 2
-  4. Visual Studio 2015 + Update 3
+  2. Additionally, please run a *partial* test on the following (single-configuration only, only walk through setup steps, not scenarios)
+    1. Visual Studio 2015 RTM
+    2. Visual Studio 2015 + Update 1
 
 3. Language settings
   1. English VS on English Windows
@@ -29,30 +26,31 @@ Manual testing matrix and test scenarios for NTVS 1.2
   6. English VS on German Windows
   7. German VS on English Windows
 
-4. TypeScript extension [optional, but required for TypeScript-based projects]:
-  1. Visual Studio 2015: http://download.microsoft.com/download/6/D/8/6D8381B0-03C1-4BD2-AE65-30FF0A4C62DA/TS1.6.2-D14OOB.23313.00/TypeScript_Full.exe
-  2. Visual Studio 2013: http://download.microsoft.com/download/4/4/3/443F86B7-A89F-48E6-AC96-0AAC2A910A29/TS1.6.2-VUOOB.40914.00/TypeScript_Dev12.exe 
-  3. Visual Studio 2012: https://visualstudiogallery.msdn.microsoft.com/ac357f1e-9847-46ac-a4cf-520325beaec1
-5. Node.js Tools for Visual Studio (NTVS)
-  1. Visual Studio 2015: https://github.com/Microsoft/nodejstools/releases/download/v1.1.Dev-9.17.2015/NTVS.Dev.2015-09-17.VS.2015.msi 
-  2. Visual Studio 2013: https://github.com/Microsoft/nodejstools/releases/download/v1.1.Dev-9.17.2015/NTVS.Dev.2015-09-17.VS.2013.msi 
-  3. Visual Studio 2012: https://github.com/Microsoft/nodejstools/releases/download/v1.1.Dev-9.17.2015/NTVS.Dev.2015-09-17.VS.2012.msi 
+4. Install Version of NTVS to upgrade *from*: 
+  1. VS 2015 RTM:
+    1. No previously installed NTVS version
+  2. VS 2015 + Update 1:
+    1. NTVS 1.0
+  3. VS 2015 + Update 2, VS 2015 + Update 3 (latest bits): 
+    1. No previously installed NTVS version
+    2. NTVS 1.1
+
+5. Install Version of NTVS to upgrade *to*: NTVS 1.2
+  - [ ] **⭐Expected (VS 2015 + Update 2, VS 2015 + Update 3):** Install should complete
+  - [ ] **⭐Expected (VS 2015 RTM, VS 2015 + Update 1):** Should receive an error message during install, and install subsequently aborted. Test pass for this configuration is complete - do not run through further scenarios. 
+
 6. Install Node.js (test all versions) 
-  * Node.js v5.0.0 x86: https://nodejs.org/dist/v5.0.0/node-v5.0.0-x86.msi
-  * Node.js v5.0.0 x64: https://nodejs.org/dist/v5.0.0/node-v5.0.0-x64.msi
-  * Node.js v4.2.2 x86: https://nodejs.org/dist/v4.2.2/node-v4.2.2-x86.msi
-  * Node.js v4.2.2 x64: https://nodejs.org/dist/v4.2.2/node-v4.2.2-x64.msi
-  * Node.js v0.12.7 x86: https://nodejs.org/dist/v0.12.7/node-v0.12.7-x86.msi 
-  * Node.js v0.12.7 x64: https://nodejs.org/dist/v0.12.7/x64/node-v0.12.7-x64.msi 
+  * Node.js v6.2.1 x86: https://nodejs.org/dist/v6.2.1/node-v6.2.1-x86.msi
+  * Node.js v6.2.1 x64: https://nodejs.org/dist/v6.2.1/node-v6.2.1-x64.msi
+  * Node.js v4.4.5 x86: https://nodejs.org/dist/v4.4.5/node-v4.4.5-x86.msi
+  * Node.js v4.4.5 x64: https://nodejs.org/dist/v4.4.5/node-v4.4.5-x64.msi
+  * Node.js v0.12.14 x86: https://nodejs.org/dist/v0.12.14/node-v0.12.14-x86.msi
+  * Node.js v0.12.14 x64: https://nodejs.org/dist/v0.12.7/x64/node-v0.12.14-x64.msi
 7. Install Azure Tools [optional, but required for web publishing support]
   1. Azure Tools for VS 2015: http://go.microsoft.com/fwlink/?LinkId=534216 
-  2. Azure Tools for VS 2013: http://go.microsoft.com/fwlink/p/?linkid=323510 
-  3. Azure Tools for VS 2012: http://go.microsoft.com/fwlink/p/?linkid=323511 
 8. [OPTIONAL] Other extensions
   1. Web Essentials
     1. VS 2015: https://visualstudiogallery.msdn.microsoft.com/ee6e6d8c-c837-41fb-886a-6b50ae2d06a2 
-    2. VS 2013: http://visualstudiogallery.msdn.microsoft.com/56633663-6799-41d7-9df7-0f2a504ca361 
-    3. VS 2012: http://visualstudiogallery.msdn.microsoft.com/07d54d12-7133-4e15-becb-6f451ea3bea6 
   2. ReSharper: https://www.jetbrains.com/resharper/ 
 
 ### Make sure everything installed OK
