@@ -70,7 +70,7 @@ None
 
 * Select the `Templates -> JavaScript -> Node.js -> Starter Azure Node.js Express 3` template
 
-* Save the new project in `c:\src` as `NewNodeJavascriptAzureProject` (delete any existing projects with this name if they exist)
+* Save the new project in `c:\src`
 
     - [ ] **⭐Expected:** New project should open in Visual Studio without any error messages.
 
@@ -322,7 +322,7 @@ Make sure `ECMAScript 6` IntelliSense is enabled in `Tools -> Options` and then 
 
 * Select the `Templates -> JavaScript -> Node.js -> Basic Node.js Express 4 App` template
 
-* Save the new project in `c:\src` as `NewNodeExpressApp` (delete any existing projects with this name if they exist)
+* Save the new project in `c:\src`
 
     - [ ] **⭐Expected:** New project should open in Visual Studio without any error messages.
 
