@@ -89,7 +89,7 @@ Also run through this entire scenario using a new Typescript project, from the t
 Checks basic running and debugging functionality.
 
 ##### Prerequisites
-Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
+Complete after *Create New Project*, and make sure to run this scenario for **all cases** 💼 of that scenario.
 
 ##### Testing
 * Set a breakpoint in app.js on the line (or app.ts):
@@ -184,9 +184,8 @@ Checks basic profiling functionality.
 Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
 
 ##### Testing
-* Walk through the “Profiling” and “Start your profiling session” sections in the Profiling docs.
-
-    - [ ] **⭐Expected:** Verify results look like they do in these screenshots: [screenshot 1](Profiling#profiling), [screenshot 2](Profiling#start-your-profiling-session)
+* Walk through the “Profiling” and “Start your profiling session” sections in the [Profiling docs.](https://github.com/Microsoft/nodejstools/wiki/profiling)
+    - [ ] **⭐Expected:** Verify behavior is as expected and results look like they do in all screenshots. 
 
 ---
 
@@ -198,6 +197,7 @@ Complete after *Create New Project*, and make sure to run this scenario for all 
 
 ##### Testing
 * Walk through the ["Browsing/Installing new npm packages in the GUI" documentation](https://github.com/Microsoft/nodejstools/wiki/Npm-Integration#browsinginstalling-new-npm-packages-in-the-gui)
+    - [ ] **⭐Expected:** Verify behavior is as expected and results look like they do in all screenshots. 
 
 ##### Other Cases 💼
 Try switching to VS themes and running through the scenario again. Make sure things are readable and nothing looks out of place in the NPM window.
@@ -212,6 +212,7 @@ Complete after *Create New Project*, and make sure to run this scenario for all 
 
 ##### Testing
 * Walk through the [Test Explorer documentation](https://github.com/Microsoft/nodejstools/wiki/Test-Explorer#test-explorer)
+    - [ ] **⭐Expected:** Verify behavior is as expected and results look like they do in all screenshots. 
 
 ---- 
 
@@ -224,12 +225,14 @@ Complete after *Create New Project*, and make sure to run this scenario for all 
 ##### Testing
 
 * Go to `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense`.
-    * Ensure you are in the `ECMAScript 6` IntelliSense mode (listed at the top of the options page). Switch to it if you are not. 
+    - [ ] **⭐Expected:** Ensure you are in the `ECMAScript 6` IntelliSense mode (listed at the top of the options page).
 
 * Create a new directory named `hello`.
 * Right click on the directory to add a new javascript item `item1.js`
 
     - [ ] **⭐Expected:** `hello/item1.js` file should now exist and be open in editor.
+    - [ ] **⭐Expected:** In "ECMAScript 5"-mode, the top of the editor does *not* have a dropdown bar.
+    - [ ] **⭐Expected:** In "ECMAScript 6" mode, the top of the editor *does* have a dropdown bar dropdowns.  
 
 * Type `process.` in the `hello/item1.js` file
 
@@ -261,7 +264,7 @@ item.
 - [ ] **⭐Expected:** List of completions should be displayed after typing the `.` in `item.`, starting with `a` and `b`.
 
 ##### Other Cases 💼
-Switch to `ECMAScript 5` intellisense in `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense` and make sure `Full IntelliSense` is selected. Start the scenario from scratch and try running through it again.
+Switch to `ECMAScript 5` intellisense in `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense` and make sure `Full IntelliSense` is selected. Start the scenario from scratch, and try running through it again.
 
 ---
 
