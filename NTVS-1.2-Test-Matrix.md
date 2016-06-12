@@ -237,6 +237,8 @@ Complete after *Create New Project*, and make sure to run this scenario for all 
 * Type `process.` in the `hello/item1.js` file
 
     - [ ] **⭐Expected:** After typing the `.`, you should see a list of completions.
+    - [ ] **⭐Expected:** `arch` appears in the completions list, with a (non-warning) glyph to the left-hand side of it.
+
 
 * Change `hello/item1.js` to:
 
@@ -246,6 +248,7 @@ fs.
 ``` 
  
 - [ ] **⭐Expected:** List of completions should be displayed after typing the `.` in `fs.`
+- [ ] **⭐Expected:** `writeFile` Exists in the completions list, with a (non-warning) glyph to the left-hand side of it.
 
 * Change `hello/item1.js` to:
 
@@ -262,6 +265,7 @@ item.
 ```
 
 - [ ] **⭐Expected:** List of completions should be displayed after typing the `.` in `item.`, starting with `a` and `b`.
+- [ ] **⭐Expected:** completion list items `a` and `b` have a (non-warning) glyph to the left-hand side of them.
 
 ##### Other Cases 💼
 Switch to `ECMAScript 5` intellisense in `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense` and make sure `Full IntelliSense` is selected. Start the scenario from scratch, and try running through it again.
@@ -335,9 +339,11 @@ Make sure `ECMAScript 6` IntelliSense is enabled in `Tools -> Options` and then 
 
 * At the end of the file, type `path.`
     - [ ] **⭐Expected:** After typing the `.`, you should see a list of completions for `path`, including `basename` and `delimiter`
+    - [ ] **⭐Expected:** completion list items `path`, `basename`, and `delimiter` have (non-warning) glyphs to the left-hand side.
 
 * Now type `app.`
     - [ ] **⭐Expected:** After typing the `.`, you should see a list of completions for the express app, including `all` and `apply`
+    - [ ] **⭐Expected:** completion list items `all`, `apply` have (non-warning) glyphs to the left-hand side of them.
 
 ##### Other Cases 💼
 * Turn off Automatic typings acquisition in  `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense` with `Automatically add IntelliSense typings folder to Node.js project`. Try running through the same scenario. You should NOT see a yellow warning and a `typings` file should NOT be included in the project now.
@@ -374,7 +380,8 @@ Make sure `ECMAScript 6` IntelliSense is enabled in `Tools -> Options` and then 
 var _ = require('underscore');
 _.
 ```
-- [ ] **⭐Expected:** After typing the `.`, you should see a list of completions for `underscopre`, including `apply` and `first`
+- [ ] **⭐Expected:** After typing the `.`, you should see a list of completions for `underscore`, including `apply` and `first`
+- [ ] **⭐Expected:** Completion list items `apply` and `first` have (non-warning) glyphs to the left-hand side of them
 
 ##### Other Cases 💼
 Typings acquisition should not happen the same case listed in *Automatic Typings Acquisition for new Javascript Project*.
