@@ -181,7 +181,7 @@ sum = count(5);
 Checks basic profiling functionality.
 
 ##### Prerequisites
-Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
+Complete after *Create New Project*, and make sure to run this scenario for **all cases** 💼 of that scenario.
 
 ##### Testing
 * Walk through the “Profiling” and “Start your profiling session” sections in the [Profiling docs.](https://github.com/Microsoft/nodejstools/wiki/profiling)
@@ -193,7 +193,7 @@ Complete after *Create New Project*, and make sure to run this scenario for all 
 Checks that management of Node packages using the NPM GUI.
 
 ##### Prerequisites
-Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
+Complete after *Create New Project*, and make sure to run this scenario for **all cases** 💼 of that scenario.
 
 ##### Testing
 * Walk through the ["Browsing/Installing new npm packages in the GUI" documentation](https://github.com/Microsoft/nodejstools/wiki/Npm-Integration#browsinginstalling-new-npm-packages-in-the-gui)
@@ -208,7 +208,7 @@ Try switching to VS themes and running through the scenario again. Make sure thi
 Ensure that the test explorer works as expected.
 
 ##### Prerequisites
-Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
+Complete after *Create New Project*, and make sure to run this scenario for **all cases** 💼 of that scenario.
 
 ##### Testing
 * Walk through the [Test Explorer documentation](https://github.com/Microsoft/nodejstools/wiki/Test-Explorer#test-explorer)
@@ -220,7 +220,7 @@ Complete after *Create New Project*, and make sure to run this scenario for all 
 Checks that basic IntelliSense functions as expected.
 
 ##### Prerequisites
-Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
+Complete after *Create New Project*, and make sure to run this scenario for **all cases** 💼 of that scenario.
 
 ##### Testing
 
@@ -276,7 +276,7 @@ Switch to `ECMAScript 5` intellisense in `Tools -> Options` and then `Text Edito
 Interactive window can evaluate expressions and run simple npm commands.
 
 ##### Prerequisites
-Complete after *Create New Project*, and make sure to run this scenario for all cases of that scenario.
+Complete after *Create New Project*, and make sure to run this scenario for **all cases** 💼 of that scenario.
 
 ##### Testing
 * With an open project.
