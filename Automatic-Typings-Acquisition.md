@@ -18,7 +18,7 @@ For instance, if you `npm install` the `express` module, the `express.d.ts` will
 ![image](https://cloud.githubusercontent.com/assets/762848/15947951/0eed5374-2e53-11e6-974d-01decaa6842b.png)
 
 ## How are Typings Acquired?
-Typings are automatically acquired by NTVS whenever a new Node package is installed. The typings are downloaded using [TSD](http://definitelytyped.org/tsd/) and placed into a `typings` folder in each project, similar to the `node_modules` folder. Optionally a `tsd.json` file can also be created to track which typings that are currently installed.
+Typings are automatically acquired by NTVS whenever a new Node package is installed. The typings are downloaded using [Typings](https://github.com/typings/typings/) and placed into a `typings` folder in each project, similar to the `node_modules` folder. Optionally a `typings` file can also be created to track which typings that are currently installed.
 
 Additionally, in VS 2015, the typings  files must be included the Visual Studio project in order for them to actually be picked up by our new Typescript based language service. In Visual Studio "15" Preview, the files are cached in a global location. 
 
@@ -39,6 +39,6 @@ Should typings be downloaded automatically and included in your project?
 
 Should NTVS show the yellow info bar in the solution explorer when typings are first added to a project?
 
-**Save changes to tsd.json config file**
+**Save changes to typings.json config file**
 
-Should automatic typings acquisition create or update a `tsd.json` with information about which typings are installed?
+Should automatic typings acquisition create or update a `typings.json` with information about which typings are installed?
