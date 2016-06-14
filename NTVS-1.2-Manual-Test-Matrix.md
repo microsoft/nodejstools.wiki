@@ -126,8 +126,8 @@ Checks basic debug stepping
 None
 
 ##### Testing
-* File -> New Project -> JavaScript -> Blank Node.js Console Application
-* In `app.js`, enter the following text:
+* `File -> New Project -> JavaScript -> Node.js -> Blank Node.js Console Application`
+* In `app.js` (or `app.ts`), enter the following text:
 
 ```js
 function count(remaining) {
@@ -175,6 +175,10 @@ sum = count(5);
 * Hit `step over` once:
     - [ ] **⭐Expected:** The debugger is now on the line after `sum = count(5)`
     - [ ] **⭐Expected:** The value of sum is `15`
+
+##### Other Cases 💼
+
+Also run through this entire scenario using a new Typescript project, from the template: `Templates -> TypeScript -> Node.js -> Blank Node.js Console Application`
 
 ---
 
