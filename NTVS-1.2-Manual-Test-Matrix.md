@@ -35,7 +35,7 @@ Manual testing matrix and test scenarios for NTVS 1.2
     1. No previously installed NTVS version
     2. NTVS 1.1: http://aka.ms/ntvs.1.1.2015
 
-5. Install Version of NTVS to _**upgrade to**_ (NTVS 1.2): https://github.com/Microsoft/nodejstools/releases/download/v1.2.Dev-6.11.2016/NTVS.Dev.2016-06-11.VS.2015.msi
+5. Install Version of NTVS to _**upgrade to**_ (NTVS 1.2): https://github.com/Microsoft/nodejstools/releases/download/v1.2.Dev-6.13.2016/NTVS.Dev.2016-06-13.VS.2015.msi
   - [ ] **⭐Expected (VS 2015 + Update 2, VS 2015 + Update 3):** Install should complete
   - [ ] **⭐Expected (VS 2015 RTM, VS 2015 + Update 1):** Should receive an error message during install, and install subsequently aborted. Test pass for this configuration is complete - do not run through further scenarios. 
 
