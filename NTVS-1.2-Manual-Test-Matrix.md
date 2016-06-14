@@ -123,9 +123,10 @@ res.render('index'
 Checks basic debug stepping
 
 ##### Prerequisites
-Complete after *Create New Project*, and make sure to run this scenario for **all cases** 💼 of that scenario.
+None
 
 ##### Testing
+* `Templates -> JavaScript -> Node.js -> Blank Node.js Console Application`
 * In `app.js` (or `app.ts`), enter the following text:
 
 ```js
