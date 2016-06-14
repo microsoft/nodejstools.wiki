@@ -225,9 +225,10 @@ Complete after *Create New Project*, and make sure to run this scenario for **al
 Checks that basic IntelliSense functions as expected.
 
 ##### Prerequisites
-Complete after *Create New Project*, and make sure to run this scenario for **all cases** 💼 of that scenario.
+None
 
 ##### Testing
+* `File -> New Project -> JavaScript -> Node.js -> Blank Node.js Console Application`
 
 * Go to `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense`.
     - [ ] **⭐Expected:** Ensure you are in the `ECMAScript 6` IntelliSense mode (listed at the top of the options page).
