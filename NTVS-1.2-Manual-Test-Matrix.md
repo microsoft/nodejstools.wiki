@@ -123,10 +123,11 @@ res.render('index'
 Checks basic debug stepping
 
 ##### Prerequisites
-Create a new, blank console Javascript application.
+None
 
 ##### Testing
-* In `index.js`, enter the following text:
+* File -> New Project -> JavaScript -> Blank Node.js Console Application
+* In `app.js`, enter the following text:
 
 ```js
 function count(remaining) {
