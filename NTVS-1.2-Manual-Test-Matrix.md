@@ -30,10 +30,11 @@ Manual testing matrix and test scenarios for NTVS 1.2
   1. VS 2015 RTM:
     1. No previously installed NTVS version
   2. VS 2015 + Update 1: 
-    1. NTVS 1.1: http://aka.ms/ntvs.1.1.2015
+    1. NTVS 1.1: http://aka.ms/ntvs.1.1.2015 (make sure to boot VS, create new NTVS project, and open interactive window with NTVS 1.1 installed before upgrading.)
   3. VS 2015 + Update 2, VS 2015 + Update 3 (latest bits): 
     1. No previously installed NTVS version
-    2. NTVS 1.1: http://aka.ms/ntvs.1.1.2015
+    2. NTVS 1.1: http://aka.ms/ntvs.1.1.2015 (make sure to boot VS, create new NTVS project, and open interactive window with NTVS 1.1 installed before upgrading.)
+
 
 5. Install Version of NTVS to _**upgrade to**_ (NTVS 1.2): https://github.com/Microsoft/nodejstools/releases/download/v1.2.Dev-6.13.2016/NTVS.Dev.2016-06-13.VS.2015.msi
   - [ ] **⭐Expected (VS 2015 + Update 3):** Install should complete
