@@ -75,7 +75,7 @@ However, this won't add the node.d.ts file to the project.  You can add the node
 
 The Type Definitions (.d.ts files) that are distributed with NTVS and included in TypeScript projects come from [http://definitelytyped.org/](http://definitelytyped.org/).
 
-You can get additional .d.ts files from their [github repository](https://github.com/borisyankov/DefinitelyTyped) or using [TypeScript Definition manager (TSD)](http://definitelytyped.org/tsd/).
+You can get additional .d.ts files from their [github repository](https://github.com/DefinitelyTyped/DefinitelyTyped), using [TypeScript Definition manager (TSD)](http://definitelytyped.org/tsd/) or[DefinitelyTyped/tsd: TypeScript Definition manager for DefinitelyTyped](https://github.com/DefinitelyTyped/tsd).
 
 ### TypeScript Definition manager (TSD)
 
