@@ -83,7 +83,13 @@ TSD is a command line utility that downloads .d.ts files from the DefinitelyType
 
 TSD requires Git to be available in your PATH.  You can download Git for Windows from [GitHub Desktop - Simple collaboration from your desktop](https://desktop.github.com).
 
-#### Option A: Install TSD using the Node.js Interactive Window:
+#### Option A: Using Command Prompt:
+
+1. Open Command Prompt.
+
+2. Type `npm i tsd -g`.
+
+#### Option B: Install TSD using the Node.js Interactive Window:
 
 1. Open the Node.js Interactive Window with <kbd>Ctrl</kbd> + <kbd>K</kbd>, <kbd>N</kbd>.
 
@@ -91,7 +97,7 @@ TSD requires Git to be available in your PATH.  You can download Git for Windows
 
   ![npm](Images/TypeScriptTsdInstallRepl.png)
 
-#### Option B: Install TSD using the npm UI:
+#### Option C: Install TSD using the NTVS:
 
 1. Click on the npm node in Solution Explorer and select Install New npm Packages.
 
