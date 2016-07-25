@@ -13,11 +13,18 @@ $ vstest.console .\BuildOutput\Debug14.0\Tests\NodeTests.dll
 
 >💡**Note**: If the `vstest.console` command does not exist, try running the above command inside of the Visual Studio Command Prompt instead, or you can use the full path the `vstest.console` executable: `'C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\CommonExtensions\Microsoft\TestWindow\vstest.console.exe'` (path will differ depending on Visual Studio version)
 
-The above command will run all tests for the `NodeTests` project. To run all tests in NTVS, use the `tools\runtests.ps1` Powershell script:
+The above command will run all tests for the `NodeTests` project. To run all tests in NTVS, use the `runtests.ps1` Powershell script:
 
 ```ps
-$ .\runtests.ps1"
+$ .\runtests.ps1
 ```
+
+If you want run tests only for VS 2015 for example, you could pass `vstarget` parameters to the `runtests.ps1` Powershell script:
+
+```ps
+$ .\runtests.ps1 -vstarget "14.0"
+```
+
 
 # Test Categories
 Some tests are [marked with categories](https://msdn.microsoft.com/en-us/library/dd286683.aspx) that can help you run just a targeted subset of tests during development. New tests should also be marked with correct categories.
