@@ -115,13 +115,13 @@ TSD requires Git to be available in your PATH.  You can download Git for Windows
 
 ### Adding Type Definitions to the project with TSD
 
-1. Now that you have TSD installed globally, open a Command Prompt in your project folder.
+1. Now that you have TSD installed globally, open a Command Prompt in `Scripts` folder of your solution.
 
-  ![Command Prompt](Images/TypeScriptTsdCommandPrompt.png)
+  ![Command Prompt](https://cloud.githubusercontent.com/assets/16834561/17098991/148eccb4-5283-11e6-94f2-4101659ee6cd.png)
 
 1. Install the .d.ts that you require, for example mocha.d.ts:
 
-  ![Install Mocha.d.ts](Images/TypeScriptTsdInstallMocha.png)
+  ![Install Mocha.d.ts](https://cloud.githubusercontent.com/assets/16834561/17099044/7635b388-5283-11e6-9a94-8bf754dae538.png)
 
 1. Right-click the .d.ts file and select Include in Project.
 
