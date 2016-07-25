@@ -16,7 +16,7 @@ $ vstest.console .\BuildOutput\Debug14.0\Tests\NodeTests.dll
 The above command will run all tests for the `NodeTests` project. To run all tests in NTVS, use the `tools\runtests.ps1` Powershell script:
 
 ```ps
-$ .\tools\runtests.ps1"
+$ .\runtests.ps1"
 ```
 
 # Test Categories
