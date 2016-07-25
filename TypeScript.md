@@ -81,7 +81,7 @@ You can get additional .d.ts files from their [github repository](https://github
 
 TSD is a command line utility that downloads .d.ts files from the DefinitelyTyped repository.  It is typically installed globally, and is located in your PATH so it can be used from anywhere.
 
-TSD requires Git to be available in your PATH.  You can download Git for Windows from [http://msysgit.github.io/](http://msysgit.github.io/).
+TSD requires Git to be available in your PATH.  You can download Git for Windows from [GitHub Desktop - Simple collaboration from your desktop](https://desktop.github.com).
 
 #### Option A: Install TSD using the Node.js Interactive Window:
 
