@@ -274,6 +274,19 @@ item.
 - [ ] **⭐Expected:** List of completions should be displayed after typing the `.` in `item.`, starting with `a` and `b`.
 - [ ] **⭐Expected:** completion list items `a` and `b` have a (non-warning) glyph to the left-hand side of them.
 
+* Now select the completion for `b` so that the text file looks like this:
+
+```js
+var item = require('./hello/item1');
+item.b
+```
+
+* Hover over the `b` and hit `F12`.
+
+- [ ] **⭐Expected:** Editor opens ``hello/item1` file and highlights the `module.exports.b = ...` line
+
+
+
 ##### Other Cases 💼
 Switch to `ECMAScript 5` intellisense in `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense` and make sure `Full IntelliSense` is selected. Start the scenario from scratch, and try running through it again.
 
