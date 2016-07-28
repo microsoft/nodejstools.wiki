@@ -1,4 +1,4 @@
-# Install Cases to Test
+# Setup
 
 ### Dev15
 Start with a machine that does not have visual studio installed. Install lightweight VS with Node workload. Run through scenarios on the dev15 install of node.
@@ -14,4 +14,4 @@ Start with a machine has Visual Studio 2015 installed and NTVS installed. Instal
 
 
 # Scenarios
-Please run through all scenarios in the [NTVS 1.2 Manual Test Matrix](ntvs-1.2-manual-test-matrix).
+Please run through all scenarios in the [NTVS 1.2 Manual Test Matrix](ntvs-1.2-manual-test-matrix#scenarios).
