@@ -24,3 +24,18 @@
 
 # Scenarios
 Please run through all scenarios in the [NTVS 1.2 Manual Test Matrix](ntvs-1.2-manual-test-matrix#scenarios).
+
+# VS Signoff Checklist
+
+- [ ] Are the titles, descriptions and logos of your workload accurate?
+- [ ] Does the workload contain the expected set of required, recommended, and optional components?
+- [ ] Does the workload installation UX match your expectations (in terms of required, recommended, and optional components)?
+- [ ] With an installation of just the core editor + your workload:
+		○ Can you load, build, debug common projects?
+		○ Are there any errors as you navigate around the IDE?
+		○ Are there any components included you’re not expecting (i.e., clutter)?
+- [ ] Does the size of the workload match your expectations?
+- [ ] Do we have the right components flagged for supplemental license terms?
+
+- [ ]  Identify core scenarios and associated telemetry events for P4 dogfooding. See details here: [Core Scenarios & Telemetry info](https://microsoft.sharepoint.com/teams/DD_Willow/_layouts/OneNote.aspx?id=%2Fteams%2FDD_Willow%2FDocuments%2FNotebooks%2FProject%20Willow%20Notes%2FPartner%20Teams&wd=target%28Dogfood%20scenarios.one%7C388404E0-BC21-4E15-9393-246ABF1BDC14%2FNode.js%20development%7C5C766081-8AA9-E94E-9267-4B7474DCB7C0%2F%29
+onenote:https://microsoft.sharepoint.com/teams/DD_Willow/Documents/Notebooks/Project%20Willow%20Notes/Partner%20Teams/Dogfood%20scenarios.one#Node.js%20development&section-id={388404E0-BC21-4E15-9393-246ABF1BDC14}&page-id={5C766081-8AA9-E94E-9267-4B7474DCB7C0}&end)
