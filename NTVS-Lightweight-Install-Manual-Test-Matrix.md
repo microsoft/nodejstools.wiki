@@ -1,7 +1,7 @@
 # Install Cases to Test
 
 ### Dev15
-Start with a machine that does not have visual studio on it. Install lightweight VS with Node workload. Run through scenarios on the dev15 install of node.
+Start with a machine that does not have visual studio installed. Install lightweight VS with Node workload. Run through scenarios on the dev15 install of node.
 
 ### Dev14 + Dev15
 Start with a machine has Visual Studio 2015 installed. Install lightweight VS with Node workload. Run through scenarios on the dev15 install of node.
