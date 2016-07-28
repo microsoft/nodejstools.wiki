@@ -1,3 +1,5 @@
+Manual testing for lightweight installer
+
 # Setup
 
 ### Dev15
