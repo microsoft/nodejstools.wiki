@@ -52,7 +52,8 @@ Please run through all scenarios in the [NTVS 1.2 Manual Test Matrix](ntvs-1.2-m
   - Are there any errors as you navigate around the IDE?
   - Are there any components included you’re not expecting (i.e., clutter)?
 - [ ] Does the size of the workload match your expectations?
-- [ ] Do we have the right components flagged for supplemental license terms?
+- [X] Do we have the right components flagged for supplemental license terms?
+  This is only relevant for the Node.js component itself it seems. Our Node.js tools component is fine
 
 - [ ]  Identify core scenarios and associated telemetry events for P4 dogfooding. See details here: [Core Scenarios & Telemetry info](https://microsoft.sharepoint.com/teams/DD_Willow/_layouts/OneNote.aspx?id=%2Fteams%2FDD_Willow%2FDocuments%2FNotebooks%2FProject%20Willow%20Notes%2FPartner%20Teams&wd=target%28Dogfood%20scenarios.one%7C388404E0-BC21-4E15-9393-246ABF1BDC14%2FNode.js%20development%7C5C766081-8AA9-E94E-9267-4B7474DCB7C0%2F%29
 onenote:https://microsoft.sharepoint.com/teams/DD_Willow/Documents/Notebooks/Project%20Willow%20Notes/Partner%20Teams/Dogfood%20scenarios.one#Node.js%20development&section-id={388404E0-BC21-4E15-9393-246ABF1BDC14}&page-id={5C766081-8AA9-E94E-9267-4B7474DCB7C0}&end)
