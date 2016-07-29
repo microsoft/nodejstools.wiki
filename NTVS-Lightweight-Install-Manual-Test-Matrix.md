@@ -27,6 +27,20 @@ Manual testing for lightweight installer
 # Scenarios
 Please run through all scenarios in the [NTVS 1.2 Manual Test Matrix](ntvs-1.2-manual-test-matrix#scenarios).
 
+- [X] New Project Creation
+  Duplicate templates listed but otherwise seems fine.
+
+- [ ] Import existing project
+
+- [X] Editing and IntelliSense
+  Works fine for basic projects. Note that automatic typings acquisition is intentionally disabled in dev15. 
+
+- [X] Profiling
+  Currently not accessible easily with our workload. Given the small usage numbers, this seems fine for a preview release. If you do go to the Node.js profiling window manually, things generally don't work great.
+
+- [ ] Deployment
+
+
 # VS Signoff Checklist
 
 - [ ] Are the titles, descriptions and logos of your workload accurate?
