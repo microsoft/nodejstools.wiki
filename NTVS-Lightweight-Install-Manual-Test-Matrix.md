@@ -54,7 +54,10 @@ Please run through all scenarios in the [NTVS 1.2 Manual Test Matrix](ntvs-1.2-m
   - Can you load, build, debug common projects?
   - Are there any errors as you navigate around the IDE?
   - Are there any components included you’re not expecting (i.e., clutter)?
-- [ ] Does the size of the workload match your expectations?
+- [X] Does the size of the workload match your expectations?
+  
+  ~2GB total. Seems reasonable enough for now give that we depend on webtools .
+
 - [X] Do we have the right components flagged for supplemental license terms?
 
   This is only relevant for the Node.js component itself it seems. Our Node.js tools component is fine
