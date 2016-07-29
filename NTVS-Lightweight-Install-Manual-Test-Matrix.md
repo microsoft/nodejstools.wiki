@@ -27,6 +27,7 @@ Manual testing for lightweight installer
 # Scenarios
 Please run through all scenarios in the [NTVS 1.2 Manual Test Matrix](ntvs-1.2-manual-test-matrix#scenarios).
 
+# Status
 - [X] New Project Creation
   Duplicate templates listed but otherwise seems fine.
 
