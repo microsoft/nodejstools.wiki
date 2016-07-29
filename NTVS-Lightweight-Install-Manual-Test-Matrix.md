@@ -32,10 +32,10 @@ Please run through all scenarios in the [NTVS 1.2 Manual Test Matrix](ntvs-1.2-m
 - [ ] Are the titles, descriptions and logos of your workload accurate?
 - [ ] Does the workload contain the expected set of required, recommended, and optional components?
 - [ ] Does the workload installation UX match your expectations (in terms of required, recommended, and optional components)?
-- [ ] With an installation of just the core editor + your workload:
-		○ Can you load, build, debug common projects?
-		○ Are there any errors as you navigate around the IDE?
-		○ Are there any components included you’re not expecting (i.e., clutter)?
+- [ ] With an installation of just the core editor + your workload
+  - Can you load, build, debug common projects?
+  - Are there any errors as you navigate around the IDE?
+  - Are there any components included you’re not expecting (i.e., clutter)?
 - [ ] Does the size of the workload match your expectations?
 - [ ] Do we have the right components flagged for supplemental license terms?
 
