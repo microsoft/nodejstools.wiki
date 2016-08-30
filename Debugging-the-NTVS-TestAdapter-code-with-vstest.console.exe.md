@@ -11,4 +11,4 @@ This guide explains how NTVS contributors can try to debug the NTVS TestAdapter 
   * `Working directory` = Point to location of local `TestFrameworks` directory -  `C:\PATH_TO_NTVS_SRC\Nodejs\Product\Nodejs\`
 
 
-1. In VS with the test explorer window open, besides `devenv` attach to `vstest.discoveryengine.x86.exe` and `vstest.executorengine.x86.exe` [source](http://matthewmanela.com/blog/anatomy-of-the-chutzpah-test-adapter-for-vs-2012-rc/)
+1. In VS with the test explorer window open, besides `devenv` attach to `vstest.discoveryengine.x86.exe` and `vstest.executorengine.x86.exe` ([source](http://matthewmanela.com/blog/anatomy-of-the-chutzpah-test-adapter-for-vs-2012-rc/))
