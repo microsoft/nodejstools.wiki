@@ -10,5 +10,5 @@ This guide explains how NTVS contributors can try to debug the NTVS TestAdapter 
   * `Command line Arguments` = `"C:\FULL_PATH_TO_EXAMPLE_PROJ\Example.njsproj" /TestAdapterPath:".\BuildOutput\Debug14.0\Binaries\TestAdapter\"`
   * `Working directory` = Point to location of local `TestFrameworks` directory -  `C:\PATH_TO_NTVS_SRC\Nodejs\Product\Nodejs\`
 
-## Issues
-* Breakpoints don't seem to be hit.
+
+1. In VS with the test explorer window open, besides `devenv` attach to `vstest.discoveryengine.x86.exe` and `vstest.executorengine.x86.exe` [source](http://matthewmanela.com/blog/anatomy-of-the-chutzpah-test-adapter-for-vs-2012-rc/)
