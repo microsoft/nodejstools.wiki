@@ -13,9 +13,7 @@ Install Azure Tools
 NTVS gives you the ability to easily deploy your Node.js applications to Azure Websites or Cloud Services. For some of these deployment options, you'll need to install the Azure Tools for Visual Studio. The tools give additional functionality such as Server Explorer integration for your Azure resources, as well as emulator support for Cloud Services.
 
 To install, via Web Platform Installer:
-* Azure Tools for VS 2015: [http://go.microsoft.com/fwlink/?LinkId=534216](http://go.microsoft.com/fwlink/?LinkId=534216)
-* Azure Tools for VS 2013: [http://go.microsoft.com/fwlink/p/?linkid=323510](http://go.microsoft.com/fwlink/p/?linkid=323510)
-* Azure Tools for VS 2012: [http://go.microsoft.com/fwlink/p/?linkid=323511](http://go.microsoft.com/fwlink/p/?linkid=323511)
+* [Azure Tools for VS 2015](https://go.microsoft.com/fwlink/?LinkId=518003)
 
 Additionally, several Azure services, such as storage, service bus or management services can be used from your Node.js application using Azure SDKs for Node.js. These are available as npm packages.
 
