@@ -1,20 +1,17 @@
 NTVS supports writing your Node.js applications using [TypeScript](http://www.typescriptlang.org/).
 
-
 ## TypeScript Installation
 
-* Visual Studio 2013: TypeScript is included as part of [Visual Studio 2013 Update 2](http://www.microsoft.com/en-us/download/details.aspx?id=42666) or later.
+* Visual Studio 2015: TypeScript is included in the Web Tools installation.
 
-* Visual Studio 2012: TypeScript is a separate download: [TypeScript 1.0 Tools for Visual Studio 2012](http://go.microsoft.com/fwlink/?LinkID=266563).
-
-Note that you should install TypeScript before installing NTVS.  If you don't see the project templates for TypeScript/Node.js, and you have installed TypeScript after NTVS, you should uninstall and reinstall NTVS.
+* Visual Studio 2017: TypeScript is included in the Node.js workload.
 
 
 ## Using TypeScript
 
 This section shows many NTVS features in the context of a TypeScript project.  See the respective feature documentation for more details.
 
-You will find the TypeScript templates under Templates\TypeScript\Node.js:
+You will find the TypeScript templates under `Templates \ TypeScript \ Node.js`:
 
 ![New Project](Images/TypeScriptProjectTemplates.png)
 
