@@ -1,6 +1,3 @@
-TypeScript
-==========
-
 NTVS supports writing your Node.js applications using [TypeScript](http://www.typescriptlang.org/).
 
 
