@@ -27,7 +27,7 @@ NTVS has item templates to add new TypeScript files, including templates for uni
 
 ![Build Output](Images/TypeScriptAddNewItem.png)
 
-For .ts and .d.ts files to be compiled, the Build Action property must be set to `TypeScriptCompile`. This is done automatically when a .ts file is added to the project.
+For `*.ts` and `*.d.ts` files to be compiled, the Build Action property must be set to `TypeScriptCompile`. This is done automatically when a `*.ts` file is added to the project.
 
 ![Build Output Files](Images/TypeScriptBuildAction.png)
 
@@ -35,9 +35,9 @@ When you build, the TypeScript compiler is invoked:
 
 ![Build Output](Images/TypeScriptBuildOutput.png)
 
-The TypeScript compiler generates .js and .js.map files for every .ts file in the project (but not .d.ts files).
+The TypeScript compiler generates `*.js` and `*.js.map` files for every `*.ts` file in the project (but not `*.d.ts` files).
 
-Note that the startup file (bolded) is the .js file, despite the .js file not being included in the project. You can see the build output files and other non-project items when Show All Files is enabled (the 3rd button from the right in the screenshot below).
+Note that the startup file (bolded) is the `*.js` file, despite the `*.js` file not being included in the project. You can see the build output files and other non-project items when Show All Files is enabled (the 3rd button from the right in the screenshot below).
 
 ![Build Output Files](Images/TypeScriptBuildOutputFiles.png)
 
@@ -60,14 +60,11 @@ If you've created a project using one of the JavaScript project templates, it wo
 
 When you add a TypeScript file to the project (using Add New Item, Add Existing Item or Include in Project), it will be updated to support TypeScript.
 
-However, this won't add the node.d.ts file to the project.  You can add the node.d.ts file to your project manually by copying it from the NTVS install folder or from a project created using a TypeScript template.  For a VS 2013 Ultimate installation, the node.d.ts file is installed in:
-
-`C:\Program Files (x86)\Microsoft Visual Studio 12.0\Common7\IDE\Extensions\Microsoft\Node.js Tools for Visual Studio\1.0\Scripts\Typings\Node\`
-
+However, this won't add the node.d.ts file to the project.  You can add the `node.d.ts` file to your project manually by copying it from the NTVS install folder or from a project created using a TypeScript template.  
 
 ## Adding TypeScript Type Definitions
 
-The Type Definitions (.d.ts files) that are distributed with NTVS and included in TypeScript projects come from [http://definitelytyped.org/](http://definitelytyped.org/).
+The Type Definitions (.d.ts files) that are distributed with NTVS and included in TypeScript projects come from <http://definitelytyped.org/>.
 
 You can get additional .d.ts files from their [github repository](https://github.com/DefinitelyTyped/DefinitelyTyped), using [TypeScript Definition manager (TSD)](http://definitelytyped.org/tsd/) or[DefinitelyTyped/tsd: TypeScript Definition manager for DefinitelyTyped](https://github.com/DefinitelyTyped/tsd).
 
