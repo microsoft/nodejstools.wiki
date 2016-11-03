@@ -23,7 +23,7 @@ Let's make sure everything installed OK
 ---------------------------------------
 We'll create a new Node.js project and verify that the debugger works.
 
-To create a project, select File->New->Project. If you are using Visual Studio Express for Web, it's File->New Project.
+To create a project, select `File -> New -> Project`.
 
 ![New Project](Images/InstallationNewProjectMenu.png)
 
