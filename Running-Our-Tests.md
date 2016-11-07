@@ -49,7 +49,6 @@ Tests that are not run as part of [AppVeyor CI validation][appveyor]. These test
 
 > ❗️**Important**: Do not add any new tests to this category unless you really, really have a good reason to. It exists mainly to support legacy tests and will be phased out over time.
 
-# What Tests Should I Uun
 
 [appveyor]: https://ci.appveyor.com/project/mousetraps/nodejstools
 [vstest]: https://msdn.microsoft.com/en-us/library/ms243147(VS.80).aspx
