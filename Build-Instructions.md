@@ -23,13 +23,14 @@ cd nodejstools
 There are two primary development branches:
 * `master`: new development (targeting VS2015 and VS vNext)
 * `v1.1.x`: patch release branch for v1.1 (targeting VS2012, VS2013, and VS2015)
+* `v1.2.x`: patch release branch for v1.2 (targeting VS2012, VS2013, and VS2015)
 
-Once you've cloned the repository, you can check out the appropriate branch by using `git checkout <branch-name>`. For instance, if you wanted to check out the `v1.1.x` branch, you'd use `git checkout v1.1.x`.
+Once you've cloned the repository, you can check out the appropriate branch by using `git checkout <branch-name>`. For instance, if you wanted to check out the `v1.2.x` branch, you'd use `git checkout v1.2.x`.
 
 ## Getting Ready to Build
 
 ### 1. Install Visual Studio
-[Download and install Microsoft Visual Studio Community](https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx). You'll need VS 2015 to build NTVS for VS 2015, and VS 2013 to build NTVS for VS 2013. Instructions in this document describe how to build using VS 2015 - building with older versions is similar.
+[Download and install Microsoft Visual Studio Community](https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx). You'll need VS 2015 to build NTVS for VS 2015. Instructions in this document describe how to build using VS 2015 - building with older versions is similar.
 
 You'll also need to install the Visual Studio Extensibility Tools (`Features / Common Tools / Visual Studio Extensibility Tools`) and Web Tools `Features / Windows and Web Development / Web Tools` components.
 
@@ -37,6 +38,7 @@ You'll also need to install the Visual Studio Extensibility Tools (`Features / C
 
 ### 2. Run `EnvironmentSetup.ps1`
 To execute environment setup, run
+
 ```powershell
 # from elevated cmd.exe
 powershell -ExecutionPolicy RemoteSigned .\EnvironmentSetup.ps1
