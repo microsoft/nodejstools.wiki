@@ -24,7 +24,7 @@ None
 
 * Go to `File -> New -> Project`
 
-* Select the `Templates -> JavaScript -> Node.js -> Starter Azure Node.js Express 3` template
+* Select the `Templates -> JavaScript -> Node.js -> Basic Azure Node.js Express 4 Application` template
 
 * Save the new project in `c:\src`
 
@@ -37,7 +37,7 @@ None
     - [ ] **⭐Expected:** `express`, `jade` and `stylus` are listed under the `npm` node of the solution explorer.
 
 ##### Other Cases 💼
-Also run through this entire scenario using a new Typescript project, from the template:  `Templates -> TypeScript -> Node.js -> Starter Azure Node.js Express 3`
+Also run through this entire scenario using a new Typescript project, from the template:  `Templates -> TypeScript -> Node.js -> Basic Azure Node.js Express 4 Application`
 
 ----
 
