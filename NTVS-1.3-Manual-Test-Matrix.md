@@ -34,7 +34,7 @@ None
 
     - [ ] **⭐Expected:** Results of npm install command are printed to output pane.
     - [ ] **⭐Expected:** No error messages were printed to the output pane.
-    - [ ] **⭐Expected:** `express`, `jade` and `stylus` are listed under the `npm` node of the solution explorer.
+    - [ ] **⭐Expected:** `express` and `pug` are listed under the `npm` node of the solution explorer.
 
 ##### Other Cases 💼
 Also run through this entire scenario using a new Typescript project, from the template:  `Templates -> TypeScript -> Node.js -> Basic Azure Node.js Express 4 Application`
@@ -145,7 +145,7 @@ Checks basic profiling functionality.
 Complete after *Create New Project*, and make sure to run this scenario for **all cases** 💼 of that scenario.
 
 ##### Testing
-* Walk through the “Profiling” and “Start your profiling session” sections in the [Profiling docs.](https://github.com/Microsoft/nodejstools/wiki/profiling)
+* Walk through the "Profiling" and "Start your profiling session" sections in the [Profiling docs.](https://github.com/Microsoft/nodejstools/wiki/profiling)
     - [ ] **⭐Expected:** Verify behavior is as expected and results look like they do in all screenshots. 
 
 ---
@@ -185,16 +185,11 @@ None
 
 ##### Testing
 * `File -> New Project -> JavaScript -> Node.js -> Blank Node.js Console Application`
-
-* Go to `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense`.
-    - [ ] **⭐Expected:** Ensure you are in the `ECMAScript 6` IntelliSense mode (listed at the top of the options page).
-
 * Create a new directory named `hello`.
 * Right click on the directory to add a new javascript item `item1.js`
 
     - [ ] **⭐Expected:** `hello/item1.js` file should now exist and be open in editor.
-    - [ ] **⭐Expected:** In "ECMAScript 5"-mode, the top of the editor does *not* have a dropdown bar.
-    - [ ] **⭐Expected:** In "ECMAScript 6" mode, the top of the editor *does* have a dropdown bar dropdowns.  
+    - [ ] **⭐Expected:** The top of the editor *does* have a dropdown bar dropdowns.  
 
 * Type `process.` in the `hello/item1.js` file
 
@@ -239,11 +234,6 @@ item.b
 * Hover over the `b` and hit `F12`.
 
 - [ ] **⭐Expected:** Editor opens ``hello/item1` file and highlights the `module.exports.b = ...` line
-
-
-
-##### Other Cases 💼
-Switch to `ECMAScript 5` intellisense in `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense` and make sure `Full IntelliSense` is selected. Start the scenario from scratch, and try running through it again.
 
 ---
 
@@ -291,62 +281,15 @@ None
 
 ---
 
-### Automatic Typings Acquisition for new Javascript Project
-
-##### Prerequisites
-Make sure `ECMAScript 6` IntelliSense is enabled in `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense`
-
-##### Testing
-* Go to `File -> New -> New Project`
-
-* Select the `Templates -> JavaScript -> Node.js -> Basic Node.js Express 4 App` template
-
-* Save the new project in `c:\src`
-
-    - [ ] **⭐Expected:** New project should open in Visual Studio without any error messages.
-
-* Wait for `npm install` to complete:
-
-     - [ ] **⭐Expected:** [A yellow bar like this should show up in the solution explorer](https://github.com/Microsoft/nodejstools/wiki/Automatic-Typings-Acquisition)
-     - [ ] **⭐Expected:** A `typings` file should have been added to the project and included in Visual Studio. Verify that it contains files for `node` and `express`
-
-* Open the  `app.js` top level file.
-
-* At the end of the file, type `path.`
-    - [ ] **⭐Expected:** After typing the `.`, you should see a list of completions for `path`, including `basename` and `delimiter`
-    - [ ] **⭐Expected:** completion list items `path`, `basename`, and `delimiter` have (non-warning) glyphs to the left-hand side.
-
-* Now type `app.`
-    - [ ] **⭐Expected:** After typing the `.`, you should see a list of completions for the express app, including `all` and `apply`
-    - [ ] **⭐Expected:** completion list items `all`, `apply` have (non-warning) glyphs to the left-hand side of them.
-
-##### Other Cases 💼
-* Turn off Automatic typings acquisition in  `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense` with `Automatically add IntelliSense typings folder to Node.js project`. Try running through the same scenario. You should NOT see a yellow warning and a `typings` file should NOT be included in the project now.
-
-* Switch to `ECMAScript 5` IntelliSense in `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense` and try running through the same scenario. You should NOT see a yellow warning and a `typings` file should NOT be included in the project now.
-
-* Try creating an Express typescript project instead of a Javascript project. Typings should not be downloaded.
-
-* Try Disabling the `Show status bar after adding typings` option and running the scenario again. A typings folder should be downloaded but no yellow status message should appear. 
-
----
-
 ### Typings  are Automaticlly Acquired for newly installed packages.
 
 ##### Prerequisites
-Make sure that *Automatic Typings Acquisition for new Javascript Project* works first.
-
-Make sure `ECMAScript 6` IntelliSense is enabled in `Tools -> Options` and then `Text Editor -> Node.js -> IntelliSense`
 
 ##### Testing
 * In current project.
 * Open the `Node.js interactive Window`: `Tools -> Node.js Tools -> Node.js Interactive Window`
 * Run `.npm install underscore --save` in the interactive window and wait for the command to complete.
     - [ ] **⭐Expected:** `underscore` should now be listed in the `npm` node of the Solution Explorer.
-
-* Check that typings were also installed for `underscore`
-    - [ ] **⭐Expected:** In the `typings` directory, there is a folder called `underscore` containing a file called `underscore.d.ts`.
-    - [ ] **⭐Expected:** The `underscore.d.ts` file is also included in the project.
 
 * Open any Javascript file.
 
@@ -357,8 +300,3 @@ _.
 ```
 - [ ] **⭐Expected:** After typing the `.`, you should see a list of completions for `underscore`, including `apply` and `first`
 - [ ] **⭐Expected:** Completion list items `apply` and `first` have (non-warning) glyphs to the left-hand side of them
-
-##### Other Cases 💼
-Typings acquisition should not happen the same case listed in *Automatic Typings Acquisition for new Javascript Project*.
-
----
