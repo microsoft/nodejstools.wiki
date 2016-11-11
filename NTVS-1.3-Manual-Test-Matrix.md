@@ -102,7 +102,7 @@ sum = count(5);
     - [ ] **⭐Expected:** Program runs to the line `sum = count(3);`
 
 * Hover over the `sum` variable in the source text.
-    - [ ] **⭐Expected:** A value of `3` is displayed. 
+    - [ ] **⭐Expected:** A value of `0` is displayed. 
 
 * Hit `step over` in the debugger:
     - [ ] **⭐Expected:** the program continues to the line `sum = count(5);`
@@ -111,7 +111,7 @@ sum = count(5);
 * Now hit `step into` in the debugger.
     - [ ] **⭐Expected:** The debugger is now on the first line of the `count` function.
     - [ ] **⭐Expected:** The callstack window lists an entry for `count` at the top of the stack.
-    - [ ] **⭐Expected:** The value of remaining is 5.
+    - [ ] **⭐Expected:** The value of `remaining` is 5.
 
 * Hit `step over` to get to the line `return remaining + count(remaining - 1);` and then hit `step into` again
     - [ ] **⭐Expected:** The debugger is now on the first line of the `count` function again.
