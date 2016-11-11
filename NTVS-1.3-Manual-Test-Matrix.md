@@ -3,13 +3,14 @@ Manual testing matrix and test scenarios for NTVS 1.3
 # Setup
 
 1. Windows versions:
+  * Windows 8.1
   * Windows 10
 
 2. Install Visual Studio 2017 Enterprise + the Node.js Workload
 
-1. Install Node.js (test all versions) 
-  * Node.js v6.9.1 x86: 
-  * Node.js v4.4.5 x86: https://nodejs.org/dist/v4.4.5/node-v4.4.5-x86.msi
+3. Install Node.js (test all versions) 
+  * Node.js v6.9.1 x86 
+  * Node.js v4.4.5 x86
 
 
 # Scenarios
