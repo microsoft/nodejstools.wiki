@@ -3,7 +3,7 @@ Manual testing matrix and test scenarios for NTVS 1.3
 # Setup
 
 1. Windows versions:
-  3. Windows 10
+  * Windows 10
 
 2. Install Visual Studio 2017 Enterprise + the Node.js Workload
 
