@@ -1,6 +1,6 @@
 We would love to have you as a contributor to NTVS!
 
-To get started contributing code, [please see our CONTRIBUTING.md document](https://github.com/Microsoft/nodejstools/blob/master/CONTRIBUTING.md)
+To get started contributing code, [please see our CONTRIBUTING.md document](https://github.com/Microsoft/nodejstools/wiki/Contributing)
 
 ## How We Work
 
