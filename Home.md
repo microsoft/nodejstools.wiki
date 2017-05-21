@@ -25,7 +25,7 @@ See **"Features in-Depth"** below for more information on TypeScript support, ru
     * [Edit-and-Continue](Debugging#edit-and-continue)
     * [Debugging Options](Debugging#debugging-options)
   * [Advanced Debugging](Advanced-Debugging)
-    * [Advanced Breakoints](Advanced-Debugging#advanced-breakpoints)
+    * [Advanced Breakpoints](Advanced-Debugging#advanced-breakpoints)
     * [Remote Debugging (Windows, Linux, MacOS)](Advanced-Debugging#remote-debugging-windows-linux-macos)
     * [Remote Debugging on Windows Azure](Advanced-Debugging#remote-debugging-on-windows-azure)
     * [Remote Debugging Linux Walkthrough](Remote-Debugging-Node.js-running-on-Linux)
