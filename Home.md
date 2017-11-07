@@ -1,3 +1,6 @@
+> 🎵**Note:** This documentation is outdated at this point, especially when using the Node tools in Visual Studio 2017.
+We're working on update docs, and will redirect you to those when they're ready.
+
 # Getting Started
 * [NTVS Installation](Installation)
 * [Install Node.js and get started with NTVS](Install-Node.js-and-get-started-with-NTVS)
