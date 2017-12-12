@@ -1,3 +1,6 @@
+> 🎵**Note:** This documentation is outdated at this point, especially when using the Node tools in Visual Studio 2017.
+We're working on update docs, and will redirect you to those when they're ready.
+
 NTVS IntelliSense provides helpful info about code to help you quickly understand and write Node.js programs.
 
 * [IntelliSense in Node.js Tools 1.1 and 1.0](#intellisense-on-ntvs-11-and-10)

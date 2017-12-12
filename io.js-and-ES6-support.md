@@ -1,3 +1,6 @@
+> 🎵**Note:** This documentation is outdated at this point, especially when using the Node tools in Visual Studio 2017.
+We're working on update docs, and will redirect you to those when they're ready.
+
 ## Configuring your project to use io.js
 You can configure NTVS to use io.js instead of Node.js by right-clicking your project, and selecting Properties. From there you can change your **node.exe path** to point to io.js instead.
 ![image](https://cloud.githubusercontent.com/assets/762848/8691749/aecfb918-2a7b-11e5-8c40-dc4d5f0049d1.png)

@@ -1,3 +1,6 @@
+> 🎵**Note:** This documentation is outdated at this point, especially when using the Node tools in Visual Studio 2017.
+We're working on update docs, and will redirect you to those when they're ready.
+
 Microsoft Azure Cloud Services can be written in Node.js, and Node.js Tools for Visual Studio includes templates to help you get started.
 
 Requirements

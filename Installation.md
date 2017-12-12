@@ -1,3 +1,6 @@
+> 🎵**Note:** This documentation is outdated at this point, especially when using the Node tools in Visual Studio 2017.
+We're working on update docs, and will redirect you to those when they're ready.
+
 Welcome! Node.js Tools for Visual Studio, aka NTVS, is a free/OSS plug-in that turns Visual Studio into a Node.js IDE. It only takes a few steps to get setup so let's jump right into it.
 
 1. Install Visual Studio

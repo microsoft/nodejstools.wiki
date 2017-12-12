@@ -1,4 +1,8 @@
-Node.js Tools for Visual Studio (NTVS) include advanced debugging features for debugging Node.js applications, like advanced breakpoints, and remote debugging of Node.js processes running on any OS (Windows, Linux, MacOS), or hosted on Windows Azure.
+> 🎵**Note:** This documentation is outdated at this point, especially when using the Node tools in Visual Studio 2017.
+We're working on update docs, and will redirect you to those when they're ready.
+
+Node.js Tools for Visual Studio (NTVS) include advanced debugging features for debugging Node.js applications, like advanced breakpoints, 
+and remote debugging of Node.js processes running on any OS (Windows, Linux, MacOS), or hosted on Windows Azure.
 
 ![Overview](Images/DebuggingAdvancedOverview.png)
 

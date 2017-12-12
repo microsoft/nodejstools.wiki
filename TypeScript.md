@@ -1,3 +1,6 @@
+> 🎵**Note:** This documentation is outdated at this point, especially when using the Node tools in Visual Studio 2017.
+We're working on update docs, and will redirect you to those when they're ready.
+
 NTVS supports writing your Node.js applications using [TypeScript](http://www.typescriptlang.org/).
 
 ## TypeScript Installation

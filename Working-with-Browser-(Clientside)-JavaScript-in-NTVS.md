@@ -1,3 +1,6 @@
+> 🎵**Note:** This documentation is outdated at this point, especially when using the Node tools in Visual Studio 2017.
+We're working on update docs, and will redirect you to those when they're ready.
+
 ## IntelliSense and Editing
 ### Difference between Browser-land and Node.js-land Code
 There are slight differences between browser-side JavaScript and Node.js. The biggest difference you'll notice is global objects and global scope. 

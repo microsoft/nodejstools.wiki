@@ -1,3 +1,6 @@
+> 🎵**Note:** This documentation is outdated at this point, especially when using the Node tools in Visual Studio 2017.
+We're working on update docs, and will redirect you to those when they're ready.
+
 Starting with NTVS 1.2 for Visual Studio 2015, NTVS will automatically attempt to download typings for common Node packages in order to improve Javascript IntelliSense. These typings show up as the `typings` directory in your project and they will also be included in your Visual Studio projects.
 
 ![Automatic Typings Acquisition status bar](https://cloud.githubusercontent.com/assets/762848/15947651/8889b71a-2e51-11e6-845e-c943c295615b.png)

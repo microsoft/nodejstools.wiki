@@ -1,3 +1,6 @@
+> 🎵**Note:** This documentation is outdated at this point, especially when using the Node tools in Visual Studio 2017.
+We're working on update docs, and will redirect you to those when they're ready.
+
 Node.js Tools for Visual Studio (NTVS) uses the [Visual Studio solution and project model](https://msdn.microsoft.com/en-us/library/b142f8e7.aspx) to manage and organize code. 
 
 ![Solution Explorer](Images/SolutionExplorer.png)
