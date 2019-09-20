@@ -2,7 +2,6 @@
 We're working on update docs, and will redirect you to those when they're ready.
 
 # Getting Started
-* [NTVS Installation](Installation)
 * [Install Node.js and get started with NTVS](Install-Node.js-and-get-started-with-NTVS)
 * Tutorials and Walkthroughs
     * [NTVS Overview video](https://www.youtube.com/watch?v=W_1_UqUDx2s) - fast-paced overview of NTVS with @DinoViehland (outdated, but still good)
