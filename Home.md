@@ -2,7 +2,7 @@
 We're working on update docs, and will redirect you to those when they're ready.
 
 # Getting Started
-* [Install Node.js and get started with NTVS](Install-Node.js-and-get-started-with-NTVS)
+* [Install Node.js and get started!](Install-Node.js-and-get-started-with-Node.js-tools)
 * Tutorials and Walkthroughs
     * [NTVS Overview video](https://www.youtube.com/watch?v=W_1_UqUDx2s) - fast-paced overview of NTVS with @DinoViehland (outdated, but still good)
     * [Node.js and NTVS Walkthrough (Channel 9)](https://channel9.msdn.com/Blogs/Seth-Juarez/Nodejs-Tools-for-Visual-Studio) - discussion and walkthrough of Node.js/NTVS with @mousetraps
