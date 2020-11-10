@@ -44,7 +44,7 @@ The Test Framework property is automatically set to "Mocha".
 ![Test Framework](Images/UnitTestsFrameworkMocha.png)
 
 
-Hit Build (<kbd>CTRL</kbd>+<kbd>SHIFT</kbd>+<kbd>B</kbd>), and the tests will be discovered and displayed in the Test Explorer. (If you do not see the Test Explorer window, click the Test menu, then Windows and Test Explorer.)
+Open the Test Explorer window on Test menu, then Windows and Test Explorer. Hit Build (<kbd>CTRL</kbd>+<kbd>SHIFT</kbd>+<kbd>B</kbd>), and the tests will be discovered and displayed in the Test Explorer. 
 
 ![Test Discovery](Images/UnitTestsDiscoveryMocha.png)
 
@@ -80,7 +80,7 @@ The Test Framework property is automatically set to "ExportRunner".
 ![Test Framework](Images/UnitTestsFrameworkExportRunner.png)
 
 
-Hit Build (<kbd>CTRL</kbd>+<kbd>SHIFT</kbd>+<kbd>B</kbd>), and the tests will be discovered and displayed in the Test Explorer. (If you do not see the Test Explorer window, click the Test menu, then Windows and Test Explorer.)
+Open the Test Explorer window on Test menu, then Windows and Test Explorer. Hit Build (<kbd>CTRL</kbd>+<kbd>SHIFT</kbd>+<kbd>B</kbd>), and the tests will be discovered and displayed in the Test Explorer.
 
 ![Test Discovery](Images/UnitTestsDiscovery.png)
 
